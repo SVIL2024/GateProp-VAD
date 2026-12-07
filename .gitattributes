@@ -1,0 +1,6 @@
+# Preserve archived JSON and sealed artifact bytes (SHA-256 digests) on every platform.
+*.json -text
+artifacts/** -text
+# These sources are fingerprinted in the development and prediction records.
+src/gateprop_vad/*.py text eol=lf
+experiments/development_refit/*.py text eol=lf

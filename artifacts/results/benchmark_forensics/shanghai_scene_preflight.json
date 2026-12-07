@@ -1,0 +1,348 @@
+{
+  "split": "ShanghaiTech Zhong weak-supervision train/test",
+  "source_type": {
+    "avi": "original training AVI",
+    "frames": "original testing frame directory (JPEG)"
+  },
+  "caches": {
+    "qwen": {
+      "manifest_sha256": "cb92582d549184fc86ecc01c558e4be90ef7b999a7031ace2cbe119fb4020cee",
+      "feature_headers_checked": 437,
+      "layers": [
+        3,
+        10,
+        14,
+        17,
+        21,
+        24
+      ]
+    },
+    "internvl3": {
+      "manifest_sha256": "cb92582d549184fc86ecc01c558e4be90ef7b999a7031ace2cbe119fb4020cee",
+      "feature_headers_checked": 437,
+      "layers": [
+        3,
+        10,
+        14,
+        17,
+        21,
+        24
+      ]
+    }
+  },
+  "totals": {
+    "train_normal": 175,
+    "train_abnormal": 63,
+    "test_normal": 155,
+    "test_abnormal": 44,
+    "test_positive_frames": 7962,
+    "test_negative_frames": 133907,
+    "mixed_test_videos": 43
+  },
+  "scenes_with_mixed_test_videos": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "10",
+    "12"
+  ],
+  "scores": {
+    "constant": {
+      "pooled_frame_auc_pct": 50.0,
+      "pooled_frame_ap_pct": 5.61221972382973,
+      "within_video_auc_pct": 50.0
+    },
+    "scene_train_prevalence": {
+      "pooled_frame_auc_pct": 68.48719279234777,
+      "pooled_frame_ap_pct": 10.309106910839407,
+      "within_video_auc_pct": 50.0
+    },
+    "source_type_train_prevalence": {
+      "pooled_frame_auc_pct": 96.44902805678568,
+      "pooled_frame_ap_pct": 45.57005494505494,
+      "within_video_auc_pct": 50.0
+    }
+  },
+  "counts_by_scene_and_source": [
+    {
+      "scene": "01",
+      "source_type": "avi",
+      "train_normal": 42,
+      "train_abnormal": 0,
+      "test_normal": 41,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 34486,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "01",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 18,
+      "test_normal": 0,
+      "test_abnormal": 16,
+      "test_positive_frames": 2510,
+      "test_negative_frames": 3630,
+      "mixed_test_videos": 16
+    },
+    {
+      "scene": "02",
+      "source_type": "avi",
+      "train_normal": 8,
+      "train_abnormal": 0,
+      "test_normal": 7,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 3267,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "02",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 2,
+      "test_normal": 0,
+      "test_abnormal": 1,
+      "test_positive_frames": 220,
+      "test_negative_frames": 117,
+      "mixed_test_videos": 1
+    },
+    {
+      "scene": "03",
+      "source_type": "avi",
+      "train_normal": 4,
+      "train_abnormal": 0,
+      "test_normal": 2,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 825,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "03",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 6,
+      "test_normal": 0,
+      "test_abnormal": 4,
+      "test_positive_frames": 442,
+      "test_negative_frames": 1242,
+      "mixed_test_videos": 4
+    },
+    {
+      "scene": "04",
+      "source_type": "avi",
+      "train_normal": 11,
+      "train_abnormal": 0,
+      "test_normal": 9,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 6660,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "04",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 5,
+      "test_normal": 0,
+      "test_abnormal": 4,
+      "test_positive_frames": 956,
+      "test_negative_frames": 1112,
+      "mixed_test_videos": 3
+    },
+    {
+      "scene": "05",
+      "source_type": "avi",
+      "train_normal": 34,
+      "train_abnormal": 0,
+      "test_normal": 32,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 25566,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "05",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 5,
+      "test_normal": 0,
+      "test_abnormal": 3,
+      "test_positive_frames": 571,
+      "test_negative_frames": 1280,
+      "mixed_test_videos": 3
+    },
+    {
+      "scene": "06",
+      "source_type": "avi",
+      "train_normal": 16,
+      "train_abnormal": 0,
+      "test_normal": 14,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 10455,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "06",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 4,
+      "test_normal": 0,
+      "test_abnormal": 2,
+      "test_positive_frames": 209,
+      "test_negative_frames": 249,
+      "mixed_test_videos": 2
+    },
+    {
+      "scene": "07",
+      "source_type": "avi",
+      "train_normal": 5,
+      "train_abnormal": 0,
+      "test_normal": 3,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 1800,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "07",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 5,
+      "test_normal": 0,
+      "test_abnormal": 3,
+      "test_positive_frames": 341,
+      "test_negative_frames": 742,
+      "mixed_test_videos": 3
+    },
+    {
+      "scene": "08",
+      "source_type": "avi",
+      "train_normal": 25,
+      "train_abnormal": 0,
+      "test_normal": 24,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 21195,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "08",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 7,
+      "test_normal": 0,
+      "test_abnormal": 5,
+      "test_positive_frames": 1030,
+      "test_negative_frames": 703,
+      "mixed_test_videos": 5
+    },
+    {
+      "scene": "09",
+      "source_type": "avi",
+      "train_normal": 6,
+      "train_abnormal": 0,
+      "test_normal": 4,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 3425,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "09",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 1,
+      "test_normal": 0,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 0,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "10",
+      "source_type": "avi",
+      "train_normal": 6,
+      "train_abnormal": 0,
+      "test_normal": 5,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 6300,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "10",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 3,
+      "test_normal": 0,
+      "test_abnormal": 2,
+      "test_positive_frames": 591,
+      "test_negative_frames": 83,
+      "mixed_test_videos": 2
+    },
+    {
+      "scene": "11",
+      "source_type": "avi",
+      "train_normal": 6,
+      "train_abnormal": 0,
+      "test_normal": 4,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 2575,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "11",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 1,
+      "test_normal": 0,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 0,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "12",
+      "source_type": "avi",
+      "train_normal": 8,
+      "train_abnormal": 0,
+      "test_normal": 7,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 6400,
+      "mixed_test_videos": 0
+    },
+    {
+      "scene": "12",
+      "source_type": "frames",
+      "train_normal": 0,
+      "train_abnormal": 6,
+      "test_normal": 0,
+      "test_abnormal": 4,
+      "test_positive_frames": 1092,
+      "test_negative_frames": 352,
+      "mixed_test_videos": 4
+    },
+    {
+      "scene": "13",
+      "source_type": "avi",
+      "train_normal": 4,
+      "train_abnormal": 0,
+      "test_normal": 3,
+      "test_abnormal": 0,
+      "test_positive_frames": 0,
+      "test_negative_frames": 1443,
+      "mixed_test_videos": 0
+    }
+  ]
+}

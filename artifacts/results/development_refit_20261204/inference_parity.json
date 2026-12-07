@@ -1,0 +1,167 @@
+{
+  "prediction_lock_sha256": "19ca970b5a7262b26fe1c240cc3a4f90c3725978948a89d769a50d158345dc73",
+  "checks": [
+    {
+      "panel": "qwen__ucf",
+      "video": "Abuse028_x264",
+      "clips": 59,
+      "maximum_absolute_error": 4.959036260521188e-07
+    },
+    {
+      "panel": "qwen__ucf",
+      "video": "Normal_Videos_874_x264",
+      "clips": 177,
+      "maximum_absolute_error": 4.972506783898489e-07
+    },
+    {
+      "panel": "qwen__ucf",
+      "video": "Vandalism036_x264",
+      "clips": 61,
+      "maximum_absolute_error": 4.968693063656104e-07
+    },
+    {
+      "panel": "qwen__xd",
+      "video": "A.Beautiful.Mind.2001__#00-25-20_00-29-20_label_A",
+      "clips": 241,
+      "maximum_absolute_error": 4.986961194136663e-07
+    },
+    {
+      "panel": "qwen__xd",
+      "video": "v=2WkuPNLfl5s__#1_label_B4-0-0",
+      "clips": 52,
+      "maximum_absolute_error": 4.622354201067047e-07
+    },
+    {
+      "panel": "qwen__xd",
+      "video": "wangted.2008__#0-48-30_0-49-00_label_B2-0-0",
+      "clips": 31,
+      "maximum_absolute_error": 4.4894887296642594e-07
+    },
+    {
+      "panel": "qwen__sh",
+      "video": "01_001",
+      "clips": 32,
+      "maximum_absolute_error": 4.870581038658728e-07
+    },
+    {
+      "panel": "qwen__sh",
+      "video": "05_028",
+      "clips": 37,
+      "maximum_absolute_error": 4.137152886012421e-07
+    },
+    {
+      "panel": "qwen__sh",
+      "video": "13_006",
+      "clips": 20,
+      "maximum_absolute_error": 4.958925083498739e-07
+    },
+    {
+      "panel": "internvl3__ucf",
+      "video": "Abuse028_x264",
+      "clips": 59,
+      "maximum_absolute_error": 4.882039582598807e-07
+    },
+    {
+      "panel": "internvl3__ucf",
+      "video": "Normal_Videos_874_x264",
+      "clips": 177,
+      "maximum_absolute_error": 4.986894492548834e-07
+    },
+    {
+      "panel": "internvl3__ucf",
+      "video": "Vandalism036_x264",
+      "clips": 61,
+      "maximum_absolute_error": 4.952450182726942e-07
+    },
+    {
+      "panel": "internvl3__xd",
+      "video": "A.Beautiful.Mind.2001__#00-25-20_00-29-20_label_A",
+      "clips": 241,
+      "maximum_absolute_error": 4.998367600997367e-07
+    },
+    {
+      "panel": "internvl3__xd",
+      "video": "v=2WkuPNLfl5s__#1_label_B4-0-0",
+      "clips": 52,
+      "maximum_absolute_error": 4.931437174449105e-07
+    },
+    {
+      "panel": "internvl3__xd",
+      "video": "wangted.2008__#0-48-30_0-49-00_label_B2-0-0",
+      "clips": 31,
+      "maximum_absolute_error": 4.87354485878555e-07
+    },
+    {
+      "panel": "internvl3__sh",
+      "video": "01_001",
+      "clips": 32,
+      "maximum_absolute_error": 4.986496481545338e-07
+    },
+    {
+      "panel": "internvl3__sh",
+      "video": "05_028",
+      "clips": 37,
+      "maximum_absolute_error": 4.993848964439775e-07
+    },
+    {
+      "panel": "internvl3__sh",
+      "video": "13_006",
+      "clips": 20,
+      "maximum_absolute_error": 4.7399101061414064e-07
+    },
+    {
+      "panel": "internvl25__ucf",
+      "video": "Abuse028_x264",
+      "clips": 59,
+      "maximum_absolute_error": 4.901020439485038e-07
+    },
+    {
+      "panel": "internvl25__ucf",
+      "video": "Normal_Videos_874_x264",
+      "clips": 177,
+      "maximum_absolute_error": 4.97303001209537e-07
+    },
+    {
+      "panel": "internvl25__ucf",
+      "video": "Vandalism036_x264",
+      "clips": 61,
+      "maximum_absolute_error": 4.987145912904722e-07
+    },
+    {
+      "panel": "internvl25__xd",
+      "video": "A.Beautiful.Mind.2001__#00-25-20_00-29-20_label_A",
+      "clips": 241,
+      "maximum_absolute_error": 4.992513448730251e-07
+    },
+    {
+      "panel": "internvl25__xd",
+      "video": "v=2WkuPNLfl5s__#1_label_B4-0-0",
+      "clips": 52,
+      "maximum_absolute_error": 4.974100901167233e-07
+    },
+    {
+      "panel": "internvl25__xd",
+      "video": "wangted.2008__#0-48-30_0-49-00_label_B2-0-0",
+      "clips": 31,
+      "maximum_absolute_error": 4.881633149933506e-07
+    },
+    {
+      "panel": "internvl25__sh",
+      "video": "01_001",
+      "clips": 32,
+      "maximum_absolute_error": 4.979824730380568e-07
+    },
+    {
+      "panel": "internvl25__sh",
+      "video": "05_028",
+      "clips": 37,
+      "maximum_absolute_error": 4.719475759806422e-07
+    },
+    {
+      "panel": "internvl25__sh",
+      "video": "13_006",
+      "clips": 20,
+      "maximum_absolute_error": 4.802807381442883e-07
+    }
+  ]
+}

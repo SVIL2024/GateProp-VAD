@@ -1,0 +1,18 @@
+{
+  "backbone": "qwen",
+  "domain": "ucf",
+  "n_train": 1316,
+  "n_groups": 1316,
+  "n_folds": 5,
+  "selection": {
+    "layer": 24,
+    "mode": "centered",
+    "development_score": 0.9718049675970987
+  },
+  "layer_receipts": {
+    "L3": "60b223bc88e46e2d5e475bdb4518cf86260509676968d49555e07c0734896be9",
+    "L10": "d900ce3a1fae0325ffa71c77d160857f6bf98d0e1b6a7b00731545355a462783",
+    "L17": "db6e36a5f23062c39769c45225c5ae8de8db3e46e308e70fe4d67b6bd5823b56",
+    "L24": "668baa56e7d34da8d955368a640c1a90d83d2c45cd29680658f0cff0b7e6c84d"
+  }
+}

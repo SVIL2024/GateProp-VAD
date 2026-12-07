@@ -1,0 +1,406 @@
+{
+  "protocol_id": "prompt_bank_robustness_audit_20261124",
+  "qwen_ucf290_r5": {
+    "banks": {
+      "BankA_Orig_16x16": {
+        "zs_auc": 80.5,
+        "zs_ap": 26.18,
+        "glasp_auc": 87.33,
+        "glasp_ap": 30.16
+      },
+      "BankB_Minimal_4x4": {
+        "zs_auc": 75.85,
+        "zs_ap": 21.66,
+        "glasp_auc": 87.24,
+        "glasp_ap": 29.61
+      },
+      "BankC_Paraphrase_16x16": {
+        "zs_auc": 80.04,
+        "zs_ap": 26.45,
+        "glasp_auc": 87.32,
+        "glasp_ap": 30.08
+      },
+      "BankD_Single_1x1": {
+        "zs_auc": 72.92,
+        "zs_ap": 19.55,
+        "glasp_auc": 87.2,
+        "glasp_ap": 29.49
+      }
+    },
+    "random_subbanks_20draws": {
+      "M_2x2": {
+        "zs_auc": {
+          "mean": 79.53,
+          "std": 1.06,
+          "min": 77.59,
+          "max": 81.75
+        },
+        "zs_ap": {
+          "mean": 25.62,
+          "std": 1.81,
+          "min": 22.32,
+          "max": 28.7
+        },
+        "glasp_auc": {
+          "mean": 87.31,
+          "std": 0.02,
+          "min": 87.28,
+          "max": 87.36
+        },
+        "glasp_ap": {
+          "mean": 30.06,
+          "std": 0.18,
+          "min": 29.7,
+          "max": 30.39
+        }
+      },
+      "M_4x4": {
+        "zs_auc": {
+          "mean": 80.5,
+          "std": 0.76,
+          "min": 78.77,
+          "max": 81.49
+        },
+        "zs_ap": {
+          "mean": 25.84,
+          "std": 1.28,
+          "min": 22.84,
+          "max": 28.63
+        },
+        "glasp_auc": {
+          "mean": 87.31,
+          "std": 0.03,
+          "min": 87.22,
+          "max": 87.36
+        },
+        "glasp_ap": {
+          "mean": 30.01,
+          "std": 0.21,
+          "min": 29.55,
+          "max": 30.33
+        }
+      },
+      "M_8x8": {
+        "zs_auc": {
+          "mean": 80.31,
+          "std": 0.55,
+          "min": 79.22,
+          "max": 81.34
+        },
+        "zs_ap": {
+          "mean": 26.02,
+          "std": 0.63,
+          "min": 24.7,
+          "max": 27.48
+        },
+        "glasp_auc": {
+          "mean": 87.32,
+          "std": 0.01,
+          "min": 87.3,
+          "max": 87.34
+        },
+        "glasp_ap": {
+          "mean": 30.11,
+          "std": 0.08,
+          "min": 29.91,
+          "max": 30.22
+        }
+      },
+      "M_12x12": {
+        "zs_auc": {
+          "mean": 80.43,
+          "std": 0.3,
+          "min": 79.97,
+          "max": 81.09
+        },
+        "zs_ap": {
+          "mean": 26.24,
+          "std": 0.29,
+          "min": 25.55,
+          "max": 26.71
+        },
+        "glasp_auc": {
+          "mean": 87.33,
+          "std": 0.01,
+          "min": 87.31,
+          "max": 87.33
+        },
+        "glasp_ap": {
+          "mean": 30.14,
+          "std": 0.04,
+          "min": 30.08,
+          "max": 30.2
+        }
+      }
+    }
+  },
+  "internvl3_ucf290_l24_unif": {
+    "banks": {
+      "BankA_Orig_16x16": {
+        "zs_auc": 85.59,
+        "zs_ap": 30.8,
+        "glasp_auc": 88.63,
+        "glasp_ap": 33.3
+      },
+      "BankB_Minimal_4x4": {
+        "zs_auc": 85.06,
+        "zs_ap": 30.33,
+        "glasp_auc": 88.63,
+        "glasp_ap": 33.3
+      },
+      "BankC_Paraphrase_16x16": {
+        "zs_auc": 85.73,
+        "zs_ap": 31.42,
+        "glasp_auc": 88.63,
+        "glasp_ap": 33.26
+      },
+      "BankD_Single_1x1": {
+        "zs_auc": 84.12,
+        "zs_ap": 27.64,
+        "glasp_auc": 88.6,
+        "glasp_ap": 32.96
+      }
+    },
+    "random_subbanks_20draws": {
+      "M_2x2": {
+        "zs_auc": {
+          "mean": 85.38,
+          "std": 0.47,
+          "min": 84.44,
+          "max": 86.09
+        },
+        "zs_ap": {
+          "mean": 31.22,
+          "std": 0.85,
+          "min": 29.26,
+          "max": 32.85
+        },
+        "glasp_auc": {
+          "mean": 88.62,
+          "std": 0.03,
+          "min": 88.57,
+          "max": 88.68
+        },
+        "glasp_ap": {
+          "mean": 33.33,
+          "std": 0.28,
+          "min": 32.76,
+          "max": 33.82
+        }
+      },
+      "M_4x4": {
+        "zs_auc": {
+          "mean": 85.59,
+          "std": 0.26,
+          "min": 85.12,
+          "max": 86.07
+        },
+        "zs_ap": {
+          "mean": 30.87,
+          "std": 0.65,
+          "min": 29.75,
+          "max": 31.87
+        },
+        "glasp_auc": {
+          "mean": 88.61,
+          "std": 0.02,
+          "min": 88.57,
+          "max": 88.64
+        },
+        "glasp_ap": {
+          "mean": 33.32,
+          "std": 0.2,
+          "min": 32.92,
+          "max": 33.59
+        }
+      },
+      "M_8x8": {
+        "zs_auc": {
+          "mean": 85.51,
+          "std": 0.18,
+          "min": 85.14,
+          "max": 85.85
+        },
+        "zs_ap": {
+          "mean": 30.89,
+          "std": 0.47,
+          "min": 30.25,
+          "max": 31.74
+        },
+        "glasp_auc": {
+          "mean": 88.63,
+          "std": 0.01,
+          "min": 88.61,
+          "max": 88.64
+        },
+        "glasp_ap": {
+          "mean": 33.28,
+          "std": 0.12,
+          "min": 33.09,
+          "max": 33.47
+        }
+      },
+      "M_12x12": {
+        "zs_auc": {
+          "mean": 85.58,
+          "std": 0.09,
+          "min": 85.38,
+          "max": 85.72
+        },
+        "zs_ap": {
+          "mean": 30.87,
+          "std": 0.17,
+          "min": 30.48,
+          "max": 31.24
+        },
+        "glasp_auc": {
+          "mean": 88.63,
+          "std": 0.01,
+          "min": 88.62,
+          "max": 88.64
+        },
+        "glasp_ap": {
+          "mean": 33.32,
+          "std": 0.05,
+          "min": 33.23,
+          "max": 33.44
+        }
+      }
+    }
+  },
+  "qwen_xd800_l24_unif": {
+    "banks": {
+      "BankA_Orig_16x16": {
+        "zs_auc": 85.68,
+        "zs_ap": 65.3,
+        "glasp_auc": 94.85,
+        "glasp_ap": 81.88
+      },
+      "BankB_Minimal_4x4": {
+        "zs_auc": 86.12,
+        "zs_ap": 67.53,
+        "glasp_auc": 94.86,
+        "glasp_ap": 82.04
+      },
+      "BankC_Paraphrase_16x16": {
+        "zs_auc": 86.03,
+        "zs_ap": 65.66,
+        "glasp_auc": 94.84,
+        "glasp_ap": 81.74
+      },
+      "BankD_Single_1x1": {
+        "zs_auc": 79.77,
+        "zs_ap": 51.81,
+        "glasp_auc": 94.88,
+        "glasp_ap": 82.34
+      }
+    },
+    "random_subbanks_20draws": {
+      "M_2x2": {
+        "zs_auc": {
+          "mean": 83.45,
+          "std": 3.21,
+          "min": 78.0,
+          "max": 89.54
+        },
+        "zs_ap": {
+          "mean": 61.66,
+          "std": 6.14,
+          "min": 51.44,
+          "max": 73.38
+        },
+        "glasp_auc": {
+          "mean": 94.85,
+          "std": 0.02,
+          "min": 94.81,
+          "max": 94.89
+        },
+        "glasp_ap": {
+          "mean": 81.84,
+          "std": 0.19,
+          "min": 81.46,
+          "max": 82.23
+        }
+      },
+      "M_4x4": {
+        "zs_auc": {
+          "mean": 84.93,
+          "std": 3.56,
+          "min": 77.01,
+          "max": 89.62
+        },
+        "zs_ap": {
+          "mean": 63.22,
+          "std": 6.82,
+          "min": 48.79,
+          "max": 75.1
+        },
+        "glasp_auc": {
+          "mean": 94.84,
+          "std": 0.02,
+          "min": 94.77,
+          "max": 94.87
+        },
+        "glasp_ap": {
+          "mean": 81.74,
+          "std": 0.2,
+          "min": 81.23,
+          "max": 82.01
+        }
+      },
+      "M_8x8": {
+        "zs_auc": {
+          "mean": 85.49,
+          "std": 1.5,
+          "min": 82.44,
+          "max": 87.78
+        },
+        "zs_ap": {
+          "mean": 64.77,
+          "std": 3.17,
+          "min": 60.01,
+          "max": 70.87
+        },
+        "glasp_auc": {
+          "mean": 94.85,
+          "std": 0.01,
+          "min": 94.83,
+          "max": 94.87
+        },
+        "glasp_ap": {
+          "mean": 81.85,
+          "std": 0.11,
+          "min": 81.64,
+          "max": 82.09
+        }
+      },
+      "M_12x12": {
+        "zs_auc": {
+          "mean": 86.08,
+          "std": 0.94,
+          "min": 84.38,
+          "max": 87.52
+        },
+        "zs_ap": {
+          "mean": 66.13,
+          "std": 1.68,
+          "min": 62.71,
+          "max": 69.05
+        },
+        "glasp_auc": {
+          "mean": 94.85,
+          "std": 0.01,
+          "min": 94.84,
+          "max": 94.86
+        },
+        "glasp_ap": {
+          "mean": 81.85,
+          "std": 0.07,
+          "min": 81.72,
+          "max": 81.95
+        }
+      }
+    }
+  },
+  "elapsed_s": 1032.6
+}

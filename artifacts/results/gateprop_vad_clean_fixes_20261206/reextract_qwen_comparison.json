@@ -1,0 +1,12 @@
+{
+  "backbone": "qwen",
+  "shape": [
+    4,
+    3584
+  ],
+  "bit_exact": true,
+  "matched_elements": 14336,
+  "elements": 14336,
+  "max_abs_diff": 0.0,
+  "model_config_sha256_match": true
+}

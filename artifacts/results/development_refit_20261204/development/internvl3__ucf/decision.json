@@ -1,0 +1,18 @@
+{
+  "backbone": "internvl3",
+  "domain": "ucf",
+  "n_train": 1316,
+  "n_groups": 1316,
+  "n_folds": 5,
+  "selection": {
+    "layer": 24,
+    "mode": "gate_only",
+    "development_score": 0.975765450623435
+  },
+  "layer_receipts": {
+    "L3": "6b0a6e9ab2f80194c7ea785127601dd5110fbe862a5297f001813c4fc94606b6",
+    "L10": "dd87ca8774c34f66ec3eee21917fc134b74637887bb1439ab58c6b365a82fc7d",
+    "L17": "39fd8e549ff5d2529e08336b21121fbae8a8410d6a11f56acac96543a05a0d0b",
+    "L24": "0d0556a515973d3dd755dfd47927ba320e8c7d479a00f84daac80a5a5f5aaeaf"
+  }
+}

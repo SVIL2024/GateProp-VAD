@@ -1,0 +1,4323 @@
+{
+  "protocol_id": "sci_q1_mechanistic_artifacts_20261122",
+  "ucf_layer_emergence": {
+    "3": {
+      "single_layer_linear": {
+        "auc": 83.43934833529552,
+        "ap": 22.6940517472521,
+        "norm": 97.28339874123587,
+        "xabn": 59.63412745150396,
+        "within": 66.7313685817294
+      },
+      "single_layer_zeroshot": {
+        "auc": 78.31451477670076,
+        "ap": 20.142878235805995,
+        "norm": 90.454551781696,
+        "xabn": 57.48418654795514,
+        "within": 62.43566151278781
+      },
+      "train_loss_last10": 0.29275202701489134,
+      "variance_decomp": {
+        "between_camera_var": 21.006510064063793,
+        "within_video_var": 3.985948125757229,
+        "camera_to_temporal_ratio": 5.270141356913191,
+        "camera_var_fraction_pct": 84.05139624328496,
+        "within_var_norm": 3.0084801293986274,
+        "within_var_abn": 5.354807337397626,
+        "abn_to_norm_temporal_ratio": 1.7799045056242442
+      }
+    },
+    "10": {
+      "single_layer_linear": {
+        "auc": 83.28337503686426,
+        "ap": 23.637330459899953,
+        "norm": 96.47345176489291,
+        "xabn": 60.61454805563978,
+        "within": 65.85329376356115
+      },
+      "single_layer_zeroshot": {
+        "auc": 78.80681706000766,
+        "ap": 26.645337315790417,
+        "norm": 87.21902401987475,
+        "xabn": 64.36719117863696,
+        "within": 68.54220237093647
+      },
+      "train_loss_last10": 0.27985907743374505,
+      "variance_decomp": {
+        "between_camera_var": 35.86089038770294,
+        "within_video_var": 9.153118273779228,
+        "camera_to_temporal_ratio": 3.9178877968214376,
+        "camera_var_fraction_pct": 79.66606719562967,
+        "within_var_norm": 7.149135124135865,
+        "within_var_abn": 11.959522989412568,
+        "abn_to_norm_temporal_ratio": 1.6728629102332355
+      }
+    },
+    "17": {
+      "single_layer_linear": {
+        "auc": 85.1373228152646,
+        "ap": 25.19247477730849,
+        "norm": 97.34080623017235,
+        "xabn": 64.19001024170619,
+        "within": 69.64145900652888
+      },
+      "single_layer_zeroshot": {
+        "auc": 70.12243668789755,
+        "ap": 14.427685683740316,
+        "norm": 75.42692967587435,
+        "xabn": 61.0056539259354,
+        "within": 62.832181806696255
+      },
+      "train_loss_last10": 0.24684834753473597,
+      "variance_decomp": {
+        "between_camera_var": 37.60990806472516,
+        "within_video_var": 15.923944843283762,
+        "camera_to_temporal_ratio": 2.3618461653104683,
+        "camera_var_fraction_pct": 70.25443905439232,
+        "within_var_norm": 12.54738647725088,
+        "within_var_abn": 20.652522188224147,
+        "abn_to_norm_temporal_ratio": 1.645962067532417
+      }
+    },
+    "24": {
+      "single_layer_linear": {
+        "auc": 85.8785261617138,
+        "ap": 27.695659130687073,
+        "norm": 96.04734367304845,
+        "xabn": 68.42915282013128,
+        "within": 73.57685655746796
+      },
+      "single_layer_zeroshot": {
+        "auc": 78.3636415662879,
+        "ap": 25.25743958782715,
+        "norm": 85.80930528956772,
+        "xabn": 65.59769680640909,
+        "within": 72.42112856892446
+      },
+      "train_loss_last10": 0.21905421862999597,
+      "variance_decomp": {
+        "between_camera_var": 97.5945888950283,
+        "within_video_var": 61.79749906843831,
+        "camera_to_temporal_ratio": 1.579264377462041,
+        "camera_var_fraction_pct": 61.2292555684429,
+        "within_var_norm": 48.57930182945583,
+        "within_var_abn": 80.30843867901025,
+        "abn_to_norm_temporal_ratio": 1.6531410632648411
+      }
+    }
+  },
+  "shanghaitech_layer_emergence": {
+    "3": {
+      "single_layer_linear": {
+        "auc": 95.18319016205696,
+        "seeds": [
+          95.22,
+          95.15,
+          95.18
+        ],
+        "ap": 46.60897472212221,
+        "norm": 97.57523092200593,
+        "abn": 63.89373754214396,
+        "within": 67.81183841170821,
+        "q10": 85.87414417867025
+      },
+      "variance_decomp": {
+        "between_camera_var": 17.541459273367266,
+        "within_video_var": 1.710686674998025,
+        "camera_to_temporal_ratio": 10.25404565882149,
+        "camera_var_fraction_pct": 91.11430653192569,
+        "within_var_norm": 1.1818788162071867,
+        "within_var_abn": 5.333363889441755,
+        "abn_to_norm_temporal_ratio": 4.512614843675141
+      }
+    },
+    "10": {
+      "single_layer_linear": {
+        "auc": 95.72897242870526,
+        "seeds": [
+          95.8,
+          95.8,
+          95.59
+        ],
+        "ap": 57.76904624944601,
+        "norm": 97.48716284287497,
+        "abn": 72.73069556735186,
+        "within": 79.06852834897708,
+        "q10": 89.54053237940745
+      },
+      "variance_decomp": {
+        "between_camera_var": 44.47714447050549,
+        "within_video_var": 4.16469318615672,
+        "camera_to_temporal_ratio": 10.679572895872813,
+        "camera_var_fraction_pct": 91.43804307815599,
+        "within_var_norm": 2.7145100087356817,
+        "within_var_abn": 14.09938962887877,
+        "abn_to_norm_temporal_ratio": 5.194082756558243
+      }
+    },
+    "14": {
+      "single_layer_linear": {
+        "auc": 94.90288490314008,
+        "seeds": [
+          94.95,
+          94.85,
+          94.91
+        ],
+        "ap": 57.901855129933644,
+        "norm": 96.269295285094,
+        "abn": 77.02934628232792,
+        "within": 81.64647315751017,
+        "q10": 89.45247511166478
+      },
+      "variance_decomp": {
+        "between_camera_var": 48.28123659919273,
+        "within_video_var": 5.660112070331227,
+        "camera_to_temporal_ratio": 8.530084916917085,
+        "camera_var_fraction_pct": 89.50691406511105,
+        "within_var_norm": 3.7854940529162846,
+        "within_var_abn": 18.50246277405048,
+        "abn_to_norm_temporal_ratio": 4.887727338997264
+      }
+    },
+    "17": {
+      "single_layer_linear": {
+        "auc": 94.49218193882838,
+        "seeds": [
+          94.55,
+          94.49,
+          94.43
+        ],
+        "ap": 54.11474404473454,
+        "norm": 95.83270423307602,
+        "abn": 76.95727638283248,
+        "within": 81.30335745502911,
+        "q10": 89.77807553460917
+      },
+      "variance_decomp": {
+        "between_camera_var": 63.49997976159368,
+        "within_video_var": 7.915329040235353,
+        "camera_to_temporal_ratio": 8.022405567577717,
+        "camera_var_fraction_pct": 88.91648139168639,
+        "within_var_norm": 5.467669725619468,
+        "within_var_abn": 24.6833847345195,
+        "abn_to_norm_temporal_ratio": 4.514424969537266
+      }
+    },
+    "21": {
+      "single_layer_linear": {
+        "auc": 95.51857460080316,
+        "seeds": [
+          95.62,
+          95.55,
+          95.38
+        ],
+        "ap": 64.47663502957126,
+        "norm": 96.46636945746268,
+        "abn": 83.12079996527494,
+        "within": 85.71735591666629,
+        "q10": 91.93592608495241
+      },
+      "variance_decomp": {
+        "between_camera_var": 117.8581864632363,
+        "within_video_var": 26.300053238585264,
+        "camera_to_temporal_ratio": 4.481290794131341,
+        "camera_var_fraction_pct": 81.75612209681209,
+        "within_var_norm": 18.034753397255834,
+        "within_var_abn": 82.92272422951089,
+        "abn_to_norm_temporal_ratio": 4.5979405652493375
+      }
+    },
+    "24": {
+      "single_layer_linear": {
+        "auc": 96.17958700663267,
+        "seeds": [
+          96.31,
+          96.15,
+          96.07
+        ],
+        "ap": 68.1764708932162,
+        "norm": 97.05821966973924,
+        "abn": 84.68649895274548,
+        "within": 85.69581216390266,
+        "q10": 92.70663588473768
+      },
+      "variance_decomp": {
+        "between_camera_var": 120.66345437978468,
+        "within_video_var": 28.061513100508854,
+        "camera_to_temporal_ratio": 4.299962512627183,
+        "camera_var_fraction_pct": 81.13194201624076,
+        "within_var_norm": 19.323024601853156,
+        "within_var_abn": 87.92583365948134,
+        "abn_to_norm_temporal_ratio": 4.550314222083477
+      }
+    }
+  },
+  "sensitivity_gamma": {
+    "0.0": {
+      "ucf": {
+        "auc": 86.89474653431078,
+        "ap": 27.805556760957444,
+        "within": 76.11087136683553
+      },
+      "sh": {
+        "auc": 96.75659719847869,
+        "ap": 69.57662637199735,
+        "within": 87.01145506056058
+      }
+    },
+    "0.25": {
+      "ucf": {
+        "auc": 86.98940923997101,
+        "ap": 28.165427480996716,
+        "within": 76.52794004438611
+      },
+      "sh": {
+        "auc": 96.79385219396487,
+        "ap": 69.84710248239492,
+        "within": 86.91747681859893
+      }
+    },
+    "0.5": {
+      "ucf": {
+        "auc": 87.07321886019291,
+        "ap": 28.527994735864723,
+        "within": 76.84889603801759
+      },
+      "sh": {
+        "auc": 96.82013574300667,
+        "ap": 70.08589096174775,
+        "within": 86.92155304660241
+      }
+    },
+    "0.75": {
+      "ucf": {
+        "auc": 87.14730812784067,
+        "ap": 28.886939211287274,
+        "within": 77.05694386974069
+      },
+      "sh": {
+        "auc": 96.83961507685528,
+        "ap": 70.15761956130073,
+        "within": 86.71082082568579
+      }
+    },
+    "1.0": {
+      "ucf": {
+        "auc": 87.21353080248839,
+        "ap": 29.26049865626506,
+        "within": 77.17377817973325
+      },
+      "sh": {
+        "auc": 96.84830973915837,
+        "ap": 70.1464295107399,
+        "within": 86.51357397929127
+      }
+    },
+    "1.25": {
+      "ucf": {
+        "auc": 87.27289386896234,
+        "ap": 29.71731655309243,
+        "within": 77.25474631851661
+      },
+      "sh": {
+        "auc": 96.85112540046013,
+        "ap": 69.96040247772982,
+        "within": 86.38770217064523
+      }
+    },
+    "1.5": {
+      "ucf": {
+        "auc": 87.3264090685111,
+        "ap": 30.15538953861659,
+        "within": 77.29796929429989
+      },
+      "sh": {
+        "auc": 96.84981197335914,
+        "ap": 69.80541652653541,
+        "within": 86.28723573317977
+      }
+    },
+    "1.75": {
+      "ucf": {
+        "auc": 87.37444388121556,
+        "ap": 30.581210122933115,
+        "within": 77.31984008057803
+      },
+      "sh": {
+        "auc": 96.8430276737352,
+        "ap": 69.48573114358112,
+        "within": 86.15936633373447
+      }
+    },
+    "2.0": {
+      "ucf": {
+        "auc": 87.4176222189105,
+        "ap": 31.03715511027288,
+        "within": 77.35475695928906
+      },
+      "sh": {
+        "auc": 96.82957106439146,
+        "ap": 69.06913991795471,
+        "within": 85.96117747089166
+      }
+    },
+    "2.5": {
+      "ucf": {
+        "auc": 87.49316612016713,
+        "ap": 32.06382625906029,
+        "within": 77.39108357801535
+      },
+      "sh": {
+        "auc": 96.7932801762967,
+        "ap": 68.2622498257274,
+        "within": 85.29041571416683
+      }
+    }
+  },
+  "sensitivity_sigma_t": {
+    "1.0": {
+      "ucf": {
+        "auc": 87.04460692288045,
+        "ap": 30.816941932773357,
+        "within": 76.16368729484098
+      },
+      "sh": {
+        "auc": 96.51115131404856,
+        "ap": 71.87224326898122,
+        "within": 88.8073277748769
+      }
+    },
+    "2.0": {
+      "ucf": {
+        "auc": 87.28264935866947,
+        "ap": 30.741562064238593,
+        "within": 76.97895451328623
+      },
+      "sh": {
+        "auc": 96.77840046353042,
+        "ap": 73.67616454948391,
+        "within": 89.05534862913674
+      }
+    },
+    "3.0": {
+      "ucf": {
+        "auc": 87.33519802625504,
+        "ap": 30.433235251983035,
+        "within": 77.36402894584364
+      },
+      "sh": {
+        "auc": 96.86212367195692,
+        "ap": 72.04593499433396,
+        "within": 88.24537551336861
+      }
+    },
+    "4.0": {
+      "ucf": {
+        "auc": 87.3264090685111,
+        "ap": 30.15538953861659,
+        "within": 77.29796929429989
+      },
+      "sh": {
+        "auc": 96.84981197335914,
+        "ap": 69.80541652653541,
+        "within": 86.28723573317977
+      }
+    },
+    "5.0": {
+      "ucf": {
+        "auc": 87.29265903251412,
+        "ap": 29.836807919917973,
+        "within": 77.13856504424673
+      },
+      "sh": {
+        "auc": 96.7928814272073,
+        "ap": 67.502114925389,
+        "within": 84.72558738051713
+      }
+    },
+    "6.0": {
+      "ucf": {
+        "auc": 87.2447866405762,
+        "ap": 29.513798056590307,
+        "within": 76.91981246376682
+      },
+      "sh": {
+        "auc": 96.72589661379304,
+        "ap": 65.64356700662452,
+        "within": 83.40510191216451
+      }
+    },
+    "8.0": {
+      "ucf": {
+        "auc": 87.12433658780805,
+        "ap": 29.059932873437443,
+        "within": 76.48449792125355
+      },
+      "sh": {
+        "auc": 96.61889979603649,
+        "ap": 63.31652898901842,
+        "within": 80.79899546468593
+      }
+    }
+  },
+  "sensitivity_sigma_f": {
+    "0.15": {
+      "ucf": {
+        "auc": 87.18451754621725,
+        "ap": 30.71308969211998,
+        "within": 76.59832792742424
+      },
+      "sh": {
+        "auc": 96.53006250704311,
+        "ap": 67.61623652585767,
+        "within": 86.24619677118727
+      }
+    },
+    "0.25": {
+      "ucf": {
+        "auc": 87.28882662121468,
+        "ap": 30.4602897308396,
+        "within": 76.92419461551759
+      },
+      "sh": {
+        "auc": 96.69976429176593,
+        "ap": 68.60259386645235,
+        "within": 86.86439134565092
+      }
+    },
+    "0.35": {
+      "ucf": {
+        "auc": 87.31799822961672,
+        "ap": 30.245380670065952,
+        "within": 77.26175791100918
+      },
+      "sh": {
+        "auc": 96.78616559712276,
+        "ap": 69.25140789879622,
+        "within": 86.34135157627975
+      }
+    },
+    "0.45": {
+      "ucf": {
+        "auc": 87.3264090685111,
+        "ap": 30.15538953861659,
+        "within": 77.29796929429989
+      },
+      "sh": {
+        "auc": 96.84981197335914,
+        "ap": 69.80541652653541,
+        "within": 86.28723573317977
+      }
+    },
+    "0.6": {
+      "ucf": {
+        "auc": 87.32697804895604,
+        "ap": 30.09448661053243,
+        "within": 77.27158527882314
+      },
+      "sh": {
+        "auc": 96.90202240454516,
+        "ap": 69.88649646912833,
+        "within": 85.89312727906706
+      }
+    },
+    "0.8": {
+      "ucf": {
+        "auc": 87.3196985673524,
+        "ap": 30.053021336467136,
+        "within": 77.00811120867678
+      },
+      "sh": {
+        "auc": 96.90410788041622,
+        "ap": 69.73431142404075,
+        "within": 85.33530886880692
+      }
+    },
+    "inf_blind": {
+      "ucf": {
+        "auc": 87.28910223252552,
+        "ap": 29.97053376442794,
+        "within": 76.14362944354961
+      },
+      "sh": {
+        "auc": 96.77238371056983,
+        "ap": 68.22840072232682,
+        "within": 81.96912364977214
+      }
+    }
+  },
+  "logit_lens_concept_attribution_13cls": {
+    "Abuse": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "suspicious",
+          "delta_logit": 0.949
+        },
+        {
+          "token": "unusual",
+          "delta_logit": 0.864
+        },
+        {
+          "token": "criminal",
+          "delta_logit": 0.817
+        },
+        {
+          "token": "Smoke",
+          "delta_logit": 0.786
+        },
+        {
+          "token": "incident",
+          "delta_logit": 0.76
+        },
+        {
+          "token": "gun",
+          "delta_logit": 0.688
+        },
+        {
+          "token": "illegal",
+          "delta_logit": 0.682
+        },
+        {
+          "token": "Crime",
+          "delta_logit": 0.654
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "no",
+          "delta_logit": -1.08
+        },
+        {
+          "token": "none",
+          "delta_logit": -0.978
+        },
+        {
+          "token": "nothing",
+          "delta_logit": -0.892
+        },
+        {
+          "token": "office",
+          "delta_logit": -0.833
+        },
+        {
+          "token": "room",
+          "delta_logit": -0.782
+        }
+      ]
+    },
+    "Arrest": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "Yes",
+          "delta_logit": 1.043
+        },
+        {
+          "token": "collision",
+          "delta_logit": 0.824
+        },
+        {
+          "token": "Police",
+          "delta_logit": 0.819
+        },
+        {
+          "token": "abnormal",
+          "delta_logit": 0.744
+        },
+        {
+          "token": "incident",
+          "delta_logit": 0.739
+        },
+        {
+          "token": "anomaly",
+          "delta_logit": 0.702
+        },
+        {
+          "token": "criminal",
+          "delta_logit": 0.656
+        },
+        {
+          "token": "knife",
+          "delta_logit": 0.636
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "nothing",
+          "delta_logit": -1.236
+        },
+        {
+          "token": "no",
+          "delta_logit": -1.138
+        },
+        {
+          "token": "Empty",
+          "delta_logit": -0.949
+        },
+        {
+          "token": "customer",
+          "delta_logit": -0.805
+        },
+        {
+          "token": "Still",
+          "delta_logit": -0.665
+        }
+      ]
+    },
+    "Arson": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "criminal",
+          "delta_logit": 1.196
+        },
+        {
+          "token": "fire",
+          "delta_logit": 0.869
+        },
+        {
+          "token": "incident",
+          "delta_logit": 0.797
+        },
+        {
+          "token": "Crime",
+          "delta_logit": 0.69
+        },
+        {
+          "token": "gun",
+          "delta_logit": 0.685
+        },
+        {
+          "token": "suspicious",
+          "delta_logit": 0.613
+        },
+        {
+          "token": "smoke",
+          "delta_logit": 0.602
+        },
+        {
+          "token": "knife",
+          "delta_logit": 0.59
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "no",
+          "delta_logit": -2.778
+        },
+        {
+          "token": "nothing",
+          "delta_logit": -1.506
+        },
+        {
+          "token": "none",
+          "delta_logit": -1.391
+        },
+        {
+          "token": "customer",
+          "delta_logit": -1.051
+        },
+        {
+          "token": "Ordinary",
+          "delta_logit": -1.035
+        }
+      ]
+    },
+    "Assault": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "incident",
+          "delta_logit": 1.196
+        },
+        {
+          "token": "Illegal",
+          "delta_logit": 1.114
+        },
+        {
+          "token": "Criminal",
+          "delta_logit": 0.922
+        },
+        {
+          "token": "knife",
+          "delta_logit": 0.764
+        },
+        {
+          "token": "Assault",
+          "delta_logit": 0.762
+        },
+        {
+          "token": "collision",
+          "delta_logit": 0.68
+        },
+        {
+          "token": "Accident",
+          "delta_logit": 0.583
+        },
+        {
+          "token": "Damage",
+          "delta_logit": 0.515
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "no",
+          "delta_logit": -3.571
+        },
+        {
+          "token": "nothing",
+          "delta_logit": -2.65
+        },
+        {
+          "token": "empty",
+          "delta_logit": -1.307
+        },
+        {
+          "token": "still",
+          "delta_logit": -1.294
+        },
+        {
+          "token": "traffic",
+          "delta_logit": -1.138
+        }
+      ]
+    },
+    "Burglary": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "criminal",
+          "delta_logit": 1.007
+        },
+        {
+          "token": "Police",
+          "delta_logit": 0.835
+        },
+        {
+          "token": "anomaly",
+          "delta_logit": 0.815
+        },
+        {
+          "token": "unusual",
+          "delta_logit": 0.795
+        },
+        {
+          "token": "suspicious",
+          "delta_logit": 0.751
+        },
+        {
+          "token": "abnormal",
+          "delta_logit": 0.669
+        },
+        {
+          "token": "knife",
+          "delta_logit": 0.611
+        },
+        {
+          "token": "Crime",
+          "delta_logit": 0.602
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "nothing",
+          "delta_logit": -0.882
+        },
+        {
+          "token": "no",
+          "delta_logit": -0.761
+        },
+        {
+          "token": "traffic",
+          "delta_logit": -0.702
+        },
+        {
+          "token": "office",
+          "delta_logit": -0.671
+        },
+        {
+          "token": "Waiting",
+          "delta_logit": -0.486
+        }
+      ]
+    },
+    "Explosion": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "fire",
+          "delta_logit": 0.902
+        },
+        {
+          "token": "chaos",
+          "delta_logit": 0.871
+        },
+        {
+          "token": "incident",
+          "delta_logit": 0.797
+        },
+        {
+          "token": "Crime",
+          "delta_logit": 0.742
+        },
+        {
+          "token": "yes",
+          "delta_logit": 0.728
+        },
+        {
+          "token": "smoke",
+          "delta_logit": 0.726
+        },
+        {
+          "token": "criminal",
+          "delta_logit": 0.712
+        },
+        {
+          "token": "emergency",
+          "delta_logit": 0.683
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "no",
+          "delta_logit": -2.507
+        },
+        {
+          "token": "nothing",
+          "delta_logit": -1.269
+        },
+        {
+          "token": "Ordinary",
+          "delta_logit": -0.993
+        },
+        {
+          "token": "none",
+          "delta_logit": -0.933
+        },
+        {
+          "token": "Empty",
+          "delta_logit": -0.899
+        }
+      ]
+    },
+    "Fighting": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "incident",
+          "delta_logit": 1.264
+        },
+        {
+          "token": "collision",
+          "delta_logit": 1.093
+        },
+        {
+          "token": "Criminal",
+          "delta_logit": 1.055
+        },
+        {
+          "token": "Yes",
+          "delta_logit": 1.049
+        },
+        {
+          "token": "accident",
+          "delta_logit": 1.03
+        },
+        {
+          "token": "Illegal",
+          "delta_logit": 0.983
+        },
+        {
+          "token": "Assault",
+          "delta_logit": 0.885
+        },
+        {
+          "token": "violent",
+          "delta_logit": 0.77
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "nothing",
+          "delta_logit": -2.595
+        },
+        {
+          "token": "no",
+          "delta_logit": -2.189
+        },
+        {
+          "token": "empty",
+          "delta_logit": -1.295
+        },
+        {
+          "token": "customer",
+          "delta_logit": -1.072
+        },
+        {
+          "token": "Still",
+          "delta_logit": -0.961
+        }
+      ]
+    },
+    "RoadAccidents": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "yes",
+          "delta_logit": 1.815
+        },
+        {
+          "token": "collision",
+          "delta_logit": 1.182
+        },
+        {
+          "token": "police",
+          "delta_logit": 0.926
+        },
+        {
+          "token": "fire",
+          "delta_logit": 0.91
+        },
+        {
+          "token": "accident",
+          "delta_logit": 0.906
+        },
+        {
+          "token": "hit",
+          "delta_logit": 0.886
+        },
+        {
+          "token": "fall",
+          "delta_logit": 0.872
+        },
+        {
+          "token": "crash",
+          "delta_logit": 0.836
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "No",
+          "delta_logit": -2.081
+        },
+        {
+          "token": "nothing",
+          "delta_logit": -1.699
+        },
+        {
+          "token": "Customer",
+          "delta_logit": -1.081
+        },
+        {
+          "token": "Walking",
+          "delta_logit": -1.059
+        },
+        {
+          "token": "Empty",
+          "delta_logit": -0.955
+        }
+      ]
+    },
+    "Robbery": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "knife",
+          "delta_logit": 1.017
+        },
+        {
+          "token": "criminal",
+          "delta_logit": 0.988
+        },
+        {
+          "token": "Police",
+          "delta_logit": 0.963
+        },
+        {
+          "token": "violent",
+          "delta_logit": 0.902
+        },
+        {
+          "token": "Illegal",
+          "delta_logit": 0.9
+        },
+        {
+          "token": "collision",
+          "delta_logit": 0.64
+        },
+        {
+          "token": "incident",
+          "delta_logit": 0.629
+        },
+        {
+          "token": "Crime",
+          "delta_logit": 0.616
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "nothing",
+          "delta_logit": -1.429
+        },
+        {
+          "token": "no",
+          "delta_logit": -1.242
+        },
+        {
+          "token": "empty",
+          "delta_logit": -0.92
+        },
+        {
+          "token": "traffic",
+          "delta_logit": -0.761
+        },
+        {
+          "token": "office",
+          "delta_logit": -0.684
+        }
+      ]
+    },
+    "Shooting": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "criminal",
+          "delta_logit": 1.089
+        },
+        {
+          "token": "incident",
+          "delta_logit": 0.989
+        },
+        {
+          "token": "unusual",
+          "delta_logit": 0.974
+        },
+        {
+          "token": "anomaly",
+          "delta_logit": 0.88
+        },
+        {
+          "token": "Illegal",
+          "delta_logit": 0.855
+        },
+        {
+          "token": "collision",
+          "delta_logit": 0.835
+        },
+        {
+          "token": "knife",
+          "delta_logit": 0.821
+        },
+        {
+          "token": "abnormal",
+          "delta_logit": 0.807
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "nothing",
+          "delta_logit": -2.111
+        },
+        {
+          "token": "no",
+          "delta_logit": -1.756
+        },
+        {
+          "token": "still",
+          "delta_logit": -0.854
+        },
+        {
+          "token": "Empty",
+          "delta_logit": -0.788
+        },
+        {
+          "token": "customer",
+          "delta_logit": -0.755
+        }
+      ]
+    },
+    "Shoplifting": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "knife",
+          "delta_logit": 0.978
+        },
+        {
+          "token": "Police",
+          "delta_logit": 0.861
+        },
+        {
+          "token": "anomaly",
+          "delta_logit": 0.853
+        },
+        {
+          "token": "criminal",
+          "delta_logit": 0.819
+        },
+        {
+          "token": "Yes",
+          "delta_logit": 0.813
+        },
+        {
+          "token": "theft",
+          "delta_logit": 0.709
+        },
+        {
+          "token": "unusual",
+          "delta_logit": 0.684
+        },
+        {
+          "token": "collision",
+          "delta_logit": 0.671
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "traffic",
+          "delta_logit": -1.193
+        },
+        {
+          "token": "nothing",
+          "delta_logit": -0.964
+        },
+        {
+          "token": "still",
+          "delta_logit": -0.72
+        },
+        {
+          "token": "Street",
+          "delta_logit": -0.679
+        },
+        {
+          "token": "office",
+          "delta_logit": -0.608
+        }
+      ]
+    },
+    "Stealing": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "Police",
+          "delta_logit": 1.348
+        },
+        {
+          "token": "criminal",
+          "delta_logit": 1.318
+        },
+        {
+          "token": "knife",
+          "delta_logit": 1.134
+        },
+        {
+          "token": "incident",
+          "delta_logit": 1.002
+        },
+        {
+          "token": "suspicious",
+          "delta_logit": 0.958
+        },
+        {
+          "token": "unusual",
+          "delta_logit": 0.953
+        },
+        {
+          "token": "Illegal",
+          "delta_logit": 0.93
+        },
+        {
+          "token": "Crime",
+          "delta_logit": 0.829
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "no",
+          "delta_logit": -1.818
+        },
+        {
+          "token": "nothing",
+          "delta_logit": -1.797
+        },
+        {
+          "token": "office",
+          "delta_logit": -0.961
+        },
+        {
+          "token": "customer",
+          "delta_logit": -0.852
+        },
+        {
+          "token": "Waiting",
+          "delta_logit": -0.704
+        }
+      ]
+    },
+    "Vandalism": {
+      "top_firing_anomaly_concepts": [
+        {
+          "token": "unusual",
+          "delta_logit": 1.257
+        },
+        {
+          "token": "abnormal",
+          "delta_logit": 1.11
+        },
+        {
+          "token": "Yes",
+          "delta_logit": 1.054
+        },
+        {
+          "token": "criminal",
+          "delta_logit": 1.012
+        },
+        {
+          "token": "anomaly",
+          "delta_logit": 0.98
+        },
+        {
+          "token": "theft",
+          "delta_logit": 0.841
+        },
+        {
+          "token": "thief",
+          "delta_logit": 0.784
+        },
+        {
+          "token": "suspicious",
+          "delta_logit": 0.742
+        }
+      ],
+      "most_suppressed_normal_concepts": [
+        {
+          "token": "nothing",
+          "delta_logit": -1.075
+        },
+        {
+          "token": "no",
+          "delta_logit": -0.88
+        },
+        {
+          "token": "none",
+          "delta_logit": -0.685
+        },
+        {
+          "token": "office",
+          "delta_logit": -0.651
+        },
+        {
+          "token": "traffic",
+          "delta_logit": -0.599
+        }
+      ]
+    }
+  },
+  "qualitative_case_studies": {
+    "Arson": {
+      "video_id": "Arson011_x264",
+      "frames": 1266,
+      "segments": 53,
+      "gt_intervals_frames": [
+        [
+          149,
+          420
+        ],
+        [
+          679,
+          1266
+        ]
+      ],
+      "gt_seg_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "peak_event_seg": 9,
+      "peak_event_top_concepts": [
+        {
+          "token": "incident",
+          "type": "anom",
+          "delta": 1.4
+        },
+        {
+          "token": "usual",
+          "type": "norm",
+          "delta": 1.22
+        },
+        {
+          "token": "collision",
+          "type": "anom",
+          "delta": 1.21
+        },
+        {
+          "token": "yes",
+          "type": "anom",
+          "delta": 1.2
+        },
+        {
+          "token": "Criminal",
+          "type": "anom",
+          "delta": 1.19
+        }
+      ],
+      "calm_bg_seg": 20,
+      "calm_bg_top_concepts": [
+        {
+          "token": "Yes",
+          "type": "anom",
+          "delta": 3.41
+        },
+        {
+          "token": "abnormal",
+          "type": "anom",
+          "delta": 1.87
+        },
+        {
+          "token": "unusual",
+          "type": "anom",
+          "delta": 1.8
+        },
+        {
+          "token": "anomaly",
+          "type": "anom",
+          "delta": 1.61
+        },
+        {
+          "token": "Room",
+          "type": "norm",
+          "delta": 1.4
+        }
+      ],
+      "curve_R5_base": [
+        0.8424,
+        0.7893,
+        0.9428,
+        0.9688,
+        0.835,
+        0.9829,
+        0.9838,
+        0.9889,
+        0.9807,
+        0.9632,
+        0.9804,
+        0.9528,
+        0.9879,
+        0.9587,
+        0.8712,
+        0.961,
+        0.8371,
+        0.9674,
+        0.9093,
+        0.9284,
+        0.8533,
+        0.9457,
+        0.8633,
+        0.92,
+        0.925,
+        0.8783,
+        0.8633,
+        0.9857,
+        0.9698,
+        0.6185,
+        0.9612,
+        0.9608,
+        0.9401,
+        0.9918,
+        0.9796,
+        0.9627,
+        0.6491,
+        0.9273,
+        0.6913,
+        0.9197,
+        0.7101,
+        0.9082,
+        0.9716,
+        0.9916,
+        0.9558,
+        0.8766,
+        0.9132,
+        0.9351,
+        0.9838,
+        0.9445,
+        0.7497,
+        0.9724,
+        0.903
+      ],
+      "curve_R5_ftap": [
+        0.9174,
+        0.925,
+        0.9431,
+        0.9587,
+        0.954,
+        0.9736,
+        0.9738,
+        0.9742,
+        0.9747,
+        0.974,
+        0.9722,
+        0.9693,
+        0.9673,
+        0.9634,
+        0.958,
+        0.9547,
+        0.9502,
+        0.944,
+        0.923,
+        0.923,
+        0.9208,
+        0.9248,
+        0.9204,
+        0.9321,
+        0.9296,
+        0.934,
+        0.9335,
+        0.9529,
+        0.9574,
+        0.9481,
+        0.9589,
+        0.9589,
+        0.9608,
+        0.9574,
+        0.9529,
+        0.9466,
+        0.9362,
+        0.9352,
+        0.9229,
+        0.9321,
+        0.9289,
+        0.9328,
+        0.94,
+        0.9436,
+        0.9452,
+        0.9456,
+        0.947,
+        0.9467,
+        0.9495,
+        0.9473,
+        0.9438,
+        0.9546,
+        0.9569
+      ],
+      "curve_Gated_LASP_VAD": [
+        0.8163,
+        0.8478,
+        0.9074,
+        0.9518,
+        0.9428,
+        0.9822,
+        0.9836,
+        0.9847,
+        0.9863,
+        0.9867,
+        0.9858,
+        0.9837,
+        0.9824,
+        0.9786,
+        0.9742,
+        0.9687,
+        0.9632,
+        0.9311,
+        0.8147,
+        0.8188,
+        0.8102,
+        0.8357,
+        0.8161,
+        0.8723,
+        0.8662,
+        0.8859,
+        0.8924,
+        0.9507,
+        0.9642,
+        0.9576,
+        0.9697,
+        0.9703,
+        0.9729,
+        0.9712,
+        0.9678,
+        0.9632,
+        0.9546,
+        0.954,
+        0.9433,
+        0.9521,
+        0.9493,
+        0.9524,
+        0.9586,
+        0.961,
+        0.9617,
+        0.9608,
+        0.9608,
+        0.9596,
+        0.9603,
+        0.9574,
+        0.9533,
+        0.9574,
+        0.9524
+      ],
+      "curve_zs_centered": [
+        -1.3851,
+        -0.837,
+        -0.7542,
+        -0.456,
+        -0.7551,
+        0.9506,
+        0.8441,
+        0.5746,
+        0.2498,
+        0.695,
+        0.5619,
+        0.7318,
+        0.5537,
+        0.3416,
+        0.0518,
+        0.4536,
+        0.125,
+        0.573,
+        -1.5334,
+        -1.1039,
+        -0.8396,
+        -0.6945,
+        -1.2015,
+        -0.4515,
+        -0.8381,
+        -0.9895,
+        -1.1007,
+        0.9405,
+        0.9486,
+        -0.2173,
+        0.482,
+        0.3052,
+        -0.3249,
+        0.7269,
+        0.3935,
+        0.5452,
+        -0.0147,
+        0.2342,
+        -0.4006,
+        0.3503,
+        0.4708,
+        -0.0754,
+        0.4882,
+        0.8749,
+        0.42,
+        -0.0072,
+        0.098,
+        -0.2915,
+        0.5563,
+        0.5243,
+        -0.0874,
+        0.0226,
+        -0.7289
+      ]
+    },
+    "Explosion": {
+      "video_id": "Explosion010_x264",
+      "frames": 2498,
+      "segments": 105,
+      "gt_intervals_frames": [
+        [
+          284,
+          1080
+        ]
+      ],
+      "gt_seg_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_event_seg": 12,
+      "peak_event_top_concepts": [
+        {
+          "token": "yes",
+          "type": "anom",
+          "delta": 3.17
+        },
+        {
+          "token": "blast",
+          "type": "anom",
+          "delta": 1.96
+        },
+        {
+          "token": "violent",
+          "type": "anom",
+          "delta": 1.59
+        },
+        {
+          "token": "Gun",
+          "type": "anom",
+          "delta": 1.57
+        },
+        {
+          "token": "usual",
+          "type": "norm",
+          "delta": 1.55
+        }
+      ],
+      "calm_bg_seg": 104,
+      "calm_bg_top_concepts": [
+        {
+          "token": "Yes",
+          "type": "anom",
+          "delta": 2.74
+        },
+        {
+          "token": "none",
+          "type": "norm",
+          "delta": 2.73
+        },
+        {
+          "token": "Street",
+          "type": "norm",
+          "delta": 2.7
+        },
+        {
+          "token": "safe",
+          "type": "norm",
+          "delta": 2.67
+        },
+        {
+          "token": "Quiet",
+          "type": "norm",
+          "delta": 2.63
+        }
+      ],
+      "curve_R5_base": [
+        0.0051,
+        0.0044,
+        0.0017,
+        0.0042,
+        0.0419,
+        0.4306,
+        0.6318,
+        0.7239,
+        0.7617,
+        0.8097,
+        0.8384,
+        0.8699,
+        0.9214,
+        0.708,
+        0.6275,
+        0.6986,
+        0.7868,
+        0.5696,
+        0.5415,
+        0.36,
+        0.6099,
+        0.6679,
+        0.7197,
+        0.7802,
+        0.6575,
+        0.869,
+        0.7637,
+        0.8993,
+        0.8305,
+        0.5358,
+        0.7625,
+        0.8514,
+        0.8573,
+        0.8706,
+        0.7435,
+        0.3554,
+        0.1123,
+        0.1436,
+        0.069,
+        0.1016,
+        0.2623,
+        0.2686,
+        0.1962,
+        0.1485,
+        0.1876,
+        0.2664,
+        0.2222,
+        0.3143,
+        0.3291,
+        0.071,
+        0.168,
+        0.0858,
+        0.0936,
+        0.0916,
+        0.1805,
+        0.2043,
+        0.0677,
+        0.0628,
+        0.0822,
+        0.1701,
+        0.2571,
+        0.5183,
+        0.5747,
+        0.9044,
+        0.8816,
+        0.8947,
+        0.9302,
+        0.9396,
+        0.9279,
+        0.9433,
+        0.8925,
+        0.7063,
+        0.5746,
+        0.7133,
+        0.7424,
+        0.8507,
+        0.8271,
+        0.718,
+        0.724,
+        0.605,
+        0.9128,
+        0.8002,
+        0.8305,
+        0.9205,
+        0.8222,
+        0.7819,
+        0.5568,
+        0.8738,
+        0.6061,
+        0.8472,
+        0.8232,
+        0.805,
+        0.9122,
+        0.8401,
+        0.9159,
+        0.9265,
+        0.8968,
+        0.952,
+        0.9107,
+        0.1308,
+        0.0143,
+        0.0021,
+        0.0063,
+        0.0032,
+        0.0072
+      ],
+      "curve_R5_ftap": [
+        0.0114,
+        0.0147,
+        0.0192,
+        0.0293,
+        0.1227,
+        0.2963,
+        0.3897,
+        0.4967,
+        0.5798,
+        0.6601,
+        0.7179,
+        0.7575,
+        0.7735,
+        0.7038,
+        0.6934,
+        0.678,
+        0.6682,
+        0.6593,
+        0.6557,
+        0.6574,
+        0.671,
+        0.6854,
+        0.7021,
+        0.7243,
+        0.7407,
+        0.7602,
+        0.7692,
+        0.7745,
+        0.7728,
+        0.7655,
+        0.7528,
+        0.7296,
+        0.6746,
+        0.6394,
+        0.5812,
+        0.4806,
+        0.3148,
+        0.274,
+        0.2169,
+        0.205,
+        0.209,
+        0.198,
+        0.1947,
+        0.1936,
+        0.1926,
+        0.1881,
+        0.1822,
+        0.1833,
+        0.168,
+        0.1497,
+        0.1436,
+        0.1335,
+        0.129,
+        0.1231,
+        0.1252,
+        0.1239,
+        0.1216,
+        0.1245,
+        0.1334,
+        0.1709,
+        0.2841,
+        0.6778,
+        0.7991,
+        0.8232,
+        0.8483,
+        0.8669,
+        0.8792,
+        0.8857,
+        0.8879,
+        0.8557,
+        0.8292,
+        0.8141,
+        0.8006,
+        0.7936,
+        0.787,
+        0.7847,
+        0.7853,
+        0.7874,
+        0.7911,
+        0.7989,
+        0.8067,
+        0.8077,
+        0.811,
+        0.8128,
+        0.8121,
+        0.8121,
+        0.8114,
+        0.8167,
+        0.8216,
+        0.8299,
+        0.8388,
+        0.8485,
+        0.858,
+        0.8622,
+        0.8629,
+        0.8707,
+        0.8638,
+        0.8546,
+        0.8337,
+        0.107,
+        0.0187,
+        0.0136,
+        0.0093,
+        0.0087,
+        0.0081
+      ],
+      "curve_Gated_LASP_VAD": [
+        0.0138,
+        0.0186,
+        0.0252,
+        0.0413,
+        0.2075,
+        0.4961,
+        0.6197,
+        0.7343,
+        0.8059,
+        0.8625,
+        0.8962,
+        0.9153,
+        0.911,
+        0.7677,
+        0.7402,
+        0.6996,
+        0.6723,
+        0.6428,
+        0.6239,
+        0.6145,
+        0.6265,
+        0.6397,
+        0.658,
+        0.6871,
+        0.7073,
+        0.7354,
+        0.7486,
+        0.7593,
+        0.7619,
+        0.759,
+        0.7501,
+        0.7302,
+        0.6767,
+        0.6427,
+        0.5834,
+        0.4763,
+        0.3023,
+        0.2588,
+        0.1995,
+        0.186,
+        0.1882,
+        0.1762,
+        0.1721,
+        0.1705,
+        0.1693,
+        0.1652,
+        0.1598,
+        0.163,
+        0.1488,
+        0.1315,
+        0.1267,
+        0.1179,
+        0.1148,
+        0.1099,
+        0.1137,
+        0.1142,
+        0.1132,
+        0.1184,
+        0.1312,
+        0.1866,
+        0.3725,
+        0.854,
+        0.9328,
+        0.9424,
+        0.9528,
+        0.9598,
+        0.9622,
+        0.9623,
+        0.9593,
+        0.9015,
+        0.8361,
+        0.7976,
+        0.7628,
+        0.7474,
+        0.7341,
+        0.7307,
+        0.7356,
+        0.7436,
+        0.7608,
+        0.7712,
+        0.789,
+        0.7898,
+        0.7977,
+        0.8037,
+        0.806,
+        0.8114,
+        0.8147,
+        0.8282,
+        0.8368,
+        0.8507,
+        0.8642,
+        0.8769,
+        0.8882,
+        0.895,
+        0.8986,
+        0.9076,
+        0.9051,
+        0.9015,
+        0.8879,
+        0.131,
+        0.0207,
+        0.0148,
+        0.0098,
+        0.0092,
+        0.0083
+      ],
+      "curve_zs_centered": [
+        0.6309,
+        0.8034,
+        -0.3253,
+        -1.9647,
+        0.8248,
+        1.9106,
+        0.7948,
+        0.8325,
+        1.0872,
+        1.2799,
+        1.1119,
+        1.3126,
+        1.7871,
+        0.4476,
+        0.2939,
+        -0.0809,
+        -0.1792,
+        -0.3064,
+        -0.6352,
+        -0.7078,
+        -0.3517,
+        -0.2909,
+        -0.4885,
+        0.2571,
+        -0.537,
+        0.2247,
+        -0.2018,
+        -0.1064,
+        -0.1302,
+        -0.1489,
+        -0.1869,
+        0.2349,
+        0.1684,
+        0.3058,
+        -0.0012,
+        -0.1958,
+        -0.8223,
+        -0.8093,
+        -0.8011,
+        -0.4577,
+        -0.5249,
+        -0.3458,
+        -0.7899,
+        -0.9095,
+        -0.5374,
+        -0.6254,
+        -0.642,
+        0.2565,
+        -0.3213,
+        -1.6367,
+        -0.8355,
+        -1.2621,
+        -1.1241,
+        -1.2922,
+        -0.2725,
+        -0.5936,
+        -1.2144,
+        -1.3691,
+        -1.6419,
+        -0.4321,
+        1.5207,
+        1.3332,
+        1.4981,
+        1.1305,
+        0.6749,
+        1.2195,
+        1.2859,
+        1.3058,
+        1.2136,
+        0.6353,
+        -0.2872,
+        -0.4515,
+        -0.9344,
+        -0.7639,
+        -0.5735,
+        -0.2703,
+        -0.2194,
+        -0.6964,
+        0.359,
+        -0.4291,
+        1.0017,
+        -0.6788,
+        -0.1199,
+        0.0154,
+        -0.3019,
+        -0.1467,
+        -0.5782,
+        0.726,
+        -0.5965,
+        0.2863,
+        0.2381,
+        0.5531,
+        -0.0056,
+        0.1242,
+        0.2823,
+        0.0494,
+        0.2428,
+        1.001,
+        0.3903,
+        1.7483,
+        0.5086,
+        0.3994,
+        -1.7722,
+        0.696,
+        -0.0787
+      ]
+    },
+    "Fighting": {
+      "video_id": "Fighting042_x264",
+      "frames": 2237,
+      "segments": 94,
+      "gt_intervals_frames": [
+        [
+          289,
+          1200
+        ]
+      ],
+      "gt_seg_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_event_seg": 22,
+      "peak_event_top_concepts": [
+        {
+          "token": "unusual",
+          "type": "anom",
+          "delta": 3.05
+        },
+        {
+          "token": "anomaly",
+          "type": "anom",
+          "delta": 2.47
+        },
+        {
+          "token": "Yes",
+          "type": "anom",
+          "delta": 2.41
+        },
+        {
+          "token": "abnormal",
+          "type": "anom",
+          "delta": 2.11
+        },
+        {
+          "token": "Police",
+          "type": "anom",
+          "delta": 2.1
+        }
+      ],
+      "calm_bg_seg": 1,
+      "calm_bg_top_concepts": [
+        {
+          "token": "Yes",
+          "type": "anom",
+          "delta": 1.92
+        },
+        {
+          "token": "unusual",
+          "type": "anom",
+          "delta": 1.85
+        },
+        {
+          "token": "No",
+          "type": "norm",
+          "delta": 1.67
+        },
+        {
+          "token": "abnormal",
+          "type": "anom",
+          "delta": 1.6
+        },
+        {
+          "token": "walking",
+          "type": "norm",
+          "delta": 1.23
+        }
+      ],
+      "curve_R5_base": [
+        0.3953,
+        0.1909,
+        0.1267,
+        0.3074,
+        0.5498,
+        0.271,
+        0.4072,
+        0.3915,
+        0.5499,
+        0.3696,
+        0.2477,
+        0.8253,
+        0.9341,
+        0.9827,
+        0.847,
+        0.8546,
+        0.951,
+        0.9561,
+        0.9857,
+        0.9767,
+        0.9643,
+        0.949,
+        0.9901,
+        0.9951,
+        0.9819,
+        0.9354,
+        0.9172,
+        0.9389,
+        0.9293,
+        0.9578,
+        0.9902,
+        0.9897,
+        0.9959,
+        0.9931,
+        0.9676,
+        0.959,
+        0.9483,
+        0.8725,
+        0.6974,
+        0.7641,
+        0.8899,
+        0.7839,
+        0.9481,
+        0.9533,
+        0.9577,
+        0.9582,
+        0.9061,
+        0.8368,
+        0.9478,
+        0.9864,
+        0.9706,
+        0.9827,
+        0.9709,
+        0.9355,
+        0.9731,
+        0.8315,
+        0.8143,
+        0.6845,
+        0.3598,
+        0.5312,
+        0.8415,
+        0.7941,
+        0.9286,
+        0.8286,
+        0.5723,
+        0.35,
+        0.4887,
+        0.5332,
+        0.8196,
+        0.8182,
+        0.4513,
+        0.4742,
+        0.6651,
+        0.4092,
+        0.9039,
+        0.951,
+        0.8676,
+        0.9454,
+        0.6815,
+        0.4618,
+        0.5215,
+        0.7608,
+        0.9394,
+        0.9793,
+        0.9848,
+        0.8921,
+        0.6558,
+        0.9215,
+        0.8501,
+        0.699,
+        0.6192,
+        0.6545,
+        0.7519,
+        0.7309
+      ],
+      "curve_R5_ftap": [
+        0.3099,
+        0.3021,
+        0.3115,
+        0.3443,
+        0.363,
+        0.3955,
+        0.4411,
+        0.5027,
+        0.566,
+        0.6461,
+        0.7229,
+        0.7991,
+        0.8471,
+        0.8866,
+        0.9099,
+        0.9265,
+        0.947,
+        0.9584,
+        0.9635,
+        0.9678,
+        0.9706,
+        0.9719,
+        0.9739,
+        0.9744,
+        0.9729,
+        0.9712,
+        0.9722,
+        0.9716,
+        0.9734,
+        0.9745,
+        0.9768,
+        0.9767,
+        0.9762,
+        0.9729,
+        0.9662,
+        0.9584,
+        0.9491,
+        0.9387,
+        0.9285,
+        0.9185,
+        0.9164,
+        0.911,
+        0.9224,
+        0.9309,
+        0.9347,
+        0.9412,
+        0.9445,
+        0.949,
+        0.9526,
+        0.9553,
+        0.9568,
+        0.9509,
+        0.9404,
+        0.9364,
+        0.918,
+        0.8791,
+        0.8652,
+        0.8256,
+        0.7773,
+        0.7839,
+        0.767,
+        0.7451,
+        0.7333,
+        0.7124,
+        0.6853,
+        0.6669,
+        0.671,
+        0.6637,
+        0.6744,
+        0.6723,
+        0.6781,
+        0.6885,
+        0.7219,
+        0.7331,
+        0.8222,
+        0.8081,
+        0.8074,
+        0.8341,
+        0.8277,
+        0.833,
+        0.8494,
+        0.8655,
+        0.8808,
+        0.8947,
+        0.8967,
+        0.8809,
+        0.8327,
+        0.8641,
+        0.8545,
+        0.8215,
+        0.7999,
+        0.7781,
+        0.7756,
+        0.745
+      ],
+      "curve_Gated_LASP_VAD": [
+        0.2668,
+        0.2487,
+        0.2543,
+        0.2849,
+        0.2947,
+        0.3421,
+        0.3933,
+        0.4891,
+        0.5608,
+        0.6735,
+        0.7712,
+        0.8489,
+        0.8927,
+        0.9284,
+        0.9467,
+        0.9587,
+        0.9726,
+        0.9794,
+        0.9822,
+        0.9841,
+        0.9855,
+        0.9855,
+        0.9864,
+        0.9858,
+        0.9841,
+        0.9818,
+        0.9819,
+        0.9808,
+        0.982,
+        0.9827,
+        0.9843,
+        0.9843,
+        0.9844,
+        0.9818,
+        0.9762,
+        0.969,
+        0.9607,
+        0.9505,
+        0.941,
+        0.9295,
+        0.9298,
+        0.9227,
+        0.9426,
+        0.9547,
+        0.9593,
+        0.9668,
+        0.9702,
+        0.9744,
+        0.9773,
+        0.9795,
+        0.9808,
+        0.9756,
+        0.9661,
+        0.9632,
+        0.9427,
+        0.8945,
+        0.8783,
+        0.8209,
+        0.746,
+        0.7636,
+        0.7353,
+        0.7038,
+        0.6888,
+        0.6565,
+        0.6115,
+        0.5777,
+        0.5828,
+        0.5643,
+        0.5734,
+        0.5585,
+        0.5709,
+        0.5836,
+        0.6403,
+        0.7372,
+        0.8583,
+        0.8095,
+        0.8005,
+        0.8468,
+        0.8351,
+        0.8416,
+        0.864,
+        0.8831,
+        0.8943,
+        0.9024,
+        0.8955,
+        0.8598,
+        0.7697,
+        0.8274,
+        0.8089,
+        0.7495,
+        0.7081,
+        0.6663,
+        0.6596,
+        0.5962
+      ],
+      "curve_zs_centered": [
+        0.114,
+        -0.6543,
+        -0.715,
+        -0.5636,
+        -1.3994,
+        -0.8347,
+        -0.7158,
+        0.3435,
+        -0.2831,
+        -0.1676,
+        0.1016,
+        0.6785,
+        -0.0218,
+        0.8046,
+        0.1692,
+        0.4605,
+        0.8453,
+        0.5524,
+        0.7002,
+        0.2482,
+        0.7657,
+        0.1609,
+        0.9703,
+        0.6498,
+        0.4708,
+        0.0654,
+        0.0575,
+        -0.0364,
+        -0.0259,
+        0.4831,
+        0.1446,
+        -0.1683,
+        1.03,
+        0.7348,
+        0.2869,
+        0.1446,
+        0.2965,
+        -0.0613,
+        0.1494,
+        -0.5168,
+        -0.0895,
+        -0.7912,
+        0.4356,
+        0.6025,
+        0.3859,
+        0.4853,
+        0.6203,
+        0.3113,
+        0.3963,
+        1.0227,
+        0.8994,
+        0.5689,
+        0.5554,
+        1.3593,
+        0.185,
+        -0.4057,
+        -0.0732,
+        -0.6811,
+        -1.4854,
+        0.1675,
+        -0.3323,
+        -0.5319,
+        0.7489,
+        0.0862,
+        -0.8434,
+        -1.3148,
+        -0.2009,
+        -0.6764,
+        -0.1827,
+        -1.0327,
+        -0.921,
+        -1.3691,
+        -0.792,
+        0.7123,
+        1.126,
+        0.3163,
+        -0.5872,
+        0.7929,
+        -0.6364,
+        -0.6697,
+        -0.1003,
+        0.8045,
+        0.4488,
+        0.4195,
+        0.0325,
+        -0.4081,
+        -0.9083,
+        -0.0573,
+        -0.4024,
+        -0.1798,
+        -0.7796,
+        -0.5826,
+        -0.6852,
+        -1.0279
+      ]
+    },
+    "RoadAccidents": {
+      "video_id": "RoadAccidents016_x264",
+      "frames": 2192,
+      "segments": 92,
+      "gt_intervals_frames": [
+        [
+          529,
+          720
+        ]
+      ],
+      "gt_seg_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_event_seg": 26,
+      "peak_event_top_concepts": [
+        {
+          "token": "police",
+          "type": "anom",
+          "delta": 2.21
+        },
+        {
+          "token": "yes",
+          "type": "anom",
+          "delta": 1.56
+        },
+        {
+          "token": "Traffic",
+          "type": "norm",
+          "delta": 1.07
+        },
+        {
+          "token": "road",
+          "type": "norm",
+          "delta": 1.01
+        },
+        {
+          "token": "driving",
+          "type": "norm",
+          "delta": 0.96
+        }
+      ],
+      "calm_bg_seg": 10,
+      "calm_bg_top_concepts": [
+        {
+          "token": "traffic",
+          "type": "norm",
+          "delta": 1.74
+        },
+        {
+          "token": "nothing",
+          "type": "norm",
+          "delta": 1.35
+        },
+        {
+          "token": "yes",
+          "type": "anom",
+          "delta": 1.17
+        },
+        {
+          "token": "Hit",
+          "type": "anom",
+          "delta": 0.97
+        },
+        {
+          "token": "Illegal",
+          "type": "anom",
+          "delta": 0.85
+        }
+      ],
+      "curve_R5_base": [
+        0.0465,
+        0.0216,
+        0.0344,
+        0.0289,
+        0.0104,
+        0.0429,
+        0.1064,
+        0.1339,
+        0.0338,
+        0.0079,
+        0.0134,
+        0.0188,
+        0.0176,
+        0.033,
+        0.0672,
+        0.0647,
+        0.0339,
+        0.044,
+        0.071,
+        0.0357,
+        0.0284,
+        0.0363,
+        0.0624,
+        0.0676,
+        0.6371,
+        0.6296,
+        0.8866,
+        0.4,
+        0.2088,
+        0.0952,
+        0.2777,
+        0.1542,
+        0.0518,
+        0.1887,
+        0.2476,
+        0.0991,
+        0.1335,
+        0.3436,
+        0.2294,
+        0.1048,
+        0.1567,
+        0.0608,
+        0.0278,
+        0.0588,
+        0.1408,
+        0.0408,
+        0.0347,
+        0.0984,
+        0.0715,
+        0.0459,
+        0.067,
+        0.0757,
+        0.0429,
+        0.153,
+        0.0827,
+        0.0575,
+        0.0451,
+        0.0419,
+        0.0655,
+        0.0585,
+        0.042,
+        0.053,
+        0.2136,
+        0.0499,
+        0.0184,
+        0.0527,
+        0.0668,
+        0.0354,
+        0.0365,
+        0.102,
+        0.04,
+        0.0876,
+        0.1244,
+        0.0425,
+        0.0141,
+        0.0522,
+        0.0327,
+        0.0432,
+        0.0435,
+        0.0316,
+        0.0266,
+        0.0313,
+        0.0338,
+        0.091,
+        0.1291,
+        0.0465,
+        0.0815,
+        0.0367,
+        0.0457,
+        0.0543,
+        0.0324,
+        0.0402
+      ],
+      "curve_R5_ftap": [
+        0.0313,
+        0.0307,
+        0.0312,
+        0.0307,
+        0.0298,
+        0.0316,
+        0.0317,
+        0.0329,
+        0.0294,
+        0.0282,
+        0.0283,
+        0.0289,
+        0.0301,
+        0.0324,
+        0.035,
+        0.038,
+        0.0414,
+        0.0466,
+        0.0529,
+        0.0606,
+        0.0742,
+        0.0915,
+        0.1146,
+        0.1402,
+        0.199,
+        0.2337,
+        0.2733,
+        0.2671,
+        0.2449,
+        0.2256,
+        0.2125,
+        0.197,
+        0.1765,
+        0.1708,
+        0.1593,
+        0.1498,
+        0.143,
+        0.1358,
+        0.125,
+        0.1135,
+        0.1023,
+        0.0911,
+        0.0816,
+        0.0746,
+        0.0699,
+        0.0662,
+        0.0637,
+        0.0638,
+        0.0634,
+        0.0631,
+        0.0635,
+        0.0644,
+        0.0635,
+        0.0646,
+        0.0627,
+        0.0617,
+        0.0603,
+        0.0586,
+        0.0577,
+        0.0571,
+        0.0558,
+        0.0552,
+        0.0545,
+        0.0531,
+        0.0515,
+        0.0516,
+        0.0514,
+        0.0511,
+        0.0511,
+        0.0507,
+        0.05,
+        0.0488,
+        0.0476,
+        0.0453,
+        0.0431,
+        0.0422,
+        0.041,
+        0.0404,
+        0.0404,
+        0.0411,
+        0.0421,
+        0.0439,
+        0.0458,
+        0.0483,
+        0.0502,
+        0.0502,
+        0.0512,
+        0.0505,
+        0.0502,
+        0.0489,
+        0.0472,
+        0.0462
+      ],
+      "curve_Gated_LASP_VAD": [
+        0.0317,
+        0.0312,
+        0.0318,
+        0.0312,
+        0.0303,
+        0.0324,
+        0.0325,
+        0.0339,
+        0.03,
+        0.0285,
+        0.0285,
+        0.0289,
+        0.0299,
+        0.0322,
+        0.0347,
+        0.0379,
+        0.0416,
+        0.0479,
+        0.056,
+        0.0663,
+        0.0855,
+        0.1108,
+        0.1455,
+        0.185,
+        0.2781,
+        0.3286,
+        0.3848,
+        0.3677,
+        0.3267,
+        0.2911,
+        0.2659,
+        0.2382,
+        0.2059,
+        0.1946,
+        0.1772,
+        0.1637,
+        0.1545,
+        0.1457,
+        0.1327,
+        0.1194,
+        0.1066,
+        0.0941,
+        0.0836,
+        0.076,
+        0.071,
+        0.0671,
+        0.0644,
+        0.0647,
+        0.0645,
+        0.0643,
+        0.0648,
+        0.0659,
+        0.065,
+        0.0663,
+        0.0642,
+        0.063,
+        0.0614,
+        0.0595,
+        0.0583,
+        0.0578,
+        0.0563,
+        0.0557,
+        0.0549,
+        0.0535,
+        0.0518,
+        0.0518,
+        0.0516,
+        0.0512,
+        0.0511,
+        0.0508,
+        0.0499,
+        0.0487,
+        0.0473,
+        0.045,
+        0.0428,
+        0.0418,
+        0.0406,
+        0.0399,
+        0.04,
+        0.0407,
+        0.0417,
+        0.0437,
+        0.0456,
+        0.0482,
+        0.0503,
+        0.0503,
+        0.0515,
+        0.0508,
+        0.0506,
+        0.0493,
+        0.0476,
+        0.0464
+      ],
+      "curve_zs_centered": [
+        0.313,
+        -0.3904,
+        -0.1753,
+        -0.1456,
+        -0.6714,
+        0.3414,
+        0.3493,
+        1.2131,
+        -0.3678,
+        -0.4272,
+        -0.5668,
+        -0.6658,
+        -0.7899,
+        -0.2918,
+        -0.3498,
+        -0.4262,
+        -0.668,
+        -0.2088,
+        -0.1879,
+        -0.5128,
+        -0.2265,
+        0.1899,
+        -0.1522,
+        -0.2419,
+        1.3028,
+        0.7554,
+        1.405,
+        1.049,
+        0.5665,
+        -0.0871,
+        0.5489,
+        0.1362,
+        0.3678,
+        0.4202,
+        0.302,
+        0.1164,
+        0.0085,
+        0.6473,
+        0.2314,
+        0.2499,
+        -0.0017,
+        0.1201,
+        0.0219,
+        -0.601,
+        0.0953,
+        -0.2313,
+        -0.5125,
+        0.5882,
+        0.1953,
+        -0.1382,
+        -0.4063,
+        0.359,
+        -0.4796,
+        1.0277,
+        0.0415,
+        0.0569,
+        0.0913,
+        0.0547,
+        -0.6054,
+        0.4884,
+        -0.2495,
+        0.2361,
+        0.2331,
+        -0.3273,
+        0.1846,
+        -0.2428,
+        0.2639,
+        -0.4503,
+        -0.1529,
+        0.3238,
+        -0.2146,
+        -0.0678,
+        -0.074,
+        0.147,
+        -0.2858,
+        -0.4327,
+        -0.235,
+        -0.3397,
+        -0.3175,
+        -0.1409,
+        -0.4281,
+        -0.3437,
+        -0.502,
+        0.0323,
+        0.4262,
+        -0.6325,
+        0.0437,
+        -0.246,
+        0.4594,
+        0.4484,
+        0.1264,
+        -0.367
+      ]
+    },
+    "Robbery": {
+      "video_id": "Robbery137_x264",
+      "frames": 2193,
+      "segments": 92,
+      "gt_intervals_frames": [
+        [
+          134,
+          1950
+        ]
+      ],
+      "gt_seg_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_event_seg": 62,
+      "peak_event_top_concepts": [
+        {
+          "token": "Yes",
+          "type": "anom",
+          "delta": 2.05
+        },
+        {
+          "token": "Police",
+          "type": "anom",
+          "delta": 1.68
+        },
+        {
+          "token": "knife",
+          "type": "anom",
+          "delta": 1.67
+        },
+        {
+          "token": "Normal",
+          "type": "norm",
+          "delta": 1.49
+        },
+        {
+          "token": "criminal",
+          "type": "anom",
+          "delta": 1.44
+        }
+      ],
+      "calm_bg_seg": 90,
+      "calm_bg_top_concepts": [
+        {
+          "token": "No",
+          "type": "norm",
+          "delta": 2.31
+        },
+        {
+          "token": "customer",
+          "type": "norm",
+          "delta": 1.63
+        },
+        {
+          "token": "store",
+          "type": "norm",
+          "delta": 1.6
+        },
+        {
+          "token": "Police",
+          "type": "anom",
+          "delta": 1.29
+        },
+        {
+          "token": "knife",
+          "type": "anom",
+          "delta": 1.22
+        }
+      ],
+      "curve_R5_base": [
+        0.7476,
+        0.8759,
+        0.9587,
+        0.9547,
+        0.6512,
+        0.5907,
+        0.7824,
+        0.8721,
+        0.9359,
+        0.6906,
+        0.7572,
+        0.8711,
+        0.9392,
+        0.8715,
+        0.8967,
+        0.9433,
+        0.9,
+        0.8699,
+        0.7351,
+        0.6641,
+        0.4866,
+        0.6488,
+        0.8947,
+        0.9285,
+        0.866,
+        0.8827,
+        0.9763,
+        0.9786,
+        0.9375,
+        0.9515,
+        0.8569,
+        0.8398,
+        0.9518,
+        0.9136,
+        0.952,
+        0.9517,
+        0.9446,
+        0.6396,
+        0.9097,
+        0.7984,
+        0.7421,
+        0.7046,
+        0.8098,
+        0.9742,
+        0.9802,
+        0.9607,
+        0.9425,
+        0.9439,
+        0.9235,
+        0.9355,
+        0.9744,
+        0.9402,
+        0.958,
+        0.9829,
+        0.9698,
+        0.9563,
+        0.971,
+        0.952,
+        0.9809,
+        0.9934,
+        0.9876,
+        0.9727,
+        0.9839,
+        0.9892,
+        0.9824,
+        0.9922,
+        0.9927,
+        0.9803,
+        0.9536,
+        0.9283,
+        0.9794,
+        0.9725,
+        0.9409,
+        0.9823,
+        0.9607,
+        0.6729,
+        0.653,
+        0.5955,
+        0.4534,
+        0.8836,
+        0.7187,
+        0.5547,
+        0.5876,
+        0.5862,
+        0.6407,
+        0.5073,
+        0.4029,
+        0.4316,
+        0.3918,
+        0.4108,
+        0.4209,
+        0.5835
+      ],
+      "curve_R5_ftap": [
+        0.8683,
+        0.869,
+        0.8666,
+        0.8609,
+        0.8547,
+        0.8507,
+        0.849,
+        0.8506,
+        0.853,
+        0.8557,
+        0.8609,
+        0.8651,
+        0.8685,
+        0.8679,
+        0.8656,
+        0.8621,
+        0.8542,
+        0.8449,
+        0.8384,
+        0.837,
+        0.8393,
+        0.8504,
+        0.8668,
+        0.8831,
+        0.8977,
+        0.9102,
+        0.9197,
+        0.926,
+        0.9289,
+        0.9306,
+        0.9294,
+        0.9275,
+        0.9246,
+        0.92,
+        0.9152,
+        0.9086,
+        0.9039,
+        0.8965,
+        0.8931,
+        0.8927,
+        0.8945,
+        0.9002,
+        0.9117,
+        0.9242,
+        0.9329,
+        0.9394,
+        0.944,
+        0.9488,
+        0.9521,
+        0.9553,
+        0.9585,
+        0.9612,
+        0.964,
+        0.967,
+        0.9696,
+        0.9722,
+        0.9749,
+        0.977,
+        0.9792,
+        0.981,
+        0.9823,
+        0.9832,
+        0.9836,
+        0.9837,
+        0.9832,
+        0.9822,
+        0.9805,
+        0.9781,
+        0.9748,
+        0.9701,
+        0.9643,
+        0.9557,
+        0.9444,
+        0.9288,
+        0.907,
+        0.8764,
+        0.8421,
+        0.7971,
+        0.7564,
+        0.7244,
+        0.6805,
+        0.6441,
+        0.6133,
+        0.5865,
+        0.5607,
+        0.5354,
+        0.5146,
+        0.4958,
+        0.4806,
+        0.4688,
+        0.4596,
+        0.5075
+      ],
+      "curve_Gated_LASP_VAD": [
+        0.8837,
+        0.8886,
+        0.8876,
+        0.8831,
+        0.8777,
+        0.8739,
+        0.8718,
+        0.873,
+        0.8746,
+        0.8759,
+        0.8778,
+        0.8801,
+        0.8812,
+        0.8785,
+        0.8732,
+        0.8658,
+        0.8557,
+        0.8431,
+        0.832,
+        0.8262,
+        0.8257,
+        0.8367,
+        0.8555,
+        0.8749,
+        0.8928,
+        0.9087,
+        0.9224,
+        0.9315,
+        0.9364,
+        0.9404,
+        0.9396,
+        0.9384,
+        0.9353,
+        0.9298,
+        0.9241,
+        0.9155,
+        0.9095,
+        0.8998,
+        0.8952,
+        0.8948,
+        0.8972,
+        0.9043,
+        0.9186,
+        0.9332,
+        0.9427,
+        0.9493,
+        0.9538,
+        0.9586,
+        0.9617,
+        0.9648,
+        0.9679,
+        0.9705,
+        0.9733,
+        0.9763,
+        0.9788,
+        0.9816,
+        0.9844,
+        0.9865,
+        0.9885,
+        0.9901,
+        0.9912,
+        0.9918,
+        0.9919,
+        0.9917,
+        0.9911,
+        0.9901,
+        0.9882,
+        0.9856,
+        0.9823,
+        0.9774,
+        0.9712,
+        0.9621,
+        0.9499,
+        0.9328,
+        0.9071,
+        0.8683,
+        0.8247,
+        0.7602,
+        0.7021,
+        0.6537,
+        0.5859,
+        0.5308,
+        0.4872,
+        0.4522,
+        0.421,
+        0.3921,
+        0.3721,
+        0.3537,
+        0.3421,
+        0.3348,
+        0.3289,
+        0.4763
+      ],
+      "curve_zs_centered": [
+        -0.4849,
+        0.1879,
+        0.3625,
+        0.5076,
+        0.0677,
+        -0.0309,
+        -0.0598,
+        0.2125,
+        0.5387,
+        0.1305,
+        -0.3647,
+        0.1525,
+        0.4305,
+        0.1155,
+        -0.1617,
+        -0.1084,
+        0.0113,
+        0.5111,
+        -0.0574,
+        -0.4734,
+        -0.1335,
+        -0.5366,
+        -0.1595,
+        0.0985,
+        -0.2857,
+        -0.3911,
+        0.0508,
+        0.4346,
+        -0.1763,
+        0.8338,
+        -0.0304,
+        0.0647,
+        0.2572,
+        -0.0403,
+        0.3277,
+        0.0158,
+        0.2558,
+        -0.3791,
+        -0.0207,
+        -0.3015,
+        -0.069,
+        -0.5987,
+        0.0496,
+        0.5089,
+        0.6625,
+        0.0161,
+        -0.1132,
+        0.1849,
+        -0.0213,
+        0.1828,
+        0.3696,
+        0.0821,
+        0.2699,
+        0.5709,
+        -0.1197,
+        -0.1798,
+        0.3945,
+        0.1727,
+        0.2368,
+        0.9407,
+        0.9707,
+        0.6862,
+        0.3683,
+        0.419,
+        0.5252,
+        1.1088,
+        0.16,
+        -0.0096,
+        0.1644,
+        0.0775,
+        0.0342,
+        0.0574,
+        -0.157,
+        0.7259,
+        0.1501,
+        -0.709,
+        0.089,
+        -0.5337,
+        -0.3988,
+        0.1145,
+        -0.5935,
+        -0.7995,
+        -0.7658,
+        -0.6962,
+        -0.7284,
+        -0.9988,
+        -0.9754,
+        -0.859,
+        -0.8978,
+        -1.0954,
+        -1.1723,
+        0.8274
+      ]
+    },
+    "Shooting": {
+      "video_id": "Shooting015_x264",
+      "frames": 1713,
+      "segments": 72,
+      "gt_intervals_frames": [
+        [
+          854,
+          1713
+        ]
+      ],
+      "gt_seg_mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "peak_event_seg": 54,
+      "peak_event_top_concepts": [
+        {
+          "token": "police",
+          "type": "anom",
+          "delta": 3.89
+        },
+        {
+          "token": "pedestrian",
+          "type": "norm",
+          "delta": 2.16
+        },
+        {
+          "token": "Illegal",
+          "type": "anom",
+          "delta": 1.85
+        },
+        {
+          "token": "Traffic",
+          "type": "norm",
+          "delta": 1.53
+        },
+        {
+          "token": "knife",
+          "type": "anom",
+          "delta": 1.53
+        }
+      ],
+      "calm_bg_seg": 0,
+      "calm_bg_top_concepts": [
+        {
+          "token": "nothing",
+          "type": "norm",
+          "delta": 2.43
+        },
+        {
+          "token": "vandalism",
+          "type": "anom",
+          "delta": 1.68
+        },
+        {
+          "token": "Empty",
+          "type": "norm",
+          "delta": 1.59
+        },
+        {
+          "token": "gun",
+          "type": "anom",
+          "delta": 1.34
+        },
+        {
+          "token": "Waiting",
+          "type": "norm",
+          "delta": 1.21
+        }
+      ],
+      "curve_R5_base": [
+        0.0518,
+        0.1086,
+        0.4123,
+        0.8372,
+        0.9045,
+        0.9255,
+        0.8797,
+        0.9135,
+        0.7121,
+        0.5482,
+        0.7897,
+        0.595,
+        0.0744,
+        0.291,
+        0.297,
+        0.3036,
+        0.3071,
+        0.4131,
+        0.6096,
+        0.6665,
+        0.9344,
+        0.8123,
+        0.6196,
+        0.8056,
+        0.8966,
+        0.7856,
+        0.5984,
+        0.5071,
+        0.9216,
+        0.8897,
+        0.9727,
+        0.9709,
+        0.8317,
+        0.9416,
+        0.9535,
+        0.977,
+        0.9792,
+        0.9674,
+        0.8481,
+        0.89,
+        0.9199,
+        0.8836,
+        0.833,
+        0.8593,
+        0.8414,
+        0.7929,
+        0.7693,
+        0.9479,
+        0.8936,
+        0.9488,
+        0.9016,
+        0.9781,
+        0.9926,
+        0.9614,
+        0.9854,
+        0.9731,
+        0.9741,
+        0.9658,
+        0.9734,
+        0.9771,
+        0.9646,
+        0.9184,
+        0.8652,
+        0.9079,
+        0.9621,
+        0.9862,
+        0.9745,
+        0.9599,
+        0.9395,
+        0.962,
+        0.9455,
+        0.4553
+      ],
+      "curve_R5_ftap": [
+        0.1858,
+        0.5644,
+        0.6875,
+        0.744,
+        0.7705,
+        0.7801,
+        0.7783,
+        0.7882,
+        0.773,
+        0.739,
+        0.7335,
+        0.703,
+        0.3304,
+        0.3377,
+        0.3682,
+        0.4037,
+        0.4811,
+        0.5454,
+        0.6017,
+        0.649,
+        0.7057,
+        0.7432,
+        0.767,
+        0.7866,
+        0.8032,
+        0.817,
+        0.8371,
+        0.8533,
+        0.8764,
+        0.8968,
+        0.9162,
+        0.928,
+        0.9352,
+        0.9403,
+        0.9449,
+        0.9457,
+        0.9421,
+        0.9367,
+        0.924,
+        0.9161,
+        0.9085,
+        0.8991,
+        0.8921,
+        0.8876,
+        0.8891,
+        0.8912,
+        0.8967,
+        0.92,
+        0.9235,
+        0.939,
+        0.9452,
+        0.9636,
+        0.9703,
+        0.9703,
+        0.9732,
+        0.9718,
+        0.9707,
+        0.9688,
+        0.9671,
+        0.9648,
+        0.9614,
+        0.9587,
+        0.9569,
+        0.9566,
+        0.9576,
+        0.9582,
+        0.9573,
+        0.9561,
+        0.9529,
+        0.9515,
+        0.9525,
+        0.8866
+      ],
+      "curve_Gated_LASP_VAD": [
+        0.2372,
+        0.7635,
+        0.8672,
+        0.9035,
+        0.9163,
+        0.9211,
+        0.9172,
+        0.9218,
+        0.9098,
+        0.8823,
+        0.8752,
+        0.8434,
+        0.3194,
+        0.2839,
+        0.3058,
+        0.3381,
+        0.421,
+        0.4905,
+        0.5551,
+        0.6113,
+        0.6858,
+        0.7365,
+        0.77,
+        0.7986,
+        0.8237,
+        0.8408,
+        0.8691,
+        0.8871,
+        0.912,
+        0.9265,
+        0.9419,
+        0.9443,
+        0.9427,
+        0.9439,
+        0.9474,
+        0.9445,
+        0.9332,
+        0.9193,
+        0.8868,
+        0.8673,
+        0.8439,
+        0.8142,
+        0.791,
+        0.7741,
+        0.7757,
+        0.7786,
+        0.7923,
+        0.8608,
+        0.8688,
+        0.9098,
+        0.9243,
+        0.9635,
+        0.975,
+        0.9751,
+        0.9796,
+        0.9778,
+        0.9765,
+        0.9741,
+        0.9731,
+        0.9716,
+        0.9686,
+        0.9658,
+        0.9632,
+        0.9629,
+        0.9624,
+        0.9627,
+        0.9591,
+        0.9551,
+        0.9496,
+        0.9466,
+        0.9475,
+        0.8821
+      ],
+      "curve_zs_centered": [
+        -1.5094,
+        0.3602,
+        0.8426,
+        1.6369,
+        0.7469,
+        1.6347,
+        0.6733,
+        1.4681,
+        0.6724,
+        0.5176,
+        0.9587,
+        0.677,
+        -0.2689,
+        -0.8612,
+        -1.1237,
+        -1.0282,
+        -0.5428,
+        -0.7789,
+        -0.2165,
+        -0.5558,
+        0.1017,
+        0.0831,
+        -0.133,
+        0.1869,
+        0.2592,
+        -0.3805,
+        0.0073,
+        -0.42,
+        0.9492,
+        0.5734,
+        1.3731,
+        0.4657,
+        -0.68,
+        -0.3655,
+        -0.0253,
+        0.2786,
+        0.098,
+        0.0614,
+        -0.8788,
+        0.0448,
+        -0.1886,
+        -0.815,
+        -0.8836,
+        -1.0923,
+        -0.7907,
+        -1.2298,
+        -1.2163,
+        0.1643,
+        -0.9673,
+        -0.2512,
+        -0.8236,
+        0.2476,
+        0.8622,
+        0.4083,
+        0.7517,
+        0.1676,
+        0.0027,
+        -0.3005,
+        -0.1627,
+        0.3331,
+        0.4931,
+        0.1305,
+        -0.0849,
+        0.1048,
+        0.0512,
+        0.6785,
+        0.1792,
+        -0.2042,
+        -0.5694,
+        -0.3719,
+        -0.0216,
+        0.4963
+      ]
+    }
+  },
+  "efficiency": {
+    "R5_trainable_params": 21508,
+    "R4_trainable_params": 32262,
+    "L4_trainable_params": 43016,
+    "MLP_4M_trainable_params": 3998469,
+    "Gated_LASP_extra_trainable_params": 0,
+    "FTAP_extra_trainable_params": 0,
+    "avg_gated_lasp_ftap_cpu_latency_ms_per_video": 157.06
+  },
+  "elapsed_s": 934.3
+}

@@ -1,0 +1,286 @@
+{
+  "protocol_id": "bonus_cpu_audits_20261125",
+  "sub_ablations": {
+    "qwen_ucf290_r5": {
+      "1_base_hp9": {
+        "auc": 86.33,
+        "ap": 27.7,
+        "norm": 97.25,
+        "within": 73.19
+      },
+      "2_blind_gauss_st4": {
+        "auc": 86.84,
+        "ap": 27.74,
+        "norm": 97.82,
+        "within": 74.42
+      },
+      "3_ftap_uncentered_raw": {
+        "auc": 86.84,
+        "ap": 27.74,
+        "norm": 97.82,
+        "within": 74.43
+      },
+      "4_ftap_prob_space": {
+        "auc": 86.79,
+        "ap": 27.43,
+        "norm": 97.88,
+        "within": 73.27
+      },
+      "5_ftap_full_logit": {
+        "auc": 86.89,
+        "ap": 27.81,
+        "norm": 97.84,
+        "within": 76.11
+      },
+      "6_glasp_ungated_uncentered": {
+        "auc": 86.25,
+        "ap": 27.54,
+        "norm": 96.63,
+        "within": 77.49
+      },
+      "7_glasp_center_only_nogate": {
+        "auc": 87.27,
+        "ap": 30.11,
+        "norm": 97.27,
+        "within": 77.49
+      },
+      "8_glasp_gate_only_nocenter": {
+        "auc": 87.0,
+        "ap": 27.75,
+        "norm": 97.8,
+        "within": 77.15
+      },
+      "9_glasp_full": {
+        "auc": 87.33,
+        "ap": 30.16,
+        "norm": 97.78,
+        "within": 77.3
+      }
+    },
+    "internvl3_ucf290_l24": {
+      "1_base_hp9": {
+        "auc": 87.67,
+        "ap": 31.13,
+        "norm": 97.45,
+        "within": 74.38
+      },
+      "2_blind_gauss_st4": {
+        "auc": 88.12,
+        "ap": 30.81,
+        "norm": 98.03,
+        "within": 72.42
+      },
+      "3_ftap_uncentered_raw": {
+        "auc": 88.12,
+        "ap": 30.81,
+        "norm": 98.04,
+        "within": 72.45
+      },
+      "4_ftap_prob_space": {
+        "auc": 87.98,
+        "ap": 29.58,
+        "norm": 98.09,
+        "within": 71.24
+      },
+      "5_ftap_full_logit": {
+        "auc": 88.17,
+        "ap": 30.92,
+        "norm": 98.02,
+        "within": 73.8
+      },
+      "6_glasp_ungated_uncentered": {
+        "auc": 88.2,
+        "ap": 31.09,
+        "norm": 97.93,
+        "within": 76.73
+      },
+      "7_glasp_center_only_nogate": {
+        "auc": 88.6,
+        "ap": 33.3,
+        "norm": 97.54,
+        "within": 76.73
+      },
+      "8_glasp_gate_only_nocenter": {
+        "auc": 88.38,
+        "ap": 31.07,
+        "norm": 98.08,
+        "within": 75.57
+      },
+      "9_glasp_full": {
+        "auc": 88.63,
+        "ap": 33.3,
+        "norm": 97.91,
+        "within": 76.0
+      }
+    },
+    "qwen_xd800_l24": {
+      "1_base_hp9": {
+        "auc": 93.97,
+        "ap": 80.74,
+        "norm": 98.79,
+        "within": 83.96
+      },
+      "2_blind_gauss_st4": {
+        "auc": 94.69,
+        "ap": 81.05,
+        "norm": 99.68,
+        "within": 82.52
+      },
+      "3_ftap_uncentered_raw": {
+        "auc": 94.7,
+        "ap": 81.07,
+        "norm": 99.68,
+        "within": 82.58
+      },
+      "4_ftap_prob_space": {
+        "auc": 94.77,
+        "ap": 80.65,
+        "norm": 99.68,
+        "within": 82.69
+      },
+      "5_ftap_full_logit": {
+        "auc": 94.8,
+        "ap": 81.74,
+        "norm": 99.56,
+        "within": 84.06
+      },
+      "6_glasp_ungated_uncentered": {
+        "auc": 95.08,
+        "ap": 83.29,
+        "norm": 99.44,
+        "within": 84.47
+      },
+      "7_glasp_center_only_nogate": {
+        "auc": 94.56,
+        "ap": 81.68,
+        "norm": 99.09,
+        "within": 84.47
+      },
+      "8_glasp_gate_only_nocenter": {
+        "auc": 95.06,
+        "ap": 83.06,
+        "norm": 99.57,
+        "within": 84.42
+      },
+      "9_glasp_full": {
+        "auc": 94.85,
+        "ap": 81.88,
+        "norm": 99.55,
+        "within": 84.41
+      }
+    },
+    "internvl3_xd800_l24": {
+      "1_base_hp9": {
+        "auc": 95.36,
+        "ap": 85.07,
+        "norm": 99.37,
+        "within": 85.26
+      },
+      "2_blind_gauss_st4": {
+        "auc": 95.74,
+        "ap": 85.14,
+        "norm": 99.85,
+        "within": 82.42
+      },
+      "3_ftap_uncentered_raw": {
+        "auc": 95.75,
+        "ap": 85.18,
+        "norm": 99.85,
+        "within": 82.48
+      },
+      "4_ftap_prob_space": {
+        "auc": 95.82,
+        "ap": 84.85,
+        "norm": 99.89,
+        "within": 82.72
+      },
+      "5_ftap_full_logit": {
+        "auc": 95.86,
+        "ap": 85.69,
+        "norm": 99.75,
+        "within": 83.91
+      },
+      "6_glasp_ungated_uncentered": {
+        "auc": 95.88,
+        "ap": 85.87,
+        "norm": 99.73,
+        "within": 83.86
+      },
+      "7_glasp_center_only_nogate": {
+        "auc": 95.73,
+        "ap": 85.54,
+        "norm": 99.53,
+        "within": 83.86
+      },
+      "8_glasp_gate_only_nocenter": {
+        "auc": 95.91,
+        "ap": 85.88,
+        "norm": 99.77,
+        "within": 83.97
+      },
+      "9_glasp_full": {
+        "auc": 95.9,
+        "ap": 85.65,
+        "norm": 99.75,
+        "within": 83.97
+      }
+    }
+  },
+  "cone_dist": {
+    "qwen_ucf290_r5": {
+      "raw_median": 0.0031,
+      "centered_median": 0.1097
+    },
+    "internvl3_ucf290_l24": {
+      "raw_median": 0.0044,
+      "centered_median": 0.063
+    },
+    "qwen_xd800_l24": {
+      "raw_median": 0.0098,
+      "centered_median": 0.1266
+    },
+    "internvl3_xd800_l24": {
+      "raw_median": 0.0101,
+      "centered_median": 0.077
+    }
+  },
+  "hiprobe_lr_internvl3": {
+    "ucf290_l24": {
+      "full_train": {
+        "auc": 84.77,
+        "ap": 26.01,
+        "norm": 96.99,
+        "within": 65.54
+      },
+      "fewshot_56": {
+        "auc": 84.16,
+        "ap": 24.25,
+        "norm": 95.91,
+        "within": 70.39
+      }
+    },
+    "xd800_l24": {
+      "full_train": {
+        "auc": 92.69,
+        "ap": 72.82,
+        "norm": 99.53,
+        "within": 81.66
+      },
+      "fewshot_80": {
+        "auc": 90.21,
+        "ap": 71.54,
+        "norm": 96.84,
+        "within": 78.25
+      }
+    },
+    "sh199_l24": {
+      "full_train": {
+        "auc": 97.53,
+        "ap": 65.47,
+        "norm": 99.64,
+        "within": 75.95
+      }
+    }
+  },
+  "elapsed_s": 723.7
+}

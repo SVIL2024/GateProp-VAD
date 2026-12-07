@@ -1,0 +1,19 @@
+{
+  "generated_at_utc": "2026-12-06T06:35:00Z",
+  "purpose": "Document standalone release path-alias sanitization for feature_paths.json without altering any sealed historical training receipt.",
+  "sealed_pre_release_sha256": "08ae68b671c5293cd569b8cedd420bd20800dc178e7fe5140506effc1dd07f12",
+  "sanitized_release_sha256": "534aa1ec89684fc9930366cc2f6a7fbffe21948593557d112c090987e7cdd2e5",
+  "changed_entries": [
+    "qwen.sh.train.directory -> sh196_h264/qwen/train",
+    "qwen.sh.test.directory -> sh196_h264/qwen/blind_cache",
+    "internvl3.sh.train.directory -> sh196_h264/internvl3/train",
+    "internvl3.sh.test.directory -> sh196_h264/internvl3/blind_cache",
+    "internvl25.sh.train.directory -> sh196_h264/internvl25/train",
+    "internvl25.sh.test.directory -> sh196_h264/internvl25/blind_cache"
+  ],
+  "invariants_preserved": [
+    "All 48 out-of-fold layer receipts and .npz digests remain untouched.",
+    "All 9 training_tensor_digest values, development.py, predict.py, protocol.json, training.json.gz, and core package hashes remain bit-exact.",
+    "No feature tensor, split, selection decision, checkpoint, or prediction was altered."
+  ]
+}

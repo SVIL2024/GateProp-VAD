@@ -1,0 +1,58 @@
+{
+  "generated_at_utc": "2026-12-06T06:35:00Z",
+  "purpose": "Post-seal provenance addendum clarifying the Bank D prompt text, standalone vector digests, and pre-specified vs. exploratory contrasts for MSAD without modifying the immutable original lock files.",
+  "immutable_seal_chain": {
+    "msad_protocol_lock.json": {
+      "sha256": "21cc34735f313e43b3edc9670a793886f2844eed037588e65ac94a36b3d6471f",
+      "sealed_at_utc": "2026-12-04T16:32:55.385947Z"
+    },
+    "msad_selection_lock.json": {
+      "sha256": "a2a255bf62e03e15a5ce2a526ab56884fe074667e623fd2dec5fe99355a64755",
+      "sealed_at_utc": "2026-12-05T06:39:54.942890Z"
+    },
+    "msad_prediction_lock.json": {
+      "sha256": "17c31d7fef3356d50c8ad0681d71469b04e8f0ef4373054b7e24c51321602d23",
+      "sealed_at_utc": "2026-12-05T06:39:54.942890Z"
+    },
+    "anomaly_annotation.csv": {
+      "sha256": "c3a31d5c7986942d768409aa22cd30fede9b98a0ea92cc9a187793942289cc17",
+      "written_at_utc": "2026-12-05T06:57:38.126893Z",
+      "mtime_delta_seconds": 1063.184003
+    }
+  },
+  "bank_d_alias_clarification": {
+    "legacy_label_in_protocol_lock": "BankD_Single_1x1 (strictly generic, zero UCF-Crime categories)",
+    "actual_bank_key_and_version": "BankD_Generic_1x1 (v1)",
+    "exact_sentences": {
+      "anomaly": "An abnormal event happens suddenly.",
+      "normal": "An ordinary event proceeds normally."
+    },
+    "standalone_reextracted_vectors": {
+      "qwen": {
+        "file": "checkpoints/priors/bank_d_priors_qwen.pt",
+        "container_sha256": "dbf55ab7cb6107bb295d64379f736df4ff591227849064498615e87d6262a386",
+        "d_text_sha256": "5181990c1eaa58b7589c303b63ef90f07747645074deccbb331e6e37848b6aa",
+        "bit_exact_with_sealed_run": true,
+        "max_abs_diff": 0.0
+      },
+      "internvl3": {
+        "file": "checkpoints/priors/bank_d_priors_internvl3.pt",
+        "container_sha256": "78e22465960748d071a3e08e70220765b51050843455d42e6708645c468b2548",
+        "d_text_sha256": "b92407e9909fdd522c17fc39fcb94a2fc96830bb1d9477b59eba59afa99004d8",
+        "bit_exact_with_sealed_run": true,
+        "max_abs_diff": 0.0
+      },
+      "internvl25": {
+        "file": "checkpoints/priors/bank_d_priors_internvl25.pt",
+        "container_sha256": "153e50965a6f0dfc2e562f38d9383dc9ece266e03fb5d72b9d223dbdc6c63f7e",
+        "d_text_sha256": "6f5903a071046562800b28fa13d788efc60cb2bb80808957b162fa3ecad3384e",
+        "bit_exact_with_sealed_run": true,
+        "max_abs_diff": 0.0
+      }
+    }
+  },
+  "endpoint_scope": {
+    "prespecified_primary_endpoint": "Video-equal Within-Video ROC-AUC over the 97 mixed-label MSAD test videos (recorded in msad_protocol_lock.json).",
+    "exploratory_secondary_endpoints": "Pooled AUC, Pooled AP, NV-AUC, paired contrast subsets (Table XI / Table S-X), and shared/per-head tau99 operating points; all 95% intervals are unadjusted conditional whole-video bootstrap intervals."
+  }
+}

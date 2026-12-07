@@ -1,0 +1,20 @@
+# Core numerical & probing dependencies (Stages II-IV)
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+torch>=2.2.0
+Pillow>=10.0.0
+PyYAML>=6.0
+
+# Figure reproduction & testing
+matplotlib>=3.8.0
+pytest>=8.0.0
+
+# Optional: Stage I Frozen MLLM hidden-state & text-prior extraction
+# transformers>=4.46.0
+# sentencepiece>=0.1.99
+# accelerate>=0.34.0
+# einops>=0.7.0
+# decord>=0.6.0
+# opencv-python>=4.8.0
+# timm>=0.9.16

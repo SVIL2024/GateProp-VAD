@@ -1,0 +1,14 @@
+{
+  "dataset": "ShanghaiTech official test",
+  "backbone": "Qwen2.5-VL-7B",
+  "layers": "L24",
+  "pipeline": "Full (GateOnly)",
+  "roc_auc_pct": 98.14681451367473,
+  "training_videos": 238,
+  "training_clips": 3657,
+  "source": {
+    "description": "Scoring-head refit during the 2026-11-29 manuscript data audit",
+    "archive_member": "checks/refit_sh_manifest.log",
+    "member_sha256": "77393ec0474c45834d263888d9abc829444b7e1b2511b38b36d00cca3a75bdd7"
+  }
+}

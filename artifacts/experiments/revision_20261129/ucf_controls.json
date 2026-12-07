@@ -1,0 +1,189 @@
+{
+  "train": {
+    "videos": 1316,
+    "normal_videos": 637,
+    "clips": 20906,
+    "normal_clips": 10132,
+    "skipped": [],
+    "id_sha256": "5e145a2fef6eb87afed1abbffd55056c630690d0dcf95a85fb7570d27ec6d1af",
+    "constant": 0.4825273827976475,
+    "tau99": 0.5595387953832016,
+    "generic_mean": -0.1576750234788353,
+    "generic_std": 0.011811931057351144
+  },
+  "videos": 290,
+  "sources": 289,
+  "max_sklearn_err_pp": 1.1102230246251565e-13,
+  "scores_pct": {
+    "Visual": {
+      "roc_auc": 86.07,
+      "ap": 28.64,
+      "pr_auc": 28.63
+    },
+    "UngatedA": {
+      "roc_auc": 86.52,
+      "ap": 28.87,
+      "pr_auc": 28.86
+    },
+    "ConstantA": {
+      "roc_auc": 86.41,
+      "ap": 28.81,
+      "pr_auc": 28.8
+    },
+    "GateD": {
+      "roc_auc": 86.41,
+      "ap": 28.59,
+      "pr_auc": 28.58
+    },
+    "GateA": {
+      "roc_auc": 86.58,
+      "ap": 28.87,
+      "pr_auc": 28.85
+    }
+  },
+  "decompositions": {
+    "Visual": {
+      "normal_video_background_auc": 97.68,
+      "abnormal_only_auc": 66.15,
+      "within_macro_auc": 73.52
+    },
+    "UngatedA": {
+      "normal_video_background_auc": 97.56,
+      "abnormal_only_auc": 67.59,
+      "within_macro_auc": 76.21
+    },
+    "ConstantA": {
+      "normal_video_background_auc": 97.71,
+      "abnormal_only_auc": 67.03,
+      "within_macro_auc": 75.1
+    },
+    "GateD": {
+      "normal_video_background_auc": 97.64,
+      "abnormal_only_auc": 67.16,
+      "within_macro_auc": 76.35
+    },
+    "GateA": {
+      "normal_video_background_auc": 97.68,
+      "abnormal_only_auc": 67.55,
+      "within_macro_auc": 75.77
+    }
+  },
+  "comparisons": {
+    "GateA_minus_GateD": {
+      "roc_auc": {
+        "delta_pp": 0.17,
+        "paired_95ci_pp": [
+          -0.17,
+          0.54
+        ],
+        "boot_p_le_0": 0.178,
+        "n_le_0_of_1000": 178
+      },
+      "ap": {
+        "delta_pp": 0.28,
+        "paired_95ci_pp": [
+          -0.92,
+          1.22
+        ],
+        "boot_p_le_0": 0.338,
+        "n_le_0_of_1000": 338
+      },
+      "pr_auc": {
+        "delta_pp": 0.28,
+        "paired_95ci_pp": [
+          -0.92,
+          1.22
+        ],
+        "boot_p_le_0": 0.338,
+        "n_le_0_of_1000": 338
+      }
+    },
+    "GateA_minus_ConstantA": {
+      "roc_auc": {
+        "delta_pp": 0.16,
+        "paired_95ci_pp": [
+          -0.09,
+          0.48
+        ],
+        "boot_p_le_0": 0.124,
+        "n_le_0_of_1000": 124
+      },
+      "ap": {
+        "delta_pp": 0.05,
+        "paired_95ci_pp": [
+          -0.69,
+          1.05
+        ],
+        "boot_p_le_0": 0.389,
+        "n_le_0_of_1000": 389
+      },
+      "pr_auc": {
+        "delta_pp": 0.05,
+        "paired_95ci_pp": [
+          -0.69,
+          1.05
+        ],
+        "boot_p_le_0": 0.389,
+        "n_le_0_of_1000": 389
+      }
+    },
+    "GateA_minus_UngatedA": {
+      "roc_auc": {
+        "delta_pp": 0.06,
+        "paired_95ci_pp": [
+          -0.29,
+          0.48
+        ],
+        "boot_p_le_0": 0.423,
+        "n_le_0_of_1000": 423
+      },
+      "ap": {
+        "delta_pp": -0.01,
+        "paired_95ci_pp": [
+          -0.11,
+          0.12
+        ],
+        "boot_p_le_0": 0.57,
+        "n_le_0_of_1000": 570
+      },
+      "pr_auc": {
+        "delta_pp": -0.01,
+        "paired_95ci_pp": [
+          -0.11,
+          0.12
+        ],
+        "boot_p_le_0": 0.57,
+        "n_le_0_of_1000": 570
+      }
+    },
+    "GateA_minus_Visual": {
+      "roc_auc": {
+        "delta_pp": 0.51,
+        "paired_95ci_pp": [
+          -0.16,
+          1.29
+        ],
+        "boot_p_le_0": 0.071,
+        "n_le_0_of_1000": 71
+      },
+      "ap": {
+        "delta_pp": 0.22,
+        "paired_95ci_pp": [
+          -1.51,
+          2.37
+        ],
+        "boot_p_le_0": 0.353,
+        "n_le_0_of_1000": 353
+      },
+      "pr_auc": {
+        "delta_pp": 0.22,
+        "paired_95ci_pp": [
+          -1.51,
+          2.36
+        ],
+        "boot_p_le_0": 0.354,
+        "n_le_0_of_1000": 354
+      }
+    }
+  }
+}

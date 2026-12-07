@@ -1,0 +1,514 @@
+{
+  "predictions_sha256": "8067052eb4bc8019550c203f2f413dbad62b25d61b2f00b8e8612793387c441c",
+  "tau99_ucf": 0.5595387953832016,
+  "scenes": {
+    "UCSDped1": {
+      "videos": 36,
+      "mixed": 35,
+      "frames": 7200,
+      "anomalous_frames": 4045,
+      "metrics_pct": {
+        "S2": {
+          "pooled_auc": 47.13257548302673,
+          "ap": 56.55286824362305,
+          "within_auc": 46.46387577200139,
+          "frame_recall": 83.46106304079109,
+          "frame_fpr": 93.56576862123613
+        },
+        "Visual": {
+          "pooled_auc": 45.69261027388002,
+          "ap": 56.1129189222366,
+          "within_auc": 48.333687548831186,
+          "frame_recall": 94.98145859085291,
+          "frame_fpr": 99.33438985736926
+        },
+        "Full": {
+          "pooled_auc": 47.62560262028409,
+          "ap": 56.362208553085935,
+          "within_auc": 47.2139135418849,
+          "frame_recall": 70.82818294190358,
+          "frame_fpr": 74.26307448494454
+        }
+      },
+      "comparisons": {
+        "Full_minus_S2": {
+          "mean_pp": 0.7500377698835069,
+          "ci95_pp": [
+            -2.3179855173565183,
+            4.89730365005016
+          ]
+        },
+        "Full_minus_Visual": {
+          "mean_pp": -1.1197740069462716,
+          "ci95_pp": [
+            -10.707608707318165,
+            9.680825465963672
+          ]
+        }
+      },
+      "per_video": {
+        "UCSDped1/Test001": {
+          "frames": 200,
+          "anomalous": 93,
+          "within_auc": {
+            "S2": 8.757913777509799,
+            "Visual": 11.410913476032562,
+            "Full": 8.757913777509799
+          }
+        },
+        "UCSDped1/Test002": {
+          "frames": 200,
+          "anomalous": 126,
+          "within_auc": {
+            "S2": 5.7271557271557265,
+            "Visual": 7.2715572715572705,
+            "Full": 11.733161733161733
+          }
+        },
+        "UCSDped1/Test003": {
+          "frames": 200,
+          "anomalous": 110,
+          "within_auc": {
+            "S2": 9.272727272727273,
+            "Visual": 16.545454545454543,
+            "Full": 7.818181818181818
+          }
+        },
+        "UCSDped1/Test004": {
+          "frames": 200,
+          "anomalous": 138,
+          "within_auc": {
+            "S2": 50.56100981767181,
+            "Visual": 64.02524544179524,
+            "Full": 50.56100981767181
+          }
+        },
+        "UCSDped1/Test005": {
+          "frames": 200,
+          "anomalous": 147,
+          "within_auc": {
+            "S2": 38.499550763701706,
+            "Visual": 40.45051983057374,
+            "Full": 40.655884995507634
+          }
+        },
+        "UCSDped1/Test006": {
+          "frames": 200,
+          "anomalous": 191,
+          "within_auc": {
+            "S2": 54.18848167539267,
+            "Visual": 41.62303664921466,
+            "Full": 54.18848167539267
+          }
+        },
+        "UCSDped1/Test007": {
+          "frames": 200,
+          "anomalous": 175,
+          "within_auc": {
+            "S2": 28.97142857142857,
+            "Visual": 28.97142857142857,
+            "Full": 15.805714285714284
+          }
+        },
+        "UCSDped1/Test008": {
+          "frames": 200,
+          "anomalous": 94,
+          "within_auc": {
+            "S2": 0.220794861501405,
+            "Visual": 0.220794861501405,
+            "Full": 0.220794861501405
+          }
+        },
+        "UCSDped1/Test009": {
+          "frames": 200,
+          "anomalous": 48,
+          "within_auc": {
+            "S2": 0.0,
+            "Visual": 2.631578947368424,
+            "Full": 0.0
+          }
+        },
+        "UCSDped1/Test010": {
+          "frames": 200,
+          "anomalous": 140,
+          "within_auc": {
+            "S2": 10.38095238095238,
+            "Visual": 49.238095238095234,
+            "Full": 2.38095238095238
+          }
+        },
+        "UCSDped1/Test011": {
+          "frames": 200,
+          "anomalous": 96,
+          "within_auc": {
+            "S2": 34.375,
+            "Visual": 51.682692307692314,
+            "Full": 34.375
+          }
+        },
+        "UCSDped1/Test012": {
+          "frames": 200,
+          "anomalous": 71,
+          "within_auc": {
+            "S2": 0.7369800196528007,
+            "Visual": 75.41762201113659,
+            "Full": 0.7369800196528007
+          }
+        },
+        "UCSDped1/Test013": {
+          "frames": 200,
+          "anomalous": 156,
+          "within_auc": {
+            "S2": 22.027972027972027,
+            "Visual": 9.44055944055944,
+            "Full": 22.027972027972027
+          }
+        },
+        "UCSDped1/Test014": {
+          "frames": 200,
+          "anomalous": 200,
+          "within_auc": {}
+        },
+        "UCSDped1/Test015": {
+          "frames": 200,
+          "anomalous": 63,
+          "within_auc": {
+            "S2": 93.28583014714401,
+            "Visual": 95.51036959796085,
+            "Full": 93.28583014714401
+          }
+        },
+        "UCSDped1/Test016": {
+          "frames": 200,
+          "anomalous": 78,
+          "within_auc": {
+            "S2": 99.60067255149222,
+            "Visual": 97.58301807482135,
+            "Full": 99.60067255149222
+          }
+        },
+        "UCSDped1/Test017": {
+          "frames": 200,
+          "anomalous": 47,
+          "within_auc": {
+            "S2": 39.20873313864553,
+            "Visual": 0.15992212487831955,
+            "Full": 99.84007787512168
+          }
+        },
+        "UCSDped1/Test018": {
+          "frames": 200,
+          "anomalous": 67,
+          "within_auc": {
+            "S2": 87.88575917405453,
+            "Visual": 98.1203007518797,
+            "Full": 87.88575917405453
+          }
+        },
+        "UCSDped1/Test019": {
+          "frames": 200,
+          "anomalous": 75,
+          "within_auc": {
+            "S2": 71.248,
+            "Visual": 71.248,
+            "Full": 60.495999999999995
+          }
+        },
+        "UCSDped1/Test020": {
+          "frames": 200,
+          "anomalous": 131,
+          "within_auc": {
+            "S2": 47.16782829959066,
+            "Visual": 61.771213629826306,
+            "Full": 45.30921562119703
+          }
+        },
+        "UCSDped1/Test021": {
+          "frames": 200,
+          "anomalous": 170,
+          "within_auc": {
+            "S2": 1.0588235294117645,
+            "Visual": 1.0588235294117645,
+            "Full": 1.0588235294117645
+          }
+        },
+        "UCSDped1/Test022": {
+          "frames": 200,
+          "anomalous": 92,
+          "within_auc": {
+            "S2": 85.829307568438,
+            "Visual": 41.38486312399357,
+            "Full": 85.829307568438
+          }
+        },
+        "UCSDped1/Test023": {
+          "frames": 200,
+          "anomalous": 158,
+          "within_auc": {
+            "S2": 27.456298975286312,
+            "Visual": 84.11693791440626,
+            "Full": 24.562989752863167
+          }
+        },
+        "UCSDped1/Test024": {
+          "frames": 200,
+          "anomalous": 122,
+          "within_auc": {
+            "S2": 42.77007145859605,
+            "Visual": 54.875998318621264,
+            "Full": 42.77007145859605
+          }
+        },
+        "UCSDped1/Test025": {
+          "frames": 200,
+          "anomalous": 96,
+          "within_auc": {
+            "S2": 64.66346153846155,
+            "Visual": 85.57692307692307,
+            "Full": 62.5
+          }
+        },
+        "UCSDped1/Test026": {
+          "frames": 200,
+          "anomalous": 68,
+          "within_auc": {
+            "S2": 71.74688057040999,
+            "Visual": 63.19073083778966,
+            "Full": 66.39928698752229
+          }
+        },
+        "UCSDped1/Test027": {
+          "frames": 200,
+          "anomalous": 113,
+          "within_auc": {
+            "S2": 9.882005899705014,
+            "Visual": 9.882005899705014,
+            "Full": 11.997762180856473
+          }
+        },
+        "UCSDped1/Test028": {
+          "frames": 200,
+          "anomalous": 96,
+          "within_auc": {
+            "S2": 98.71794871794873,
+            "Visual": 98.71794871794873,
+            "Full": 99.35897435897436
+          }
+        },
+        "UCSDped1/Test029": {
+          "frames": 200,
+          "anomalous": 84,
+          "within_auc": {
+            "S2": 69.70443349753694,
+            "Visual": 69.70443349753694,
+            "Full": 77.0935960591133
+          }
+        },
+        "UCSDped1/Test030": {
+          "frames": 200,
+          "anomalous": 26,
+          "within_auc": {
+            "S2": 76.52519893899205,
+            "Visual": 72.28116710875332,
+            "Full": 89.25729442970822
+          }
+        },
+        "UCSDped1/Test031": {
+          "frames": 200,
+          "anomalous": 180,
+          "within_auc": {
+            "S2": 68.66666666666667,
+            "Visual": 60.66666666666667,
+            "Full": 60.66666666666667
+          }
+        },
+        "UCSDped1/Test032": {
+          "frames": 200,
+          "anomalous": 103,
+          "within_auc": {
+            "S2": 93.63927534781304,
+            "Visual": 93.63927534781304,
+            "Full": 93.63927534781304
+          }
+        },
+        "UCSDped1/Test033": {
+          "frames": 200,
+          "anomalous": 161,
+          "within_auc": {
+            "S2": 23.11673833412964,
+            "Visual": 18.912247173116736,
+            "Full": 23.11673833412964
+          }
+        },
+        "UCSDped1/Test034": {
+          "frames": 200,
+          "anomalous": 121,
+          "within_auc": {
+            "S2": 99.8796945287164,
+            "Visual": 8.238309446594831,
+            "Full": 99.8796945287164
+          }
+        },
+        "UCSDped1/Test035": {
+          "frames": 200,
+          "anomalous": 115,
+          "within_auc": {
+            "S2": 29.703324808184146,
+            "Visual": 41.97953964194373,
+            "Full": 17.918158567774935
+          }
+        },
+        "UCSDped1/Test036": {
+          "frames": 200,
+          "anomalous": 94,
+          "within_auc": {
+            "S2": 60.75873143315938,
+            "Visual": 64.13087113608992,
+            "Full": 60.75873143315938
+          }
+        }
+      },
+      "frame_annotation_sha256": "6bfc38de40f68491533856d6cda6ab672a93e8d20fe7b7d474f1ef4b4cbacb63"
+    },
+    "UCSDped2": {
+      "videos": 12,
+      "mixed": 8,
+      "frames": 2010,
+      "anomalous_frames": 1648,
+      "metrics_pct": {
+        "S2": {
+          "pooled_auc": 60.52606876575659,
+          "ap": 87.79957024757282,
+          "within_auc": 69.7587804475669,
+          "frame_recall": 100.0,
+          "frame_fpr": 100.0
+        },
+        "Visual": {
+          "pooled_auc": 58.366746231829644,
+          "ap": 86.86809702094126,
+          "within_auc": 61.99501582735118,
+          "frame_recall": 100.0,
+          "frame_fpr": 100.0
+        },
+        "Full": {
+          "pooled_auc": 61.160690339537624,
+          "ap": 88.38678827724362,
+          "within_auc": 66.96590355519162,
+          "frame_recall": 100.0,
+          "frame_fpr": 100.0
+        }
+      },
+      "comparisons": {
+        "Full_minus_S2": {
+          "mean_pp": -2.79287689237529,
+          "ci95_pp": [
+            -8.55633423180593,
+            1.5555555555555518
+          ]
+        },
+        "Full_minus_Visual": {
+          "mean_pp": 4.970887727840429,
+          "ci95_pp": [
+            -9.257299890687156,
+            22.271983182818694
+          ]
+        }
+      },
+      "per_video": {
+        "UCSDped2/Test001": {
+          "frames": 180,
+          "anomalous": 120,
+          "within_auc": {
+            "S2": 93.0,
+            "Visual": 93.0,
+            "Full": 93.0
+          }
+        },
+        "UCSDped2/Test002": {
+          "frames": 180,
+          "anomalous": 86,
+          "within_auc": {
+            "S2": 22.24146462147452,
+            "Visual": 22.24146462147452,
+            "Full": 22.24146462147452
+          }
+        },
+        "UCSDped2/Test003": {
+          "frames": 150,
+          "anomalous": 146,
+          "within_auc": {
+            "S2": 99.31506849315068,
+            "Visual": 82.87671232876713,
+            "Full": 99.31506849315068
+          }
+        },
+        "UCSDped2/Test004": {
+          "frames": 180,
+          "anomalous": 150,
+          "within_auc": {
+            "S2": 23.600000000000005,
+            "Visual": 36.400000000000006,
+            "Full": 10.8
+          }
+        },
+        "UCSDped2/Test005": {
+          "frames": 150,
+          "anomalous": 129,
+          "within_auc": {
+            "S2": 84.21926910299004,
+            "Visual": 25.74750830564784,
+            "Full": 84.21926910299004
+          }
+        },
+        "UCSDped2/Test006": {
+          "frames": 180,
+          "anomalous": 159,
+          "within_auc": {
+            "S2": 50.53908355795148,
+            "Visual": 50.53908355795148,
+            "Full": 33.288409703504044
+          }
+        },
+        "UCSDped2/Test007": {
+          "frames": 180,
+          "anomalous": 135,
+          "within_auc": {
+            "S2": 95.33333333333334,
+            "Visual": 95.33333333333334,
+            "Full": 99.48148148148148
+          }
+        },
+        "UCSDped2/Test008": {
+          "frames": 180,
+          "anomalous": 180,
+          "within_auc": {}
+        },
+        "UCSDped2/Test009": {
+          "frames": 120,
+          "anomalous": 120,
+          "within_auc": {}
+        },
+        "UCSDped2/Test010": {
+          "frames": 150,
+          "anomalous": 150,
+          "within_auc": {}
+        },
+        "UCSDped2/Test011": {
+          "frames": 180,
+          "anomalous": 180,
+          "within_auc": {}
+        },
+        "UCSDped2/Test012": {
+          "frames": 180,
+          "anomalous": 93,
+          "within_auc": {
+            "S2": 89.82202447163516,
+            "Visual": 89.82202447163516,
+            "Full": 93.38153503893214
+          }
+        }
+      },
+      "frame_annotation_sha256": "4dbf7628d52ce47240ea9e9e4a0055cfaf031dea3cb9f0e1a545a3f22dfd06b6"
+    }
+  }
+}

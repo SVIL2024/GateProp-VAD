@@ -1,0 +1,12 @@
+{
+  "backbone": "internvl25",
+  "shape": [
+    8,
+    4096
+  ],
+  "bit_exact": true,
+  "matched_elements": 32768,
+  "elements": 32768,
+  "max_abs_diff": 0.0,
+  "model_config_sha256_match": true
+}

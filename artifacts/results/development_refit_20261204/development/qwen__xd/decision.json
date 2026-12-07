@@ -1,0 +1,18 @@
+{
+  "backbone": "qwen",
+  "domain": "xd",
+  "n_train": 3953,
+  "n_groups": 1629,
+  "n_folds": 5,
+  "selection": {
+    "layer": 24,
+    "mode": "online_unsup",
+    "development_score": 0.99327582358238
+  },
+  "layer_receipts": {
+    "L3": "486ab0ed3d1322e6a2c584cd1bd674b95d25c0dea2d8b584942eb6d06094d11b",
+    "L10": "0290a2925389d54909c2d6ee792ec0da9fb63963a1fdeef02f3e18b0416eeeae",
+    "L17": "76aa64d58276685fd671ba20f0de17efbcfa8ab0fa2b69cd9db2c3f0a025e519",
+    "L24": "af1af0484a280d751a6aca55e407dd7cb3473d46a0ef4a6f11b83eb5274d57cc"
+  }
+}

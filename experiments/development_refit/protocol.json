@@ -1,0 +1,19 @@
+{
+  "study": "Gated-LASP-VAD single-stream retrospective development refit",
+  "backbones": {
+    "qwen": {"registry": "qwen2.5-vl-7b", "layers": [3, 10, 17, 24], "prior": "qwen_lang_priors.pt"},
+    "internvl3": {"registry": "internvl3-8b", "layers": [3, 10, 17, 24], "prior": "internvl_lang_priors.pt"},
+    "internvl25": {"registry": "internvl2.5-8b", "layers": [3, 11, 16, 18, 20, 24, 27, 28], "prior": "internvl25_lang_priors.pt"}
+  },
+  "domains": {"ucf": {"train": 1316, "folds": 5}, "xd": {"train": 3953, "folds": 5}, "sh": {"train": 238, "folds": 13}},
+  "modes": ["gate_only", "floor25", "centered", "online_unsup"],
+  "selection": "Use every single layer common to the archived training inputs and Bank A across domains for each backbone. The visual and text layer are tied. Fit the original symmetric hybrid MIL head, all whitening statistics and cosine calibration on the fitting partition of every fold. Evaluate all four fusion rules on the same validation videos. Pool out-of-fold top-quartile mean video scores and maximize video AP for XD and video ROC-AUC for UCF and ShanghaiTech. Break exact ties by shallower layer then listed mode order.",
+  "partitions": "Use existing training-only UCF/XD source-group five-fold partitions and ShanghaiTech leave-one-scene-out partitions on uniformly re-encoded H.264. Selection uses binary video labels only.",
+  "fit": "After sealing all nine decisions, refit on all admitted training videos. Fixed symmetric Hybrid-MIL eta=.25, tau=2, lambda=.05, gamma=1.5, sigma_t=3, sigma_f=.45 and the published nine-tap denoiser. Fit S1 and S2 on the same videos and visual layer. S1 retains its historical post-logit, training-calibrated gate and sigma_t=4. S2 uses the same selected fusion rule and preprocessing as Full.",
+  "evaluation": "Save all nine official prediction files before evaluating endpoints. UCF: frame ROC-AUC over 290 videos. XD: step AP over 800. ShanghaiTech: video-equal Within-AUC on mixed videos from the screened H.264 SH-196 split. Also report pooled AUC, AP and Within-AUC for every arm. Use 1000 paired whole-source resamples (videos for SH) and unadjusted percentile intervals.",
+  "xd_audit": "Evaluate the three newly locked XD panels and the four published historical Full/S1/S2 rows. In each filename-prefix subset set the total positive mass to .20 and negative mass to .80 for the complete score distribution. Reapply this standardization after each paired whole-prefix bootstrap draw. Report raw and standardized AP, paired Full minus S1/S2 by subset and difference of those gains (533 minus 267). This descriptive standardization retains every video and does not control scene, event or within-class difficulty.",
+  "bootstrap_seed": 20261204,
+  "bootstrap_draws": 1000,
+  "xd_reference_prevalence": 0.2,
+  "exposure": "The team previously used the official benchmarks during model development. This refit isolates current choices from test inputs and cannot establish a prospectively unseen test."
+}

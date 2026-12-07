@@ -1,0 +1,61 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data, checkpoints and experiment products
+/data/
+/features/
+/checkpoints/
+/results/
+/outputs/
+/reproduced_figures/
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+# Keep bundled reproducibility receipts, locks, and clip predictions in artifacts/
+!artifacts/**/*.npy
+!artifacts/**/*.npz
+!artifacts/**/*.pt
+*.mp4
+*.avi
+*.mkv
+*.zip
+*.log
+
+# Locally maintained paper and figure files
+/manuscript/
+*.tex
+*.ppt
+*.pptx
+*.pdf
+
+# OS, secrets & editor artifacts
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local code index
+.codegraph/

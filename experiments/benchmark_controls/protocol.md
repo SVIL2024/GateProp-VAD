@@ -1,0 +1,11 @@
+# Frozen revision experiments
+
+## External fixed-camera transfer
+
+Evaluate both UCSD pedestrian scenes (Ped1 and Ped2) using every official test clip and the authors' frame-level intervals. Use neither target training clips nor target statistics. Test labels are opened only after saving predictions and their digest. Use the released UCF-trained Qwen2.5-VL-7B L24 checkpoint (SHA-256 029dfba82f703564c0e3a4439ba2bdcc75441064c4e15e57b376450347a6a6e9), the released Qwen Bank A (7a2d2dadfd135b42894987d3c75c1abb1e8c51ff96bd7a7b6236aa2e07893263), source whitening, source text calibration and the original final denoiser. Each nonoverlapping 24-frame segment contributes eight RGB frames under the original Qwen prompt and preprocessing. Convert grayscale to RGB by repeating channels.
+
+Score three fixed pipelines on identical segments: hybrid visual-only, convex S2 with Bank A, and hybrid Full with Bank A. Primary endpoint is the equal-video mean within-video frame ROC-AUC over videos containing both labels, reported separately per scene. Compare Full minus S2 and Full minus visual-only with the same 1,000 paired video bootstrap draws (NumPy seed 20261129). Report pooled frame ROC-AUC and step AP. As secondary diagnostics report frame recall and frame false-positive rate at the UCF normal-training visual 99th percentile before denoising, with all three pipelines using that threshold. Intervals are conditional on each camera. Do not choose a winning scene, layer, threshold, filter, or variant after reading the labels.
+
+## Prompt and gate controls on exposed benchmarks
+
+Use the released UCF and XD Qwen L24 hybrid heads and the respective unmodified source training splits (1,316 / 3,953). Compare A (16 anomaly and 16 normal phrases), D (the archived generic sentence pair), visual-only, ungated A, and constant-gate A. The constant equals the mean of the visual gate probabilities over the same sparse training clips, fixing average gain without target tuning. Standardize each bank using its respective training-clip cosines. Share features, bilateral weights, probe, gamma = 1.5 and final smoothing. Primary comparisons are gated A minus gated D and gated A minus constant A, with 1,000 source-paired percentile draws using seed 2026111934. Report UCF frame ROC-AUC and XD step AP. Other results are descriptive. UCF/XD results are benchmark diagnostics.

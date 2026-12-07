@@ -1,0 +1,2746 @@
+{
+  "tau99": 0.586086066481282,
+  "strata": [
+    {
+      "length_group": "short",
+      "videos": 100,
+      "frame_range": [
+        159,
+        2376
+      ],
+      "alerts": {
+        "Visual": 18,
+        "UngatedA": 30,
+        "GateA": 26
+      }
+    },
+    {
+      "length_group": "middle",
+      "videos": 100,
+      "frame_range": [
+        2377,
+        4322
+      ],
+      "alerts": {
+        "Visual": 18,
+        "UngatedA": 26,
+        "GateA": 22
+      }
+    },
+    {
+      "length_group": "long",
+      "videos": 100,
+      "frame_range": [
+        4322,
+        33196
+      ],
+      "alerts": {
+        "Visual": 22,
+        "UngatedA": 34,
+        "GateA": 26
+      }
+    }
+  ],
+  "videos": [
+    {
+      "id": "v=hgoGZZSMhMQ__#1_label_A",
+      "frames": 159,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=mfFYGFJhBI4__#1_label_A",
+      "frames": 255,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Bourne.Ultimatum.2007__#0-55-55_0-56-10_label_A",
+      "frames": 361,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Deadpool.2016__#0-18-35_0-18-55_label_A",
+      "frames": 481,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Ip.Man.2008__#00-40-25_00-40-45_label_A",
+      "frames": 481,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Taken.2.UNRATED.EXTENDED.2012__#00-17-08_00-17-30_label_A",
+      "frames": 529,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=GnN9VTh_s2A__#1_label_A",
+      "frames": 683,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Mission.Impossible.II.2000__#00-11-37_00-15-46_label_A",
+      "frames": 693,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=rmDBn5Rpd3s__#1_label_A",
+      "frames": 707,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "New.Kids.Turbo.2010__#00-41-30_00-42-05_label_A",
+      "frames": 840,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=1EvRIhdsX1s__#1_label_A",
+      "frames": 862,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Deadpool.2.2018__#0-02-35_0-03-12_label_A",
+      "frames": 890,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=94zZ9iptP54__#1_label_A",
+      "frames": 932,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Operation.Red.Sea.2018__#0-45-54_0-46-33_label_A",
+      "frames": 936,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=f6j3YWgVBto__#00-01-50_00-02-30_label_A",
+      "frames": 960,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=y7JEq-kf-2I__#00-01-50_00-02-30_label_A",
+      "frames": 960,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "GoldenEye.1995__#00-56-11_00-56-51_label_A",
+      "frames": 962,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "About.Time.2013__#00-23-50_00-24-31_label_A",
+      "frames": 985,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Be.with.You.2018__#00-23-50_00-24-31_label_A",
+      "frames": 985,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Before.Sunrise.1995__#00-23-50_00-24-31_label_A",
+      "frames": 985,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Before.Sunset.2004__#00-23-50_00-24-31_label_A",
+      "frames": 985,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Bullet.in.the.Head.1990__#00-03-59_00-04-40_label_A",
+      "frames": 985,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "IP.Man.2.2010__#01-44-00_01-44-42_label_A",
+      "frames": 1008,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=-tqHsoEoUyY__#1_label_A",
+      "frames": 1011,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Fast.and.the.Furious.2001__#00-26-09_00-26-52_label_A",
+      "frames": 1033,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=DdIA1Owbcdc__#1_label_A",
+      "frames": 1064,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Taken.3.2014__#00-36-03_00-36-48_label_A",
+      "frames": 1081,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=QUlWIIHMIEQ__#1_label_A",
+      "frames": 1106,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=0LEefpIPBHA__#1_label_A",
+      "frames": 1142,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=QiLNvC7CIuY__#1_label_A",
+      "frames": 1161,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Black.Hawk.Down.2001__#01-36-44_01-37-33_label_A",
+      "frames": 1176,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Tropa.de.Elite.2.2010__#01-33-31_01-34-20_label_A",
+      "frames": 1177,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Hurt.Locker.2008__#0-29-25_0-30-15_label_A",
+      "frames": 1200,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "wangted.2008__#0-27-17_0-28-07_label_A",
+      "frames": 1200,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "GoldenEye.1995__#01-33-40_01-34-30_label_A",
+      "frames": 1201,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Salt.2010__#01-16-00_01-16-50_label_A",
+      "frames": 1201,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=aBsrZKrRtqU__#1_label_A",
+      "frames": 1235,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Still.Walking.2008__#01-02-18_01-03-10_label_A",
+      "frames": 1249,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Black.Hawk.Down.2001__#00-06-44_00-07-39_label_A",
+      "frames": 1321,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Kingsman.The.Secret.Service.2014__#00-25-29_00-26-24_label_A",
+      "frames": 1321,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Young.And.Dangerous.II.1996__#0-53-25_0-54-20_label_A",
+      "frames": 1322,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Law.Abiding.Citizen.2009__#00-00-35_00-01-31_label_A",
+      "frames": 1345,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Bourne.Ultimatum.2007__#01-32-57_01-33-53_label_A",
+      "frames": 1345,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Thelma...Louise.1991__#01-53-54_01-54-50_label_A",
+      "frames": 1345,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=W5qLlC9il3s__#1_label_A",
+      "frames": 1385,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Bourne.Supremacy.2004__#01-34-52_01-35-50_label_A",
+      "frames": 1393,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Yellow.Sea.2010__#00-10-16_00-11-14_label_A",
+      "frames": 1393,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Love.Death.and.Robots.S01E04__#00-14-28_00-15-27_label_A",
+      "frames": 1416,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Gladiator.2000__#02-43-00_02-43-59_label_A",
+      "frames": 1417,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "God.Bless.America.2011__#00-51-00_00-52-00_label_A",
+      "frames": 1441,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Kill.Bill.Vol.1.2003__#00-21-42_00-22-42_label_A",
+      "frames": 1441,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Kill.Bill.Vol.1.2003__#01-08-15_01-09-15_label_A",
+      "frames": 1441,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Kill.Bill.Vol.2.2004__#01-03-13_01-04-13_label_A",
+      "frames": 1441,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Sin.City.2005__#01-43-21_01-44-21_label_A",
+      "frames": 1441,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Tropa.de.Elite.2.2010__#00-05-30_00-06-30_label_A",
+      "frames": 1441,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Bullet.in.the.Head.1990__#00-25-11_00-26-15_label_A",
+      "frames": 1537,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Bullet.in.the.Head.1990__#00-51-46_00-52-50_label_A",
+      "frames": 1537,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=Wc2QW06H48M__#1_label_A",
+      "frames": 1554,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Love.Death.and.Robots.S01E02__#00-03-15_00-04-20_label_A",
+      "frames": 1560,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Before.Sunrise.1995__#00-03-00_00-04-05_label_A",
+      "frames": 1561,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Bullet.in.the.Head.1990__#01-58-25_01-59-30_label_A",
+      "frames": 1561,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Fast.Furious.6.2013__#01-37-00_01-38-05_label_A",
+      "frames": 1561,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Desperado.1995__#01-22-10_01-23-17_label_A",
+      "frames": 1609,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=ajnl7P9bf78__#1_label_A",
+      "frames": 1624,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=es97CGK_5XQ__#1_label_A",
+      "frames": 1633,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Young.And.Dangerous.III.1996__#00-15-52_00-17-00_label_A",
+      "frames": 1634,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "A.Beautiful.Mind.2001__#00-40-52_00-42-01_label_A",
+      "frames": 1657,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Before.Sunrise.1995__#00-40-52_00-42-01_label_A",
+      "frames": 1657,
+      "alert": {
+        "Visual": true,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Still.Walking.2008__#00-16-18_00-17-27_label_A",
+      "frames": 1657,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Fast.and.the.Furious.2001__#01-38-50_01-39-59_label_A",
+      "frames": 1657,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Operation.Red.Sea.2018__#0-12-26_0-13-36_label_A",
+      "frames": 1680,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Fury.2014__#01-13-32_01-14-43_label_A",
+      "frames": 1705,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Be.with.You.2018__#00-04-20_00-05-35_label_A",
+      "frames": 1801,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Before.Sunrise.1995__#00-04-20_00-05-35_label_A",
+      "frames": 1801,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Kingsman.The.Golden.Circle.2017__#02-09-30_02-10-45_label_A",
+      "frames": 1801,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Lord.of.War__#00-59-20_01-00-35_label_A",
+      "frames": 1801,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Intouchables.2011__#00-04-20_00-05-35_label_A",
+      "frames": 1801,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Young.And.Dangerous.IV.1997__#0-10-35_0-11-50_label_A",
+      "frames": 1801,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=3ZVcLOjwOMk__#1_label_A",
+      "frames": 1885,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Shoot.Em.Up.2007__#00-25-50_00-27-10_label_A",
+      "frames": 1921,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Taken.3.2014__#01-20-10_01-21-30_label_A",
+      "frames": 1921,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=Pf7WtK-YPDA__#1_label_A",
+      "frames": 1954,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Haywire.2011__#00-02-06_00-03-29_label_A",
+      "frames": 1993,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Hear.Me.2009__#00-49-48_00-51-12_label_A",
+      "frames": 2017,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Before.Sunrise.1995__#01-36-45_01-38-10_label_A",
+      "frames": 2040,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Brick.Mansions.2014__#00-08-37_00-10-04_label_A",
+      "frames": 2088,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "The.Hurt.Locker.2008__#0-45-39_0-47-06_label_A",
+      "frames": 2089,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Kingsman.The.Golden.Circle.2017__#00-44-52_00-46-20_label_A",
+      "frames": 2113,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=ODGDLQ0TT3M__#1_label_A",
+      "frames": 2138,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Election.2005__#00-03-35_00-05-05_label_A",
+      "frames": 2160,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "City.Of.Men.2007__#01-36-01_01-37-31_label_A",
+      "frames": 2161,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Spectre.2015__#01-17-22_01-18-53_label_A",
+      "frames": 2184,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Desperado.1995__#00-19-00_00-20-31_label_A",
+      "frames": 2185,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "GoldenEye.1995__#01-02-11_01-03-43_label_A",
+      "frames": 2209,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=gxrLosPS27c__#1_label_A",
+      "frames": 2219,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Bourne.Identity.2002__#0-57-11_0-58-45_label_A",
+      "frames": 2257,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Skyfall.2012__#02-14-50_02-16-25_label_A",
+      "frames": 2281,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=ldnLxTablA8__#1_label_A",
+      "frames": 2300,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Tropa.de.Elite.2007__#00-10-30_00-12-08_label_A",
+      "frames": 2352,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=n0AhGnEjako__#1_label_A",
+      "frames": 2376,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "About.Time.2013__#00-40-52_00-42-31_label_A",
+      "frames": 2377,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Tropa.de.Elite.2.2010__#01-30-51_01-32-30_label_A",
+      "frames": 2377,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "City.of.God.2002__#00-33-10_00-34-50_label_A",
+      "frames": 2401,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Shoplifters.2018__#00-17-30_00-19-10_label_A",
+      "frames": 2401,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Pursuit.of.Happyness.2006__#00-17-30_00-19-10_label_A",
+      "frames": 2401,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "About.Time.2013__#00-30-50_00-32-31_label_A",
+      "frames": 2425,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Hear.Me.2009__#00-30-50_00-32-31_label_A",
+      "frames": 2425,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Pursuit.of.Happyness.2006__#00-30-50_00-32-31_label_A",
+      "frames": 2425,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Jason.Bourne.2016__#0-51-37_0-53-20_label_A",
+      "frames": 2473,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=3MUqt3OkxIo__#1_label_A",
+      "frames": 2500,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Fast.Furious.2009__#01-08-33_01-10-18_label_A",
+      "frames": 2521,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Mission.Impossible.Ghost.Protocol.2011__#01-07-24_01-09-09_label_A",
+      "frames": 2521,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=VcsJf1q9QX8__#1_label_A",
+      "frames": 2560,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Salt.2010__#00-02-10_00-03-57_label_A",
+      "frames": 2569,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=RRiN5W9XwJE__#1_label_A",
+      "frames": 2616,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Flipped.2010__#00-45-40_00-47-30_label_A",
+      "frames": 2641,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Young.And.Dangerous.I.1996__#0-55-09_0-56-59_label_A",
+      "frames": 2641,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=X60PecZRLGE__#1_label_A",
+      "frames": 2644,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Be.with.You.2018__#00-16-18_00-18-09_label_A",
+      "frames": 2665,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Bad.Boys.1995__#00-10-00_00-11-52_label_A",
+      "frames": 2689,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=JHsfKFF9Oag__#1_label_A",
+      "frames": 2699,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=Ehh8ZdIMMj4__#1_label_A",
+      "frames": 2708,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Ip.Man.2008__#01-04-27_01-06-22_label_A",
+      "frames": 2761,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Flipped.2010__#00-08-55_00-10-50_label_A",
+      "frames": 2762,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Good.Will.Hunting.1997__#00-08-55_00-10-50_label_A",
+      "frames": 2762,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Notebook.2004__#00-08-55_00-10-50_label_A",
+      "frames": 2762,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Secret.Life.of.Walter.Mitty.2013__#00-08-55_00-10-50_label_A",
+      "frames": 2762,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=Wp6gzFUaci8__#1_label_A",
+      "frames": 2780,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Fast.Five.2011__#01-59-16_02-01-12_label_A",
+      "frames": 2785,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=5NZxPmTpV6Y__#1_label_A",
+      "frames": 2807,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=NjI-AuzKgMc__#1_label_A",
+      "frames": 2836,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Casino.Royale.2006__#00-28-10_00-30-10_label_A",
+      "frames": 2881,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "The.Bourne.Identity.2002__#01-09-16_01-11-16_label_A",
+      "frames": 2882,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Tropa.de.Elite.2007__#00-52-33_00-54-35_label_A",
+      "frames": 2930,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=7smETZfN0XA__#1_label_A",
+      "frames": 3020,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Saving.Private.Ryan.1998__#02-00-56_02-03-06_label_A",
+      "frames": 3121,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=vQ9AwVrM9pU__#1_label_A",
+      "frames": 3138,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=2JJ9d97sd64__#1_label_A",
+      "frames": 3140,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=KEh6EOQvQO0__#1_label_A",
+      "frames": 3183,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Spectre.2015__#00-16-41_00-18-55_label_A",
+      "frames": 3216,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=QozLwYYVotY__#1_label_A",
+      "frames": 3254,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=Hd_2Y29_FLU__#1_label_A",
+      "frames": 3272,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "God.Bless.America.2011__#01-23-13_01-25-31_label_A",
+      "frames": 3313,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Mission.Impossible.Ghost.Protocol.2011__#00-49-03_00-51-21_label_A",
+      "frames": 3313,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Love.Actually.2003__#01-04-40_01-06-59_label_A",
+      "frames": 3336,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Love.Me.If.You.Dare.2003__#01-04-40_01-06-59_label_A",
+      "frames": 3338,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=Oh6FDdpH08A__#1_label_A",
+      "frames": 3344,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=ibYV3e17R5c__#1_label_A",
+      "frames": 3375,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Flipped.2010__#01-07-30_01-09-51_label_A",
+      "frames": 3384,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=RarYGpz-blM__#1_label_A",
+      "frames": 3384,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Before.Sunset.2004__#01-14-30_01-16-51_label_A",
+      "frames": 3385,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=ZpWR_YZNZTM__#1_label_A",
+      "frames": 3437,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Salt.2010__#00-13-45_00-16-10_label_A",
+      "frames": 3481,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Ip.Man.2008__#00-02-56_00-05-24_label_A",
+      "frames": 3553,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=3lSHv_DUbJs__#1_label_A",
+      "frames": 3566,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "From.Dusk.Till.Dawn.1996__#00-31-52_00-34-21_label_A",
+      "frames": 3576,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "A.Beautiful.Mind.2001__#01-14-30_01-16-59_label_A",
+      "frames": 3577,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Be.with.You.2018__#01-14-30_01-16-59_label_A",
+      "frames": 3577,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "The.Attorney.2013__#00-47-00_00-49-30_label_A",
+      "frames": 3601,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Your.Name.2016__#00-05-52_00-08-22_label_A",
+      "frames": 3601,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Notebook.2004__#00-20-35_00-23-06_label_A",
+      "frames": 3625,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=g7fnNf88IOc__#1_label_A",
+      "frames": 3635,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=EToznHwS0OA__#1_label_A",
+      "frames": 3730,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=yviKz5J-pEA__#1_label_A",
+      "frames": 3731,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=vp_W8CqtCug__#1_label_A",
+      "frames": 3806,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Before.Sunrise.1995__#00-42-52_00-45-31_label_A",
+      "frames": 3817,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Flipped.2010__#00-42-52_00-45-31_label_A",
+      "frames": 3817,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Secret.Life.of.Walter.Mitty.2013__#01-01-20_01-04-00_label_A",
+      "frames": 3841,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Your.Name.2016__#01-01-20_01-04-00_label_A",
+      "frames": 3841,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Love.Actually.2003__#01-17-00_01-19-40_label_A",
+      "frames": 3842,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Bourne.Supremacy.2004__#0-58-18_01-00-58_label_A",
+      "frames": 3842,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=LYzmr5ORvCg__#1_label_A",
+      "frames": 3925,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Bad.Boys.II.2003__#01-11-16_01-14-00_label_A",
+      "frames": 3937,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Bourne.Identity.2002__#0-29-16_0-32-00_label_A",
+      "frames": 3937,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=_Hn2Xlt-IWU__#1_label_A",
+      "frames": 3943,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=1202rYvw7go__#1_label_A",
+      "frames": 3951,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=SmFpAAHmoII__#1_label_A",
+      "frames": 3951,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Hot.Fuzz.2007__#00-19-20_00-22-06_label_A",
+      "frames": 3986,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=S1meRf5BsEw__#1_label_A",
+      "frames": 4104,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=9FxmNOXF25Q__#1_label_A",
+      "frames": 4120,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=y7vIfdKwHDk__#1_label_A",
+      "frames": 4182,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Death.Proof.2007__#00-02-04_00-05-00_label_A",
+      "frames": 4225,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=bU86SW6L7Tc__#1_label_A",
+      "frames": 4250,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=Yr41_8QOTF8__#00-09-00_00-12-00_label_A",
+      "frames": 4321,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=Yr41_8QOTF8__#00-21-00_00-24-00_label_A",
+      "frames": 4321,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=cvEJ5WFk2KE__#00-06-00_00-09-00_label_A",
+      "frames": 4321,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=enYITYwvPAQ__#00-27-00_00-30-00_label_A",
+      "frames": 4321,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=AqFWYZsOgWY__#00-21-00_00-24-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=AqFWYZsOgWY__#00-33-00_00-36-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=H9Y5_X1sEEA__#00-03-00_00-06-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=H9Y5_X1sEEA__#00-42-00_00-45-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=MyM5G7fo7Gg__#00-06-00_00-09-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=NeAC-MfTZzU__#00-15-00_00-18-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=VRn8Tc02TbU__#00-18-00_00-21-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=gGlqujwrhbI__#00-12-00_00-15-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=jAvOGTD7_pU__#00-12-00_00-15-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=p2ggHwtb-Zg__#00-24-00_00-27-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=qV4YYnXdQCc__#00-03-00_00-06-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=tlFJIG9mTGQ__#00-12-00_00-15-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=usAvzbDq6-c__#00-03-00_00-06-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=usAvzbDq6-c__#00-18-00_00-21-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=usAvzbDq6-c__#00-21-00_00-24-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=vsI_pKNcgeQ__#00-15-00_00-18-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=yZ2wlTAN49g__#00-03-00_00-06-00_label_A",
+      "frames": 4322,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=H9Y5_X1sEEA__#00-30-00_00-33-00_label_A",
+      "frames": 4323,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=H9Y5_X1sEEA__#00-36-00_00-39-00_label_A",
+      "frames": 4323,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=H9Y5_X1sEEA__#00-45-00_00-48-00_label_A",
+      "frames": 4323,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=MyM5G7fo7Gg__#00-18-00_00-21-00_label_A",
+      "frames": 4323,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=p2ggHwtb-Zg__#00-21-00_00-24-00_label_A",
+      "frames": 4323,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=8SC55pYljMM__#1_label_A",
+      "frames": 4324,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=L2Qs4KyW-Co__#1_label_A",
+      "frames": 4426,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=qhUItxoTrmg__#1_label_A",
+      "frames": 4571,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=NbNFfnVSIn8__#1_label_A",
+      "frames": 4592,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "IP.Man.2.2010__#00-54-00_00-57-12_label_A",
+      "frames": 4608,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=x0-z4h6mFoU__#1_label_A",
+      "frames": 4610,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=Q8b0XbtpFsA__#1_label_A",
+      "frames": 4633,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=QBfO3qfo7zg__#1_label_A",
+      "frames": 4661,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=hdy5kZ5dwj8__#1_label_A",
+      "frames": 4674,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=pCyCi-q4MqY__#1_label_A",
+      "frames": 4714,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=t_TZYpT6xjY__#1_label_A",
+      "frames": 4741,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=H12BVHrNiXs__#1_label_A",
+      "frames": 4787,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=uyvM-vq5DwA__#1_label_A",
+      "frames": 4788,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Rush.Hour.3.2007.BluRay__#01-00-40_01-04-00_label_A",
+      "frames": 4801,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Flipped.2010__#01-10-30_01-13-51_label_A",
+      "frames": 4825,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=I7oSupyExVY__#1_label_A",
+      "frames": 4825,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Love.Actually.2003__#00-51-55_00-55-16_label_A",
+      "frames": 4826,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Still.Walking.2008__#00-51-55_00-55-16_label_A",
+      "frames": 4826,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Intouchables.2011__#00-51-55_00-55-16_label_A",
+      "frames": 4826,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Quantum.Of.Solace.2008__#00-47-29_00-50-52_label_A",
+      "frames": 4873,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=g4FnGZ5MAdo__#1_label_A",
+      "frames": 4958,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Mission.Impossible.Ghost.Protocol.2011__#01-24-59_01-28-30_label_A",
+      "frames": 5064,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "The.Notebook.2004__#01-30-25_01-33-56_label_A",
+      "frames": 5065,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=GrHfWKeTDEI__#1_label_A",
+      "frames": 5066,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=HTEyaXBPf9U__#1_label_A",
+      "frames": 5120,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=tlFJIG9mTGQ__#00-15-00_00-18-36_label_A",
+      "frames": 5187,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=VGP9qh7U4H0__#1_label_A",
+      "frames": 5284,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Be.with.You.2018__#01-42-06_01-45-53_label_A",
+      "frames": 5449,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=9qxJ6bznkNI__#1_label_A",
+      "frames": 5454,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=BL8ppFg7NKI__#1_label_A",
+      "frames": 5470,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Love.Me.If.You.Dare.2003__#00-11-20_00-15-08_label_A",
+      "frames": 5474,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=lyZxvgPD4gM__#1_label_A",
+      "frames": 5529,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Love.Actually.2003__#01-34-18_01-38-11_label_A",
+      "frames": 5593,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Pursuit.of.Happyness.2006__#01-34-18_01-38-11_label_A",
+      "frames": 5593,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=6cvZOGzfqWU__#1_label_A",
+      "frames": 5594,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=VNQ1Vkz_cM4__#1_label_A",
+      "frames": 5622,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "IP.Man.2.2010__#00-02-50_00-06-45_label_A",
+      "frames": 5640,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=rJgg00ic1G8__#1_label_A",
+      "frames": 5651,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "A.Beautiful.Mind.2001__#00-25-20_00-29-20_label_A",
+      "frames": 5761,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Notebook.2004__#00-25-20_00-29-20_label_A",
+      "frames": 5761,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Mission.Impossible.V.Rogue.Nation.2015__#01-29-39_01-33-39_label_A",
+      "frames": 5762,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=lVJVRywgmYM__#1_label_A",
+      "frames": 5937,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "The.Secret.Life.of.Walter.Mitty.2013__#00-36-52_00-41-00_label_A",
+      "frames": 5953,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "The.Notebook.2004__#00-11-00_00-15-08_label_A",
+      "frames": 5954,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Good.Will.Hunting.1997__#00-58-18_01-02-30_label_A",
+      "frames": 6049,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Intouchables.2011__#00-58-18_01-02-30_label_A",
+      "frames": 6049,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "One.Day.2011__#01-02-50_01-07-05_label_A",
+      "frames": 6121,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "A.Beautiful.Mind.2001__#00-50-26_00-55-16_label_A",
+      "frames": 6962,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Love.Me.If.You.Dare.2003__#00-33-52_00-39-00_label_A",
+      "frames": 7394,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=smnw0Q7AxFQ__#1_label_A",
+      "frames": 7956,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=plhVMWR33go__#1_label_A",
+      "frames": 8047,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "Mission.Impossible.II.2000__#00-24-30_00-30-10_label_A",
+      "frames": 8160,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "The.Notebook.2004__#01-52-20_01-58-00_label_A",
+      "frames": 8161,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "God.Bless.America.2011__#00-58-09_01-04-00_label_A",
+      "frames": 8425,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=vFPQ_NiDBIU__#00-42-00_00-48-00_label_A",
+      "frames": 8640,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=vFPQ_NiDBIU__#01-00-00_01-06-00_label_A",
+      "frames": 8640,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=vFPQ_NiDBIU__#01-48-00_01-54-00_label_A",
+      "frames": 8640,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=vFPQ_NiDBIU__#02-42-00_02-48-00_label_A",
+      "frames": 8640,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=0vVOXlgHC1U__#00-12-00_00-18-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=0vVOXlgHC1U__#00-48-00_00-54-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": true,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=9eME1y6V-T4__#00-42-00_00-48-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=9eME1y6V-T4__#01-00-00_01-06-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=9eME1y6V-T4__#01-06-00_01-12-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=9eME1y6V-T4__#01-18-00_01-24-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=9eME1y6V-T4__#01-36-00_01-42-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=9eME1y6V-T4__#02-00-00_02-06-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=JzrpCC7XmyE__#00-06-00_00-12-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=JzrpCC7XmyE__#01-06-00_01-12-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": true,
+        "UngatedA": false,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=SdYFFo_tsfk__#00-00-00_00-06-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=SdYFFo_tsfk__#00-18-00_00-24-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=eAgqJnO3kr8__#00-06-00_00-12-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=eAgqJnO3kr8__#00-42-00_00-48-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=eAgqJnO3kr8__#00-48-00_00-54-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=fkps18H3SXY__#00-00-00_00-06-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=fkps18H3SXY__#00-54-00_01-00-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=q2SP66Jb6Cw__#00-00-00_00-06-00_label_A",
+      "frames": 8642,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=fkps18H3SXY__#00-36-00_00-42-00_label_A",
+      "frames": 8643,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "The.Secret.Life.of.Walter.Mitty.2013__#01-23-00_01-29-08_label_A",
+      "frames": 8833,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=5AlAh8J3WqE__#1_label_A",
+      "frames": 10885,
+      "alert": {
+        "Visual": false,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "Love.Actually.2003__#01-39-05_01-46-40_label_A",
+      "frames": 10921,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=a0TQkX_zLt0__#1_label_A",
+      "frames": 11764,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=5l-nbDl0qvg__#1_label_A",
+      "frames": 13124,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=tI7fktKY6OU__#1_label_A",
+      "frames": 14916,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=HksDvkX6Bjk__#1_label_A",
+      "frames": 15435,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=ErOcW_CSOyQ__#1_label_A",
+      "frames": 17477,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=EeUTpfyb0qo__#1_label_A",
+      "frames": 18143,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=4jVgDKbu_TI__#1_label_A",
+      "frames": 18974,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=-5RWxUUJ7lQ__#1_label_A",
+      "frames": 19123,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=vHnAmx0UYbM__#1_label_A",
+      "frames": 20045,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    },
+    {
+      "id": "v=KERh4R2BbS0__#1_label_A",
+      "frames": 20652,
+      "alert": {
+        "Visual": true,
+        "UngatedA": true,
+        "GateA": true
+      }
+    },
+    {
+      "id": "v=wQrV75N2BrI__#1_label_A",
+      "frames": 33196,
+      "alert": {
+        "Visual": false,
+        "UngatedA": false,
+        "GateA": false
+      }
+    }
+  ]
+}

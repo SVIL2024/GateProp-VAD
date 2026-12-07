@@ -1,0 +1,178 @@
+{
+  "protocol_id": "zero_gen_logit_lens_quantitative_audit_20261124",
+  "baseline_type": "strict_train_only_637_normal_bags",
+  "ucf_test_videos": 290,
+  "ucf_abnormal_videos": 140,
+  "ucf_normal_videos": 150,
+  "lexicon_total_tokens": 250,
+  "unique_anom_concepts": 47,
+  "unique_norm_concepts": 35,
+  "frame_level_lexicon_metrics": {
+    "raw_250_hp": {
+      "roc_auc": 71.89,
+      "ap": 17.98,
+      "norm": 76.57,
+      "within": 63.51
+    },
+    "semantic_no_echo_hp": {
+      "roc_auc": 73.51,
+      "ap": 18.33,
+      "norm": 79.11,
+      "within": 64.43
+    },
+    "semantic_no_echo_ftap": {
+      "roc_auc": 76.71,
+      "ap": 21.18,
+      "norm": 83.2,
+      "within": 66.93
+    }
+  },
+  "within_abnormal_event_vs_bg_contrast": {
+    "n_mixed_abnormal_videos": 140,
+    "mean_gt_event_score": 0.1259,
+    "mean_calm_bg_score": -0.0771,
+    "mean_normal_video_score": -0.2781,
+    "mean_within_delta": 0.203,
+    "pct_videos_event_gt_bg": 73.57,
+    "wilcoxon_p_value": 3.542614792328185e-12
+  },
+  "gt_free_peak_category_alignment": {
+    "abn_peak_top1_is_anomaly_concept_pct": 71.43,
+    "norm_peak_top1_is_normal_concept_pct": 58.67,
+    "within_anomaly_lexicon_hit_rate_pct": {
+      "top1": {
+        "ours_pct": 36.43,
+        "random_chance_pct": 19.74,
+        "lift_x": 1.85
+      },
+      "top3": {
+        "ours_pct": 58.57,
+        "random_chance_pct": 48.99,
+        "lift_x": 1.2
+      },
+      "top5": {
+        "ours_pct": 77.86,
+        "random_chance_pct": 68.19,
+        "lift_x": 1.14
+      },
+      "top10": {
+        "ours_pct": 92.86,
+        "random_chance_pct": 91.14,
+        "lift_x": 1.02
+      }
+    },
+    "full_semantic_lexicon_hit_rate_pct": {
+      "top1": {
+        "ours_pct": 25.71,
+        "random_chance_pct": 11.32,
+        "lift_x": 2.27
+      },
+      "top3": {
+        "ours_pct": 50.0,
+        "random_chance_pct": 30.53,
+        "lift_x": 1.64
+      },
+      "top5": {
+        "ours_pct": 64.29,
+        "random_chance_pct": 45.88,
+        "lift_x": 1.4
+      },
+      "top10": {
+        "ours_pct": 82.86,
+        "random_chance_pct": 71.75,
+        "lift_x": 1.15
+      }
+    },
+    "per_category": {
+      "Abuse": {
+        "n": 2,
+        "top3_anom_pct": 0.0,
+        "top5_anom_pct": 0.0,
+        "top5_all_pct": 0.0
+      },
+      "Arrest": {
+        "n": 5,
+        "top3_anom_pct": 100.0,
+        "top5_anom_pct": 100.0,
+        "top5_all_pct": 100.0
+      },
+      "Arson": {
+        "n": 9,
+        "top3_anom_pct": 33.3,
+        "top5_anom_pct": 33.3,
+        "top5_all_pct": 22.2
+      },
+      "Assault": {
+        "n": 3,
+        "top3_anom_pct": 0.0,
+        "top5_anom_pct": 66.7,
+        "top5_all_pct": 33.3
+      },
+      "Burglary": {
+        "n": 13,
+        "top3_anom_pct": 69.2,
+        "top5_anom_pct": 100.0,
+        "top5_all_pct": 84.6
+      },
+      "Explosion": {
+        "n": 21,
+        "top3_anom_pct": 52.4,
+        "top5_anom_pct": 71.4,
+        "top5_all_pct": 57.1
+      },
+      "Fighting": {
+        "n": 5,
+        "top3_anom_pct": 20.0,
+        "top5_anom_pct": 40.0,
+        "top5_all_pct": 20.0
+      },
+      "RoadAccidents": {
+        "n": 23,
+        "top3_anom_pct": 78.3,
+        "top5_anom_pct": 91.3,
+        "top5_all_pct": 82.6
+      },
+      "Robbery": {
+        "n": 5,
+        "top3_anom_pct": 80.0,
+        "top5_anom_pct": 100.0,
+        "top5_all_pct": 100.0
+      },
+      "Shooting": {
+        "n": 23,
+        "top3_anom_pct": 47.8,
+        "top5_anom_pct": 73.9,
+        "top5_all_pct": 52.2
+      },
+      "Shoplifting": {
+        "n": 21,
+        "top3_anom_pct": 61.9,
+        "top5_anom_pct": 81.0,
+        "top5_all_pct": 66.7
+      },
+      "Stealing": {
+        "n": 5,
+        "top3_anom_pct": 80.0,
+        "top5_anom_pct": 80.0,
+        "top5_all_pct": 80.0
+      },
+      "Vandalism": {
+        "n": 5,
+        "top3_anom_pct": 60.0,
+        "top5_anom_pct": 100.0,
+        "top5_all_pct": 80.0
+      }
+    }
+  },
+  "latency_benchmark_rtx4080s": {
+    "zero_gen_logit_lens_gpu_ms_per_seg": 0.20805,
+    "zero_gen_logit_lens_cpu_ms_per_seg": 0.05583,
+    "zero_gen_logit_lens_cpu_ms_per_video_avg160segs": 8.944,
+    "qwen_ar_generate_32tok_ms_per_seg": 757.2,
+    "qwen_ar_generate_64tok_ms_per_seg": 930.7,
+    "speedup_gpu_vs_ar32_x": 3639.4,
+    "speedup_gpu_vs_ar64_x": 4473.2,
+    "speedup_cpu_vs_ar32_x": 13562.7
+  },
+  "elapsed_s": 195.4
+}

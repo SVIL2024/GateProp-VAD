@@ -1,0 +1,18 @@
+{
+  "backbone": "internvl3",
+  "domain": "xd",
+  "n_train": 3953,
+  "n_groups": 1629,
+  "n_folds": 5,
+  "selection": {
+    "layer": 24,
+    "mode": "centered",
+    "development_score": 0.9956374880884922
+  },
+  "layer_receipts": {
+    "L3": "a0d74c0f0fc1947f55dda79f64785a3854b6f8a14dff91fd1f9aede9240f24e4",
+    "L10": "9bff9cd507ffca1482e3d943b887110986fdfbd7a3d45eb3eb8cb8542ebe72ff",
+    "L17": "4cc776e5cb1e4ec6fc74793a667d5a90a1c9f8ac61792a40e2b1426baa44a317",
+    "L24": "857ecb12b64b52e317708aa4fc038e3c89bf0b4a3b4b66b2f011be0394bbe512"
+  }
+}

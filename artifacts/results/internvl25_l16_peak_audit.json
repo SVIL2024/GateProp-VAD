@@ -1,0 +1,151 @@
+{
+  "elapsed_s": 875.0,
+  "ucf_290_l16": {
+    "ZS_L16_hp": {
+      "auc": 77.07,
+      "ap": 28.14,
+      "norm": 82.75,
+      "within": 71.84
+    },
+    "ZS_L16_FTAP_Cal": {
+      "auc": 78.28,
+      "ap": 28.42,
+      "norm": 84.59,
+      "within": 73.21
+    },
+    "ZS_L16_OnlineUnsup": {
+      "auc": 70.65,
+      "ap": 16.89,
+      "norm": 69.92,
+      "within": 73.26
+    },
+    "HiProbe_LR_L16": {
+      "auc": 87.08,
+      "ap": 32.01,
+      "norm": 97.92,
+      "within": 70.87
+    },
+    "In_Lin_L16_hp": {
+      "auc": 85.37,
+      "ap": 30.16,
+      "norm": 95.78,
+      "within": 72.56
+    },
+    "In_Lin_L16_blind": {
+      "auc": 85.81,
+      "ap": 29.3,
+      "norm": 96.45,
+      "within": 75.31
+    },
+    "In_Lin_L16_FTAP": {
+      "auc": 85.83,
+      "ap": 29.4,
+      "norm": 96.45,
+      "within": 75.11
+    },
+    "In_GatedLASP_L16_g10": {
+      "auc": 86.45,
+      "ap": 32.83,
+      "norm": 96.42,
+      "within": 75.75
+    },
+    "In_GatedLASP_L16_g15": {
+      "auc": 86.65,
+      "ap": 34.13,
+      "norm": 96.38,
+      "within": 75.82
+    },
+    "Cross_Base_hp": {
+      "auc": 80.78,
+      "ap": 31.64,
+      "norm": 88.84,
+      "within": 72.31
+    },
+    "Cross_SourceCal_GatedLASP": {
+      "auc": 81.88,
+      "ap": 34.7,
+      "norm": 89.97,
+      "within": 74.55
+    },
+    "Cross_OnlineUnsup_GatedLASP": {
+      "auc": 81.56,
+      "ap": 34.31,
+      "norm": 89.41,
+      "within": 74.33
+    }
+  },
+  "xd_800_l16": {
+    "ZS_L16_hp": {
+      "auc": 88.3,
+      "ap": 70.67,
+      "norm": 92.03,
+      "within": 83.22
+    },
+    "ZS_L16_FTAP_Cal": {
+      "auc": 90.71,
+      "ap": 75.41,
+      "norm": 94.8,
+      "within": 87.11
+    },
+    "ZS_L16_OnlineUnsup": {
+      "auc": 67.64,
+      "ap": 41.33,
+      "norm": 65.11,
+      "within": 86.68
+    },
+    "HiProbe_LR_L16": {
+      "auc": 93.39,
+      "ap": 78.04,
+      "norm": 98.75,
+      "within": 87.07
+    },
+    "In_Lin_L16_hp": {
+      "auc": 93.77,
+      "ap": 79.57,
+      "norm": 98.48,
+      "within": 88.32
+    },
+    "In_Lin_L16_blind": {
+      "auc": 94.42,
+      "ap": 79.7,
+      "norm": 99.45,
+      "within": 89.86
+    },
+    "In_Lin_L16_FTAP": {
+      "auc": 94.53,
+      "ap": 80.2,
+      "norm": 99.34,
+      "within": 90.4
+    },
+    "In_GatedLASP_L16_g10": {
+      "auc": 94.5,
+      "ap": 79.76,
+      "norm": 99.33,
+      "within": 90.33
+    },
+    "In_GatedLASP_L16_g15": {
+      "auc": 94.47,
+      "ap": 79.51,
+      "norm": 99.33,
+      "within": 90.28
+    },
+    "Cross_Base_hp": {
+      "auc": 84.89,
+      "ap": 58.3,
+      "norm": 91.32,
+      "within": 78.33
+    },
+    "Cross_SourceCal_GatedLASP": {
+      "auc": 86.59,
+      "ap": 59.43,
+      "norm": 94.02,
+      "within": 81.77
+    },
+    "Cross_OnlineUnsup_GatedLASP": {
+      "auc": 86.14,
+      "ap": 60.12,
+      "norm": 92.77,
+      "within": 81.18
+    }
+  }
+}

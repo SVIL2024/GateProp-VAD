@@ -1,0 +1,80 @@
+{
+  "study": "GateProp-VAD Prospective Untouched MSAD Confirmation (Protocol ii Weakly-Supervised)",
+  "sealed_at_utc": "2026-12-04T16:32:55Z",
+  "test_annotations_present_at_seal": false,
+  "dataset_repo": "Liyun1009/MSAD",
+  "n_train": 480,
+  "n_train_normal": 360,
+  "n_train_abnormal": 120,
+  "n_test": 240,
+  "train_list_sha256": "7533252a71ead60a555b92b66f1c4a1fba5aa91fc38cc7d2b5c2c46d5bc4e587",
+  "test_list_sha256": "9a05f8c8ff7d8ecb73d6c0938a116a8c8f3f0f0359938e1ec6caf903f2b10c76",
+  "train_manifest_sha256": "a0f3eb9fb1deda7b10d55f79ef659925e551d17bb86d74e9b123ba2af7072077",
+  "test_manifest_sha256": "735c57742477e08110a967d95059c1dcb1fb564eb84c729b3bf6ddf21d8373e5",
+  "primary_prompt_bank": "BankD_Single_1x1 (strictly generic, zero UCF-Crime categories)",
+  "secondary_prompt_banks": [
+    "BankB_Minimal_4x4",
+    "BankG16_Generic_16x16",
+    "BankA_Orig_16x16"
+  ],
+  "hyperparameters": {
+    "segment_frames": 24,
+    "frames_per_segment": 8,
+    "max_train_windows": 16,
+    "sigma_t": 3.0,
+    "sigma_f": 0.45,
+    "gamma": 1.5,
+    "eta": 0.25,
+    "tau": 2.0,
+    "lam": 0.05,
+    "clip_val": 10.0,
+    "denoise_kernel": "k9 (sigma=0.4)",
+    "solver": "pure FP64 deterministic L-BFGS-B / Newton-CG"
+  },
+  "selection_rule": "5-fold stratified training-only CV maximizing pooled OOF top-quartile video ROC-AUC over tied (layer, mode) using BankD_Single_1x1",
+  "primary_endpoint": "video-equal Within-Video ROC-AUC over mixed-label test videos",
+  "secondary_endpoints": [
+    "Pooled Frame ROC-AUC",
+    "Pooled Step AP",
+    "tau99 Normal-Video FAR",
+    "tau99 Anomalous-Frame Recall"
+  ],
+  "bootstrap": {
+    "draws": 1000,
+    "seed": 20261204,
+    "unit": "whole video"
+  },
+  "backbones": {
+    "qwen": {
+      "registry": "qwen2.5-vl-7b",
+      "layers": [
+        3,
+        10,
+        17,
+        24
+      ]
+    },
+    "internvl3": {
+      "registry": "internvl3-8b",
+      "layers": [
+        3,
+        10,
+        17,
+        24
+      ]
+    },
+    "internvl25": {
+      "registry": "internvl2.5-8b",
+      "layers": [
+        3,
+        11,
+        16,
+        18,
+        20,
+        24,
+        27,
+        28
+      ]
+    }
+  }
+}

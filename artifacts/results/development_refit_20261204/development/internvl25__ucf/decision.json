@@ -1,0 +1,22 @@
+{
+  "backbone": "internvl25",
+  "domain": "ucf",
+  "n_train": 1316,
+  "n_groups": 1316,
+  "n_folds": 5,
+  "selection": {
+    "layer": 18,
+    "mode": "online_unsup",
+    "development_score": 0.9667277809503773
+  },
+  "layer_receipts": {
+    "L3": "876487c2d6f936c2d87d7d6b7cad22b00349e04fb156f654bfce4e5e1a956bec",
+    "L11": "a2c4fea0ce74e3331b33244ffe31cb1421fe605c15576ee15acb1350b8f453b4",
+    "L16": "0f985a07bf70516bd51c89f86daab8eb436e698d6bbe9125d342b738782d97a2",
+    "L18": "0273b0d3a3d4b01aff214319143ec73a64b453278047d9b5cd16dd8c99060b75",
+    "L20": "67709ae137fec15b0d6e93e3b252ff1245239a2232e3176c58b5fa45543abeb0",
+    "L24": "c5768228941248ac18f6d8948fd6fd12b2ce11e4c57f6a05cc1bc204a00c8b96",
+    "L27": "5101bdde8f5f5dff3acb496814f27500f9be1277e5644c1a8f3a0af7d5988204",
+    "L28": "26ae812290cc93730b22ac78f689c54e463465a278b712f7213028fe6342b2d4"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "protocol_sha256": "9a794532bbb432266e235851c68c342e0ff87e2cc415c04aa2a0d0a6e4b778a0",
+  "decisions": {
+    "qwen__ucf": {
+      "backbone": "qwen",
+      "domain": "ucf",
+      "n_train": 1316,
+      "n_groups": 1316,
+      "n_folds": 5,
+      "selection": {
+        "layer": 24,
+        "mode": "centered",
+        "development_score": 0.9718049675970987
+      },
+      "layer_receipts": {
+        "L3": "60b223bc88e46e2d5e475bdb4518cf86260509676968d49555e07c0734896be9",
+        "L10": "d900ce3a1fae0325ffa71c77d160857f6bf98d0e1b6a7b00731545355a462783",
+        "L17": "db6e36a5f23062c39769c45225c5ae8de8db3e46e308e70fe4d67b6bd5823b56",
+        "L24": "668baa56e7d34da8d955368a640c1a90d83d2c45cd29680658f0cff0b7e6c84d"
+      }
+    },
+    "qwen__xd": {
+      "backbone": "qwen",
+      "domain": "xd",
+      "n_train": 3953,
+      "n_groups": 1629,
+      "n_folds": 5,
+      "selection": {
+        "layer": 24,
+        "mode": "online_unsup",
+        "development_score": 0.99327582358238
+      },
+      "layer_receipts": {
+        "L3": "486ab0ed3d1322e6a2c584cd1bd674b95d25c0dea2d8b584942eb6d06094d11b",
+        "L10": "0290a2925389d54909c2d6ee792ec0da9fb63963a1fdeef02f3e18b0416eeeae",
+        "L17": "76aa64d58276685fd671ba20f0de17efbcfa8ab0fa2b69cd9db2c3f0a025e519",
+        "L24": "af1af0484a280d751a6aca55e407dd7cb3473d46a0ef4a6f11b83eb5274d57cc"
+      }
+    },
+    "qwen__sh": {
+      "backbone": "qwen",
+      "domain": "sh",
+      "n_train": 238,
+      "n_groups": 13,
+      "n_folds": 13,
+      "selection": {
+        "layer": 24,
+        "mode": "gate_only",
+        "development_score": 0.9161904761904761
+      },
+      "layer_receipts": {
+        "L3": "ac51d897e8a61fd45700a9f8dbf9f608e7d0eaf138d7f7bb65732dc48b4847ca",
+        "L10": "092cd1adea049140c2ac23905411a14e1c870ddc9861b032c1de6d7448c42bb8",
+        "L17": "e1878a472fcf1a7180650b498d7728081e167b99190950eef814c0814e026a41",
+        "L24": "f8713890580b32a6d3077963644b621b2946934e45dc588122da848e881ecc81"
+      }
+    },
+    "internvl3__ucf": {
+      "backbone": "internvl3",
+      "domain": "ucf",
+      "n_train": 1316,
+      "n_groups": 1316,
+      "n_folds": 5,
+      "selection": {
+        "layer": 24,
+        "mode": "gate_only",
+        "development_score": 0.975765450623435
+      },
+      "layer_receipts": {
+        "L3": "6b0a6e9ab2f80194c7ea785127601dd5110fbe862a5297f001813c4fc94606b6",
+        "L10": "dd87ca8774c34f66ec3eee21917fc134b74637887bb1439ab58c6b365a82fc7d",
+        "L17": "39fd8e549ff5d2529e08336b21121fbae8a8410d6a11f56acac96543a05a0d0b",
+        "L24": "0d0556a515973d3dd755dfd47927ba320e8c7d479a00f84daac80a5a5f5aaeaf"
+      }
+    },
+    "internvl3__xd": {
+      "backbone": "internvl3",
+      "domain": "xd",
+      "n_train": 3953,
+      "n_groups": 1629,
+      "n_folds": 5,
+      "selection": {
+        "layer": 24,
+        "mode": "centered",
+        "development_score": 0.9956374880884922
+      },
+      "layer_receipts": {
+        "L3": "a0d74c0f0fc1947f55dda79f64785a3854b6f8a14dff91fd1f9aede9240f24e4",
+        "L10": "9bff9cd507ffca1482e3d943b887110986fdfbd7a3d45eb3eb8cb8542ebe72ff",
+        "L17": "4cc776e5cb1e4ec6fc74793a667d5a90a1c9f8ac61792a40e2b1426baa44a317",
+        "L24": "857ecb12b64b52e317708aa4fc038e3c89bf0b4a3b4b66b2f011be0394bbe512"
+      }
+    },
+    "internvl3__sh": {
+      "backbone": "internvl3",
+      "domain": "sh",
+      "n_train": 238,
+      "n_groups": 13,
+      "n_folds": 13,
+      "selection": {
+        "layer": 24,
+        "mode": "gate_only",
+        "development_score": 0.9174603174603174
+      },
+      "layer_receipts": {
+        "L3": "8bc6b7c5f136348f4096781881d89fd4f1a6669145d1357dfb0242954c773bc6",
+        "L10": "8529b124c1d1a75b6cbaa1365b792fe41aea2b980b6ee0c8187fafb2f6ffa10e",
+        "L17": "6e2b371a135d300eb45849febcc7f2d53358e12b83299bc975b082a4ff2cf42d",
+        "L24": "d10a269875763b509237de9d18f4b046bfbaa8ebeeb8437ac669573bc4a6ef79"
+      }
+    },
+    "internvl25__ucf": {
+      "backbone": "internvl25",
+      "domain": "ucf",
+      "n_train": 1316,
+      "n_groups": 1316,
+      "n_folds": 5,
+      "selection": {
+        "layer": 18,
+        "mode": "online_unsup",
+        "development_score": 0.9667277809503773
+      },
+      "layer_receipts": {
+        "L3": "876487c2d6f936c2d87d7d6b7cad22b00349e04fb156f654bfce4e5e1a956bec",
+        "L11": "a2c4fea0ce74e3331b33244ffe31cb1421fe605c15576ee15acb1350b8f453b4",
+        "L16": "0f985a07bf70516bd51c89f86daab8eb436e698d6bbe9125d342b738782d97a2",
+        "L18": "0273b0d3a3d4b01aff214319143ec73a64b453278047d9b5cd16dd8c99060b75",
+        "L20": "67709ae137fec15b0d6e93e3b252ff1245239a2232e3176c58b5fa45543abeb0",
+        "L24": "c5768228941248ac18f6d8948fd6fd12b2ce11e4c57f6a05cc1bc204a00c8b96",
+        "L27": "5101bdde8f5f5dff3acb496814f27500f9be1277e5644c1a8f3a0af7d5988204",
+        "L28": "26ae812290cc93730b22ac78f689c54e463465a278b712f7213028fe6342b2d4"
+      }
+    },
+    "internvl25__xd": {
+      "backbone": "internvl25",
+      "domain": "xd",
+      "n_train": 3953,
+      "n_groups": 1629,
+      "n_folds": 5,
+      "selection": {
+        "layer": 20,
+        "mode": "centered",
+        "development_score": 0.9941208583094558
+      },
+      "layer_receipts": {
+        "L3": "ad079de04c2b5a5a70b5bceb2810ea77a6a10a631a40c998321b74581785b7ad",
+        "L11": "e45705bc57c182344a00b3d25d2e2175260cb08951721916b68e1cd8e9d516c9",
+        "L16": "4b167810df5b6ec13cd37f5783c3942372dac10e2338c1e46aadd6527b68c427",
+        "L18": "681c5d90c4a7ba5362478384a4103c208c8f63a744b8f1768e5c67bdb1f5f55d",
+        "L20": "bda181f2d9c41092dda446f3a433cab2005c0e795dc7be10db3942b0b4233626",
+        "L24": "07f7c2963446f407386e7d2973fed7a15d28dd19cf810acc4f3327c5081ff588",
+        "L27": "a5cc905bcd4c06c6585c8f07b2614ec1757ff4865d9b954ccadba9a366a821be",
+        "L28": "63a529db008aadf7e658682924a882a7b673d8908f46eea5ad521e35f8874dcd"
+      }
+    },
+    "internvl25__sh": {
+      "backbone": "internvl25",
+      "domain": "sh",
+      "n_train": 238,
+      "n_groups": 13,
+      "n_folds": 13,
+      "selection": {
+        "layer": 24,
+        "mode": "gate_only",
+        "development_score": 0.811609977324263
+      },
+      "layer_receipts": {
+        "L3": "abf1b6b586ac3d88cdc530a47162afa622e0f9b26f8f98200846550dc0f8046c",
+        "L11": "d484ecdf43cbe39cbedf17215c9ad825efe1dcf55ac43e761abfb492c733da06",
+        "L16": "cb5b8cf682f514f449ef15d88f5d206a5f9f76da71cc3c1c3469ce1b770b41c8",
+        "L18": "bbdc156b1e310428e2dc9845f25b5aec2de70bf266efaeed8e30118c048a2abf",
+        "L20": "d06676228f0e21bc37c83b17be41cadd20d4a781005879ce115745e639ba494a",
+        "L24": "969e1ffae122a8a7e8c8a2775e08898075fed6c60a17f8ede31fff4cb5a60df8",
+        "L27": "3176ee7e85b00e33026bd43c929a28d82e7e2dc21b423f5e55a95b1603f7b06a",
+        "L28": "6f2dc415da9dd1e8a39adfab5dba5c7ce45a9cdfdcf61e9264bf22bcb1dd6ac2"
+      }
+    }
+  }
+}

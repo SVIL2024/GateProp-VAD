@@ -1,0 +1,35 @@
+{
+  "protocol_sha256": "21cc34735f313e43b3edc9670a793886f2844eed037588e65ac94a36b3d6471f",
+  "selection_sha256": "a2a255bf62e03e15a5ce2a526ab56884fe074667e623fd2dec5fe99355a64755",
+  "sealed_at_utc": "2026-12-05T06:39:54Z",
+  "test_annotations_still_absent": true,
+  "panels": {
+    "qwen": {
+      "prediction_file": "qwen__msad.npz",
+      "prediction_sha256": "8ab97178c8bf4e3d75870805971628ac0e7e0a9338c3d59f5a47c0158691f96c",
+      "checkpoint_sha256": "eb8b301b0d2fedd130e9475b6455ce82d02e45f975365414d8d69f61b0886900",
+      "layer": 24,
+      "mode": "floor25",
+      "tau99": 0.13463399833787423,
+      "const_gate_weight": 0.21817647536467963
+    },
+    "internvl3": {
+      "prediction_file": "internvl3__msad.npz",
+      "prediction_sha256": "5342a2dbcb45b3b5146e01060added2c259d2ad078b0621b3aabea4faa48680f",
+      "checkpoint_sha256": "7810f0b152700b2f6bb9007648c3de359bc5657466be3b22819a9bfe24e309a8",
+      "layer": 24,
+      "mode": "gate_only",
+      "tau99": 0.09473623491483014,
+      "const_gate_weight": 0.22208833417691393
+    },
+    "internvl25": {
+      "prediction_file": "internvl25__msad.npz",
+      "prediction_sha256": "03b2f5eece9892d2bfeffd395c7288d07b7e488170b0c5155fae8a2f30992996",
+      "checkpoint_sha256": "a7083a9bc9b93dba1beb58af4a05a9a191cdeb69e73dcc0f58a0e5eb47abd664",
+      "layer": 27,
+      "mode": "floor25",
+      "tau99": 0.11354984825947452,
+      "const_gate_weight": 0.2192851452252822
+    }
+  }
+}

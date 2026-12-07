@@ -1,0 +1,18 @@
+{
+  "backbone": "qwen",
+  "domain": "sh",
+  "n_train": 238,
+  "n_groups": 13,
+  "n_folds": 13,
+  "selection": {
+    "layer": 24,
+    "mode": "gate_only",
+    "development_score": 0.9161904761904761
+  },
+  "layer_receipts": {
+    "L3": "ac51d897e8a61fd45700a9f8dbf9f608e7d0eaf138d7f7bb65732dc48b4847ca",
+    "L10": "092cd1adea049140c2ac23905411a14e1c870ddc9861b032c1de6d7448c42bb8",
+    "L17": "e1878a472fcf1a7180650b498d7728081e167b99190950eef814c0814e026a41",
+    "L24": "f8713890580b32a6d3077963644b621b2946934e45dc588122da848e881ecc81"
+  }
+}

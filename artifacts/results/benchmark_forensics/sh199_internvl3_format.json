@@ -1,0 +1,16 @@
+{
+  "cross_format_pair_share_pct": 92.89805611357136,
+  "cross_format_auc": 99.87194432927613,
+  "jpeg_only_auc": 76.26385029204175,
+  "pooled_auc": 98.19531073809644,
+  "pooled_ap": 71.44432424949007,
+  "source_only_auc": 96.44902805678568,
+  "model": "InternVL3-8B__L24__Full",
+  "videos": 199,
+  "frames": 141869,
+  "mixed_videos": 43,
+  "within_auc": 87.02519111158318,
+  "source_only_within_auc": 50.0,
+  "predictions_sha256": "843f33f3d0b934bcc05ae9d196baef8bc59227ed5ddcf2f6b1192af7d1278f42",
+  "source_types_sha256": "285b97f2fba7e2962d6d29e3ea5d1ac8931605c057d1557e7cbb9b882b628a6e"
+}

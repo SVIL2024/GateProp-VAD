@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gateprop-vad"
+version = "1.0.0"
+description = "GateProp-VAD: Bilateral Feature Propagation and Visually Gated Language Priors for Weakly Supervised Video Anomaly Detection with Frozen MLLMs"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.11.0",
+    "scikit-learn>=1.3.0",
+    "torch>=2.2.0",
+    "Pillow>=10.0.0",
+    "PyYAML>=6.0",
+]
+
+[project.scripts]
+gateprop-extract-features = "gateprop_vad.cli.extract_features:main"
+gateprop-extract-priors = "gateprop_vad.cli.extract_priors:main"
+gateprop-train = "gateprop_vad.cli.train:main"
+gateprop-infer = "gateprop_vad.cli.infer:main"
+gateprop-zero-train = "gateprop_vad.cli.zero_train:main"
+
+[project.optional-dependencies]
+extraction = [
+    "transformers>=4.46.0",
+    "sentencepiece>=0.1.99",
+    "accelerate>=0.34.0",
+    "einops>=0.7.0",
+    "decord>=0.6.0",
+    "opencv-python>=4.8.0",
+    "timm>=0.9.16",
+]
+figures = [
+    "matplotlib>=3.8.0",
+    "PyMuPDF>=1.24.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["gateprop_vad*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

@@ -1,0 +1,18 @@
+{
+  "backbone": "internvl3",
+  "domain": "sh",
+  "n_train": 238,
+  "n_groups": 13,
+  "n_folds": 13,
+  "selection": {
+    "layer": 24,
+    "mode": "gate_only",
+    "development_score": 0.9174603174603174
+  },
+  "layer_receipts": {
+    "L3": "8bc6b7c5f136348f4096781881d89fd4f1a6669145d1357dfb0242954c773bc6",
+    "L10": "8529b124c1d1a75b6cbaa1365b792fe41aea2b980b6ee0c8187fafb2f6ffa10e",
+    "L17": "6e2b371a135d300eb45849febcc7f2d53358e12b83299bc975b082a4ff2cf42d",
+    "L24": "d10a269875763b509237de9d18f4b046bfbaa8ebeeb8437ac669573bc4a6ef79"
+  }
+}

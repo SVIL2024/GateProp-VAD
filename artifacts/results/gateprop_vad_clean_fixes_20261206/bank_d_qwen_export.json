@@ -1,0 +1,30 @@
+{
+  "bank": "BankD_Generic_1x1",
+  "version": "v1",
+  "backbone": "qwen2.5-vl-7b",
+  "layers": [
+    3,
+    10,
+    17,
+    24
+  ],
+  "sentences": [
+    "An abnormal event happens suddenly.",
+    "An ordinary event proceeds normally."
+  ],
+  "model_config_sha256": "77d9ec7321cc572e3579e2c84799c9cadaded63c49ce93b101733349fc330c43",
+  "source_sha256": "c2840530988ddf9d2a07e1c6981a633780a5be87afd31c422ba0f2be9096e08d",
+  "output": "bank_d_priors_qwen.pt",
+  "sha256": "dbf55ab7cb6107bb295d64379f736df4ff591227849064498615e87d6262a386",
+  "direction_sha256": "5181990c1eaa58b7589c303b63ef690f07747645074deccbb331e6e37848b6aa",
+  "shape": [
+    4,
+    3584
+  ],
+  "dtype": "float32",
+  "torch_version": "2.4.0+cu121",
+  "comparison": "sealed directions",
+  "max_abs_diff": 0.0,
+  "stage1_max_abs_diff": 0.0,
+  "msad_max_abs_diff": 0.0
+}

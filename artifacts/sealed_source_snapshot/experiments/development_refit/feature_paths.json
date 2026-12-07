@@ -1,0 +1,116 @@
+{
+  "qwen": {
+    "ucf": {
+      "train": {
+        "directory": "qwen_bag_scale_20261121/features",
+        "prefix": "",
+        "hashed": false
+      },
+      "test": {
+        "directory": "rank2_endpoint_coverage_20261120/official/features",
+        "prefix": "",
+        "hashed": false
+      }
+    },
+    "xd": {
+      "train": {
+        "directory": "qwen_bag_scale_20261121/sci_q1_xd_violence/features_train",
+        "prefix": "",
+        "hashed": true
+      },
+      "test": {
+        "directory": "qwen_bag_scale_20261121/sci_q1_xd_violence/features_test",
+        "prefix": "",
+        "hashed": true
+      }
+    },
+    "sh": {
+      "train": {
+        "directory": "sh196_h264/qwen/train",
+        "prefix": "",
+        "hashed": false
+      },
+      "test": {
+        "directory": "sh196_h264/qwen/blind_cache",
+        "prefix": "",
+        "hashed": false
+      }
+    }
+  },
+  "internvl3": {
+    "ucf": {
+      "train": {
+        "directory": "qwen_bag_scale_20261121/sci_q1_tip_upgrades/internvl_ucf/features",
+        "prefix": "train_",
+        "hashed": false
+      },
+      "test": {
+        "directory": "qwen_bag_scale_20261121/sci_q1_tip_upgrades/internvl_ucf/features",
+        "prefix": "test_",
+        "hashed": false
+      }
+    },
+    "xd": {
+      "train": {
+        "directory": "qwen_bag_scale_20261121/sci_q1_tip_upgrades/internvl_xd/features_train",
+        "prefix": "",
+        "hashed": true
+      },
+      "test": {
+        "directory": "qwen_bag_scale_20261121/sci_q1_tip_upgrades/internvl_xd/features_test",
+        "prefix": "",
+        "hashed": true
+      }
+    },
+    "sh": {
+      "train": {
+        "directory": "sh196_h264/internvl3/train",
+        "prefix": "",
+        "hashed": false
+      },
+      "test": {
+        "directory": "sh196_h264/internvl3/blind_cache",
+        "prefix": "",
+        "hashed": false
+      }
+    }
+  },
+  "internvl25": {
+    "ucf": {
+      "train": {
+        "directory": "qwen_bag_scale_20261121/sci_q1_tip_upgrades/internvl25/ucf/features",
+        "prefix": "train_",
+        "hashed": false
+      },
+      "test": {
+        "directory": "qwen_bag_scale_20261121/sci_q1_tip_upgrades/internvl25/ucf/features",
+        "prefix": "test_",
+        "hashed": false
+      }
+    },
+    "xd": {
+      "train": {
+        "directory": "qwen_bag_scale_20261121/sci_q1_tip_upgrades/internvl25/xd/features_train",
+        "prefix": "",
+        "hashed": true
+      },
+      "test": {
+        "directory": "qwen_bag_scale_20261121/sci_q1_tip_upgrades/internvl25/xd/features_test",
+        "prefix": "",
+        "hashed": true
+      }
+    },
+    "sh": {
+      "train": {
+        "directory": "sh196_h264/internvl25/train",
+        "prefix": "",
+        "hashed": false
+      },
+      "test": {
+        "directory": "sh196_h264/internvl25/blind_cache",
+        "prefix": "",
+        "hashed": false
+      }
+    }
+  }
+}

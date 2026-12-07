@@ -1,0 +1,9 @@
+{
+  "downloaded_at_utc": "2026-12-04T17:14:16Z",
+  "elapsed_s": 7522.13,
+  "mp4_count": 720,
+  "total_bytes": 8013635189,
+  "annotation_excluded": true,
+  "train_list_sha256": "7533252a71ead60a555b92b66f1c4a1fba5aa91fc38cc7d2b5c2c46d5bc4e587",
+  "test_list_sha256": "9a05f8c8ff7d8ecb73d6c0938a116a8c8f3f0f0359938e1ec6caf903f2b10c76"
+}

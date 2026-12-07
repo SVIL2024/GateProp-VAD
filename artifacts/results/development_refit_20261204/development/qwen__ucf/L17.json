@@ -1,0 +1,30 @@
+{
+  "layer": 17,
+  "scores": [
+    0.9648989764706154,
+    0.9667254689346001,
+    0.9676410271823694,
+    0.9672826647369042
+  ],
+  "fold_grad_norms": [
+    1.59482861426432e-06,
+    1.3284717548739725e-06,
+    1.130629726895593e-06,
+    8.083540106125924e-07,
+    1.8123071385967523e-06
+  ],
+  "sources": {
+    "development.py": "875b95c6e008d76a82a8ec2efd858af29258c8cfb8049479f3f6d9281b927a62",
+    "training.json.gz": "98f70c2fe11314a0be21d2463a45baa257e0fff1cafb3b91cb8bc68f706d672b",
+    "feature_paths.json": "08ae68b671c5293cd569b8cedd420bd20800dc178e7fe5140506effc1dd07f12",
+    "protocol.json": "9a794532bbb432266e235851c68c342e0ff87e2cc415c04aa2a0d0a6e4b778a0",
+    "config.py": "5329284258f3be6ace67c02e806d4a6d15b179c2c429b4b81dd2ad4e5dec4c98",
+    "gated_lasp.py": "c18b75eb8c6e5a05d9bc45927e1f00728c77ae9be1b2a487fb08780135a66489",
+    "layers.py": "be8e464c57a1b63847528d53d5dce97b464c0158c48e99f350000f9b70917db4",
+    "solvers.py": "6cbd1bea04ef2e9afc1c67da19250a8a30cf13aebbd88cfd2c11d3093600d97f",
+    "sp_ftap.py": "2267504e6772135a8063e2f43d267374c299eefde363bf47b563d0426e3cea74",
+    "qwen_lang_priors.pt": "7a2d2dadfd135b42894987d3c75c1abb1e8c51ff96bd7a7b6236aa2e07893263",
+    "training_tensor_digest": "ab5f3868eb0107e54d1e6542b973fe30e7a1ffce39162d72a43d40a573cb6a7d"
+  },
+  "oof_sha256": "c3a6dcf4d4418c19aaa9994e7d5770eb0efd7221da929279db9adcf55c7a6b10"
+}

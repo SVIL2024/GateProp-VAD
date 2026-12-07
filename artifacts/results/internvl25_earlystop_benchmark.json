@@ -1,0 +1,49 @@
+{
+  "backbone": "InternVL2.5-8B",
+  "model_revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+  "orig_llm_layers": 32,
+  "hidden_dim": 4096,
+  "early_stop_layer": 28,
+  "ext_layers": [
+    3,
+    11,
+    16,
+    18,
+    20,
+    24,
+    27,
+    28
+  ],
+  "canon_4l": [
+    3,
+    11,
+    20,
+    27
+  ],
+  "eager32_seg_per_s": 1.319,
+  "sdpa32_seg_per_s": 2.388,
+  "sdpa_vs_eager_min_cos": 0.999892,
+  "sdpa_vs_eager_mean_cos": 0.999933,
+  "es28_b1_seg_per_s": 2.59,
+  "es28_speedup_vs_32l": 1.0846,
+  "es28_max_abs_err": 0.0,
+  "eta_ucf_hours": 7.23,
+  "eta_xd_hours": 17.24,
+  "batch_stats": {
+    "1": {
+      "seg_per_s": 2.59,
+      "peak_vram_gb": 16.12,
+      "max_abs_err": 0.0
+    },
+    "2": {
+      "seg_per_s": 2.519,
+      "peak_vram_gb": 16.56,
+      "min_cos_vs_b1": 0.999869
+    },
+    "4": {
+      "seg_per_s": 2.499,
+      "peak_vram_gb": 17.43,
+      "min_cos_vs_b1": 0.999869
+    }
+  }
+}
